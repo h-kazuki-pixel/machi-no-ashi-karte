@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-11-29T21:17:56+09:00",
+ "built_at": "2026-11-30T03:29:22+09:00",
  "prefs": [
   {
    "code": 1,
@@ -7200,7 +7200,7 @@
    "pref": 20,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
+   "usable": false,
    "timetables": [
     {
      "uid": "e04e15b7-5fe0-4eae-a63c-b6eb867da82d",
@@ -7218,7 +7218,8 @@
     "leads": [
      17
     ]
-   }
+   },
+   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
   },
   {
    "feed": "minamishinshu/Minamishinshu-iidacity-3",
@@ -11954,13 +11955,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "6e75263b-2e88-4b40-a881-0b85902a578e",
-     "from": "2026-04-01",
-     "to": "2027-03-31",
-     "published_at": "2026-03-12T10:02:02.780899+09:00",
-     "path": "data/timetables/shinjocity__ShinjoCity/6e75263b-2e88-4b40-a881-0b85902a578e.json"
-    },
     {
      "uid": "7d028444-d623-400f-81c5-9a1689f288a2",
      "from": "2026-11-30",
