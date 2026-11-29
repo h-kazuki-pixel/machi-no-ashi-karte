@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-11-29T15:17:49+09:00",
+ "built_at": "2026-11-29T21:17:56+09:00",
  "prefs": [
   {
    "code": 1,
@@ -10554,6 +10554,13 @@
      "to": "2026-12-27",
      "published_at": "2026-09-07T00:55:10.399705+09:00",
      "path": "data/timetables/reihoku-kanko__GTFS-Reihokukanko_Localbus/6a759700-00f1-4931-891f-ea4456958750.json"
+    },
+    {
+     "uid": "7720edf6-28a6-4780-b331-e013a14c1be2",
+     "from": "2026-12-01",
+     "to": "2027-03-25",
+     "published_at": "2026-11-29T15:41:12.286340+09:00",
+     "path": "data/timetables/reihoku-kanko__GTFS-Reihokukanko_Localbus/7720edf6-28a6-4780-b331-e013a14c1be2.json"
     }
    ],
    "revisions": [],
