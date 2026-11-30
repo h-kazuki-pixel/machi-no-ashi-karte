@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-11-30T03:29:22+09:00",
+ "built_at": "2026-11-30T09:18:37+09:00",
  "prefs": [
   {
    "code": 1,
@@ -9740,6 +9740,13 @@
      "to": "2026-12-27",
      "published_at": "2026-06-25T14:44:52.695893+09:00",
      "path": "data/timetables/niyodogawatown__GTFS-Niyodogawatown_Townsbus/8ec6f52d-d54a-4e71-b355-efff4187b8c4.json"
+    },
+    {
+     "uid": "23030538-119c-4034-9fd4-0b795a5c5a0c",
+     "from": "2026-12-01",
+     "to": "2027-03-25",
+     "published_at": "2026-11-30T09:02:03.714893+09:00",
+     "path": "data/timetables/niyodogawatown__GTFS-Niyodogawatown_Townsbus/23030538-119c-4034-9fd4-0b795a5c5a0c.json"
     }
    ],
    "revisions": [],
