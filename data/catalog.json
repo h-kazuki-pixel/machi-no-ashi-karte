@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-11-30T21:18:03+09:00",
+ "built_at": "2026-12-01T03:29:24+09:00",
  "prefs": [
   {
    "code": 1,
@@ -240,13 +240,6 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "864efdd3-e5f2-47ec-ad01-2a81bcb57a3c",
-     "from": "2026-04-01",
-     "to": "2027-03-31",
-     "published_at": "2026-02-27T09:43:16.522401+09:00",
-     "path": "data/timetables/aichi-miyoshicity__sansanbus/864efdd3-e5f2-47ec-ad01-2a81bcb57a3c.json"
-    },
     {
      "uid": "7fcbaf15-ace5-4903-bfd6-f1f15037a585",
      "from": "2026-12-01",
@@ -3397,13 +3390,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "f5ba85f9-8ce5-4857-9652-32c52319943e",
-     "from": "2026-07-16",
-     "to": "2027-03-31",
-     "published_at": "2026-07-16T10:51:33.811723+09:00",
-     "path": "data/timetables/kaetsunou__kaetsunouippan/f5ba85f9-8ce5-4857-9652-32c52319943e.json"
-    },
-    {
      "uid": "34bb7836-e530-404b-8117-2a473ae8ecd6",
      "from": "2026-12-01",
      "to": "2027-11-30",
@@ -3519,13 +3505,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "e8be4aa9-a9f6-47ed-8fc6-4db28628508d",
-     "from": "2026-04-01",
-     "to": "2026-12-31",
-     "published_at": "2026-03-17T14:07:52.754107+09:00",
-     "path": "data/timetables/kahokutown__KahokuTown/e8be4aa9-a9f6-47ed-8fc6-4db28628508d.json"
-    },
     {
      "uid": "5fce754e-3bef-4e58-a70e-1d05d685b6a1",
      "from": "2026-12-01",
@@ -4292,13 +4271,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "a61ce20b-76c8-4534-bda1-348756f97fda",
-     "from": "2026-11-01",
-     "to": "2027-04-30",
-     "published_at": "2026-10-04T14:57:16.584719+09:00",
-     "path": "data/timetables/katoricity__katori-junkan/a61ce20b-76c8-4534-bda1-348756f97fda.json"
-    },
-    {
      "uid": "fd59b684-86e5-4f26-b5d2-3f2dc7c0444a",
      "from": "2026-12-01",
      "to": "2027-04-30",
@@ -4434,13 +4406,6 @@
      "to": "2027-04-01",
      "published_at": "2026-11-05T10:06:17.146805+09:00",
      "path": "data/timetables/keneibus__nagasaki-kenei-bus/faa02203-1de3-47f0-9cf7-f63f1cbadc86.json"
-    },
-    {
-     "uid": "76535bce-a661-4ff3-861f-aaa6b8131b78",
-     "from": "2026-11-24",
-     "to": "2026-11-30",
-     "published_at": "2026-11-11T11:13:54.413446+09:00",
-     "path": "data/timetables/keneibus__nagasaki-kenei-bus/76535bce-a661-4ff3-861f-aaa6b8131b78.json"
     },
     {
      "uid": "777232ab-37e2-43fe-b1b4-4097dc10c255",
@@ -5129,13 +5094,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "3eec778c-e07c-47d8-8147-6dcaf0315c07",
-     "from": "2026-11-01",
-     "to": "2026-12-31",
-     "published_at": "2026-10-29T15:49:22.489872+09:00",
-     "path": "data/timetables/kochi-ekimae-kanko__GTFS-Ekimae_Airportbus/3eec778c-e07c-47d8-8147-6dcaf0315c07.json"
-    },
-    {
      "uid": "334ddb40-aef1-4ce3-b600-e46afa60f9f3",
      "from": "2026-12-01",
      "to": "2027-01-15",
@@ -5168,13 +5126,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "e0049518-2002-4252-b8d3-af6ef23e2021",
-     "from": "2026-10-01",
-     "to": "2026-12-31",
-     "published_at": "2026-09-15T22:07:20.105264+09:00",
-     "path": "data/timetables/kochi-ekimae-kanko__GTFS-Ekimae_Expressbus/e0049518-2002-4252-b8d3-af6ef23e2021.json"
-    },
     {
      "uid": "9df3510c-4c10-4cad-9e4f-38e1de38a718",
      "from": "2026-12-01",
@@ -6695,13 +6646,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "4622628b-120d-4308-8eae-1abbc89f84e0",
-     "from": "2026-10-14",
-     "to": "2027-04-30",
-     "published_at": "2026-10-14T15:21:27.890752+09:00",
-     "path": "data/timetables/meikobus__meikobus/4622628b-120d-4308-8eae-1abbc89f84e0.json"
-    },
     {
      "uid": "8af5b399-00e9-4e8d-b2a6-c2d061393485.r69aefafd",
      "from": "2026-12-01",
@@ -9594,13 +9538,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "b68ebe60-25fb-472e-9d8e-9ca7af6dee76",
-     "from": "2026-09-17",
-     "to": "2027-09-30",
-     "published_at": "2026-09-25T15:49:52.310245+09:00",
-     "path": "data/timetables/nishiocity__meitestu_tobu/b68ebe60-25fb-472e-9d8e-9ca7af6dee76.json"
-    },
-    {
      "uid": "4999fe08-d2f1-45d3-8828-b47f039ea6f0",
      "from": "2026-12-01",
      "to": "2028-01-31",
@@ -9742,13 +9679,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "8ec6f52d-d54a-4e71-b355-efff4187b8c4",
-     "from": "2026-07-01",
-     "to": "2026-12-27",
-     "published_at": "2026-06-25T14:44:52.695893+09:00",
-     "path": "data/timetables/niyodogawatown__GTFS-Niyodogawatown_Townsbus/8ec6f52d-d54a-4e71-b355-efff4187b8c4.json"
-    },
-    {
      "uid": "23030538-119c-4034-9fd4-0b795a5c5a0c",
      "from": "2026-12-01",
      "to": "2027-03-25",
@@ -9852,7 +9782,7 @@
    "pref": 21,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
+   "usable": false,
    "timetables": [
     {
      "uid": "ec8d8a5e-95cd-4067-88fd-80489832ad6d",
@@ -9871,7 +9801,8 @@
      6,
      5
     ]
-   }
+   },
+   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
   },
   {
    "feed": "nouhibus/takayama_shuyu",
@@ -10185,13 +10116,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "29c03abf-9efb-474f-b4fd-7aa10ed48009",
-     "from": "2026-03-23",
-     "to": "2026-11-30",
-     "published_at": "2026-03-23T18:27:07.812769+09:00",
-     "path": "data/timetables/omachicity__omachiraicholiner/29c03abf-9efb-474f-b4fd-7aa10ed48009.json"
-    },
     {
      "uid": "f65b2c54-0c33-4adb-b830-008b72a257c5",
      "from": "2026-12-01",
@@ -10563,13 +10487,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "6a759700-00f1-4931-891f-ea4456958750",
-     "from": "2026-10-01",
-     "to": "2026-12-27",
-     "published_at": "2026-09-07T00:55:10.399705+09:00",
-     "path": "data/timetables/reihoku-kanko__GTFS-Reihokukanko_Localbus/6a759700-00f1-4931-891f-ea4456958750.json"
-    },
     {
      "uid": "7720edf6-28a6-4780-b331-e013a14c1be2",
      "from": "2026-12-01",
@@ -12801,13 +12718,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "dd0a770d-3de4-4be5-a1c5-e06a189e0ef4",
-     "from": "2026-10-05",
-     "to": "2027-09-30",
-     "published_at": "2026-08-18T10:20:48.526554+09:00",
-     "path": "data/timetables/tagawacity__TagawaCityCommunityBus/dd0a770d-3de4-4be5-a1c5-e06a189e0ef4.json"
-    },
-    {
      "uid": "d321e088-0021-4989-b1f9-d80d3996a433",
      "from": "2026-12-01",
      "to": "2027-09-30",
@@ -13422,13 +13332,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "e544a3b6-9cc7-45c7-8152-96091420855d",
-     "from": "2026-05-01",
-     "to": "2027-03-31",
-     "published_at": "2026-09-07T19:29:34.795510+09:00",
-     "path": "data/timetables/tohtetsu__tohtetsu_kani/e544a3b6-9cc7-45c7-8152-96091420855d.json"
-    },
-    {
      "uid": "700b5e9c-e6c5-4ce5-aa0f-8bda8770327f",
      "from": "2026-12-01",
      "to": "2027-03-31",
@@ -13557,13 +13460,6 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "ba6c7730-3937-4da4-81c2-cf55bcd7f3b9",
-     "from": "2026-01-01",
-     "to": "2026-12-31",
-     "published_at": "2025-11-27T13:41:56.675028+09:00",
-     "path": "data/timetables/tokonamecity__Gruun/ba6c7730-3937-4da4-81c2-cf55bcd7f3b9.json"
-    },
     {
      "uid": "06caf724-3955-4071-a414-bdf94168ea65",
      "from": "2026-12-01",
@@ -14020,13 +13916,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "80c65d7c-01b1-4f50-ab04-30059c866c46",
-     "from": "2026-10-25",
-     "to": "2026-11-30",
-     "published_at": "2026-10-15T13:48:35.766912+09:00",
-     "path": "data/timetables/towadakankodentetsu__toutetsu_airport_line/80c65d7c-01b1-4f50-ab04-30059c866c46.json"
-    },
-    {
      "uid": "8ba49830-c5a9-4f0f-8935-27f0706809d7",
      "from": "2026-12-01",
      "to": "2026-12-31",
@@ -14408,13 +14297,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "32b8089d-3d0a-4cd6-89f6-e243fb01ba52",
-     "from": "2026-11-02",
-     "to": "2027-03-31",
-     "published_at": "2026-10-14T20:49:00.064262+09:00",
-     "path": "data/timetables/toyotacity__kikanbus/32b8089d-3d0a-4cd6-89f6-e243fb01ba52.json"
-    },
-    {
      "uid": "f84814a5-fb1e-4445-ba2e-608c426678f3",
      "from": "2026-12-01",
      "to": "2027-03-31",
@@ -14447,13 +14329,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "0dcc5e31-2c0a-4602-9e62-3df17ff70605",
-     "from": "2026-02-08",
-     "to": "2027-03-31",
-     "published_at": "2026-02-10T18:14:33.916608+09:00",
-     "path": "data/timetables/toyoyamatown__communitybus/0dcc5e31-2c0a-4602-9e62-3df17ff70605.json"
-    },
     {
      "uid": "8021865b-7244-4048-bc92-4d27df8e0448",
      "from": "2026-12-01",
@@ -14746,7 +14621,7 @@
    "pref": 2,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
+   "usable": false,
    "timetables": [
     {
      "uid": "c75f879e-1ef6-4357-a5b5-ef24d398fee7",
@@ -14771,7 +14646,8 @@
     "leads": [
      5
     ]
-   }
+   },
+   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
   },
   {
    "feed": "tsuyamacity/bus-tsuyamacity-okayama-jp",
@@ -14886,13 +14762,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "0a5fdc4a-78e9-4e0c-9398-ae1b4ce21ca8",
-     "from": "2026-09-01",
-     "to": "2026-11-30",
-     "published_at": "2026-09-03T15:04:42.034393+09:00",
-     "path": "data/timetables/ugokotsu__ugokotsu_honjo/0a5fdc4a-78e9-4e0c-9398-ae1b4ce21ca8.json"
-    },
-    {
      "uid": "e8d8d555-f37d-4dfc-9e25-6571c06008c2",
      "from": "2026-12-01",
      "to": "2027-03-19",
@@ -14937,13 +14806,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "effd8fc7-9e8e-4dac-8c46-a77f5a5c8a42",
-     "from": "2026-10-19",
-     "to": "2026-11-30",
-     "published_at": "2026-03-26T10:29:59.402589+09:00",
-     "path": "data/timetables/ugokotsu__ugokotsu_tazawako/effd8fc7-9e8e-4dac-8c46-a77f5a5c8a42.json"
-    },
     {
      "uid": "51e79a8f-6dcc-4b86-8312-c2f9563dfd21",
      "from": "2026-12-01",
@@ -15718,13 +15580,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "02b67c85-efb0-4dd3-a273-2e2aa80860b1",
-     "from": "2026-04-16",
-     "to": "2026-11-30",
-     "published_at": "2026-04-17T09:42:03.411085+09:00",
-     "path": "data/timetables/yonezawacity__Yonezawa/02b67c85-efb0-4dd3-a273-2e2aa80860b1.json"
-    },
     {
      "uid": "be34d058-22c0-4421-8418-7925e6e12378",
      "from": "2026-12-01",
