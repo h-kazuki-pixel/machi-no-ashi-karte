@@ -130,6 +130,14 @@
    "text": "羽後交通株式会社「羽後交通（田沢湖地区）」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "yanaizutown/yanaizutown-bus",
+   "operator": "柳津町",
+   "feed_name": "柳津町町民バス”ふれあい号”",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "柳津町「柳津町町民バス”ふれあい号”」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "yonezawacity/Yonezawa",
    "operator": "米沢市",
    "feed_name": "米沢市営バス",

@@ -1221,5 +1221,194 @@
    "old_days": 33,
    "new_days": 29
   }
+ },
+ {
+  "feed": "yanaizutown/yanaizutown-bus",
+  "feed_name": "柳津町町民バス”ふれあい号”",
+  "operator": "柳津町",
+  "change_date": "2027-01-04",
+  "published_at": "2026-11-30T12:43:47.875105+09:00",
+  "first_seen_at": "2026-11-30T15:17:34+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/yanaizutown__yanaizutown-bus/2027-01-04__3134f514.json",
+  "old_uid": "77c6e8a9-ce02-4bfe-99da-80958b4df7e5",
+  "new_uid": "3134f514-a044-445f-8cf7-8da15b3cdcec",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/yanaizutown__yanaizutown-bus/2027-01-04__3134f514.json",
+   "n": 200,
+   "counts": {
+    "same": 164,
+    "better": 23,
+    "will_be_able": 13
+   },
+   "shares": {
+    "same": 0.82,
+    "better": 0.115,
+    "will_be_able": 0.065
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "五畳敷〔バス停〕",
+      "to": "出倉〔バス停〕",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "14:06までに着く",
+      "before": {
+       "dep": "13:50",
+       "arr": "14:06",
+       "route": "ふれあい号（柳津町） 支所本庁線 "
+      },
+      "after": {
+       "dep": "13:50",
+       "arr": "14:06",
+       "route": "ふれあい号（柳津町） 支所本庁線 "
+      },
+      "notes": []
+     },
+     {
+      "from": "ふれあい館",
+      "to": "JA前",
+      "day": "tue",
+      "date": "2026-12-22",
+      "cond": "14:07よりあとに乗る",
+      "before": {
+       "dep": "14:10",
+       "arr": "14:12",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "after": {
+       "dep": "14:10",
+       "arr": "14:12",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "notes": []
+     },
+     {
+      "from": "五畳敷〔バス停〕",
+      "to": "小ノ川〔鈴木裕宅前〕",
+      "day": "mon",
+      "date": "2026-12-28",
+      "cond": "10:36までに着く",
+      "before": {
+       "dep": "10:20",
+       "arr": "10:31",
+       "route": "ふれあい号（柳津町） 支所本庁線 "
+      },
+      "after": {
+       "dep": "10:20",
+       "arr": "10:31",
+       "route": "ふれあい号（柳津町） 支所本庁線 "
+      },
+      "notes": []
+     }
+    ],
+    "better": [
+     {
+      "from": "郵便局前",
+      "to": "JA前",
+      "day": "tue",
+      "date": "2027-01-12",
+      "cond": "13:16までに着く",
+      "before": {
+       "dep": "10:42",
+       "arr": "10:42",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "after": {
+       "dep": "13:07",
+       "arr": "13:07",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "notes": []
+     },
+     {
+      "from": "岩坂町",
+      "to": "観光協会前",
+      "day": "fri",
+      "date": "2027-01-08",
+      "cond": "13:35までに着く",
+      "before": {
+       "dep": "11:17",
+       "arr": "11:17",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "after": {
+       "dep": "13:27",
+       "arr": "13:27",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "notes": []
+     },
+     {
+      "from": "中の橋",
+      "to": "岩坂町",
+      "day": "thu",
+      "date": "2027-02-04",
+      "cond": "10:09よりあとに乗る",
+      "before": {
+       "dep": "10:43",
+       "arr": "10:44",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "after": {
+       "dep": "10:13",
+       "arr": "10:14",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "会津柳津駅",
+      "to": "道の駅「会津柳津」",
+      "day": "thu",
+      "date": "2027-02-04",
+      "cond": "10:36よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "10:45",
+       "arr": "10:49",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "notes": []
+     },
+     {
+      "from": "中の橋",
+      "to": "岩坂町",
+      "day": "mon",
+      "date": "2027-02-01",
+      "cond": "10:17までに着く",
+      "before": null,
+      "after": {
+       "dep": "10:13",
+       "arr": "10:14",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "notes": []
+     },
+     {
+      "from": "JA前",
+      "to": "観光協会前",
+      "day": "thu",
+      "date": "2027-01-28",
+      "cond": "10:23までに着く",
+      "before": null,
+      "after": {
+       "dep": "10:12",
+       "arr": "10:14",
+       "route": "ふれあい号（柳津町） まちなか線 "
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 25,
+   "new_days": 29
+  }
  }
 ]

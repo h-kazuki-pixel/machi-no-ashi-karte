@@ -18,6 +18,7 @@
 - 鶴田町「鶴田町地域巡回バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 羽後交通株式会社「羽後交通（本荘地区）」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 羽後交通株式会社「羽後交通（田沢湖地区）」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
+- 柳津町「柳津町町民バス”ふれあい号”」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 米沢市「米沢市営バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 
 メタデータ（版の一覧・版のメモ・更新履歴など）は、GTFSデータリポジトリの付帯データ（CC BY 4.0）です（GTFSデータリポジトリ利用規約 第2条・第5条。制定 2023-01-23、改訂 2023-04-21。http://docs.gtfs-data.jp/site/kiyaku.pdf）。
