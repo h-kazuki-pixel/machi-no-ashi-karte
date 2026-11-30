@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-11-30T15:17:57+09:00",
+ "built_at": "2026-11-30T21:18:03+09:00",
  "prefs": [
   {
    "code": 1,
@@ -4297,6 +4297,13 @@
      "to": "2027-04-30",
      "published_at": "2026-10-04T14:57:16.584719+09:00",
      "path": "data/timetables/katoricity__katori-junkan/a61ce20b-76c8-4534-bda1-348756f97fda.json"
+    },
+    {
+     "uid": "fd59b684-86e5-4f26-b5d2-3f2dc7c0444a",
+     "from": "2026-12-01",
+     "to": "2027-04-30",
+     "published_at": "2026-11-30T18:53:32.295960+09:00",
+     "path": "data/timetables/katoricity__katori-junkan/fd59b684-86e5-4f26-b5d2-3f2dc7c0444a.json"
     }
    ],
    "revisions": [],
