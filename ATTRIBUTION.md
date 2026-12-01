@@ -11,11 +11,15 @@
 - 明光バス株式会社「明光バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 西尾市「名鉄東部交通バス」GTFSデータ（CC0 1.0） — https://creativecommons.org/publicdomain/zero/1.0/deed.ja
 - 大町市『特急バス「雷鳥ライナー」』GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
+- 産交バス「産交バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 新庄市「新庄市営バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 常滑市「コミュニティバスグルーン」GTFSデータ（CC0 1.0） — https://creativecommons.org/publicdomain/zero/1.0/deed.ja
+- とさでん交通株式会社「空港連絡バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
+- とさでん交通株式会社「路線バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 十和田観光電鉄株式会社「十和田観光電鉄（八戸～三沢空港線）」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 豊田市「とよたおいでんバス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 鶴田町「鶴田町地域巡回バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
+- 上田バス株式会社「路線バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 羽後交通株式会社「羽後交通（本荘地区）」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 羽後交通株式会社「羽後交通（田沢湖地区）」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 柳津町「柳津町町民バス”ふれあい号”」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja

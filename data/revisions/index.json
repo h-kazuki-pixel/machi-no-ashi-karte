@@ -1410,5 +1410,729 @@
    "old_days": 25,
    "new_days": 29
   }
+ },
+ {
+  "feed": "uedabus/noriai_bus",
+  "feed_name": "路線バス",
+  "operator": "上田バス株式会社",
+  "change_date": "2026-12-01",
+  "published_at": "2026-12-01T07:46:57.723746+09:00",
+  "first_seen_at": "2026-12-01T09:17:35+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/uedabus__noriai_bus/2026-12-01__54d7b015.json",
+  "old_uid": "6f17cfc8-697b-4106-bae1-4bfea6c0c70d",
+  "new_uid": "54d7b015-e2fb-413d-9209-f2721f27709d",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/uedabus__noriai_bus/2026-12-01__54d7b015.json",
+   "n": 200,
+   "counts": {
+    "same": 188,
+    "tiny": 9,
+    "cannot": 1,
+    "small": 2
+   },
+   "shares": {
+    "same": 0.94,
+    "tiny": 0.045,
+    "cannot": 0.005,
+    "small": 0.01
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "幸村の郷 夢工房前",
+      "to": "神科小学校前",
+      "day": "sun",
+      "date": "2026-11-22",
+      "cond": "10:59までに着く",
+      "before": {
+       "dep": "10:43",
+       "arr": "10:52",
+       "route": "菅平高原線"
+      },
+      "after": {
+       "dep": "10:43",
+       "arr": "10:52",
+       "route": "菅平高原線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "水出",
+      "to": "曲尾",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "12:04までに着く",
+      "before": {
+       "dep": "11:51",
+       "arr": "11:56",
+       "route": "傍陽線"
+      },
+      "after": {
+       "dep": "11:51",
+       "arr": "11:56",
+       "route": "傍陽線"
+      },
+      "notes": []
+     },
+     {
+      "from": "房山",
+      "to": "北上田",
+      "day": "wed",
+      "date": "2026-11-25",
+      "cond": "15:51よりあとに乗る",
+      "before": {
+       "dep": "15:53",
+       "arr": "15:55",
+       "route": "信州上田医療センター線"
+      },
+      "after": {
+       "dep": "15:53",
+       "arr": "15:55",
+       "route": "信州上田医療センター線"
+      },
+      "notes": []
+     }
+    ],
+    "tiny": [
+     {
+      "from": "寿町",
+      "to": "御岳堂",
+      "day": "thu",
+      "date": "2026-12-03",
+      "cond": "7:41よりあとに乗る",
+      "before": {
+       "dep": "7:50",
+       "arr": "7:52",
+       "route": "西丸子線"
+      },
+      "after": {
+       "dep": "7:48",
+       "arr": "7:51",
+       "route": "西丸子線"
+      },
+      "notes": []
+     },
+     {
+      "from": "原",
+      "to": "富士山",
+      "day": "tue",
+      "date": "2026-12-22",
+      "cond": "16:29よりあとに乗る",
+      "before": {
+       "dep": "16:30",
+       "arr": "16:34",
+       "route": "西丸子線"
+      },
+      "after": {
+       "dep": "16:29",
+       "arr": "16:33",
+       "route": "西丸子線"
+      },
+      "notes": []
+     },
+     {
+      "from": "中山",
+      "to": "生島足島神社前",
+      "day": "wed",
+      "date": "2026-11-11",
+      "cond": "7:50よりあとに乗る",
+      "before": {
+       "dep": "7:53",
+       "arr": "8:04",
+       "route": "西丸子線"
+      },
+      "after": {
+       "dep": "7:52",
+       "arr": "8:03",
+       "route": "西丸子線"
+      },
+      "notes": []
+     }
+    ],
+    "cannot": [
+     {
+      "from": "石神",
+      "to": "六丁目",
+      "day": "fri",
+      "date": "2026-11-06",
+      "cond": "15:11よりあとに乗る",
+      "before": {
+       "dep": "15:12",
+       "arr": "15:29",
+       "route": "西丸子線"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served"
+      ]
+     }
+    ],
+    "small": [
+     {
+      "from": "丸子中学校前",
+      "to": "丸子町",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "7:24よりあとに乗る",
+      "before": {
+       "dep": "7:27",
+       "arr": "7:35",
+       "route": "西丸子線"
+      },
+      "after": {
+       "dep": "7:27",
+       "arr": "7:29",
+       "route": "西丸子線"
+      },
+      "notes": []
+     },
+     {
+      "from": "寿町",
+      "to": "下之郷駅",
+      "day": "fri",
+      "date": "2026-11-06",
+      "cond": "9:52までに着く",
+      "before": {
+       "dep": "9:20",
+       "arr": "9:45",
+       "route": "西丸子線"
+      },
+      "after": {
+       "dep": "9:18",
+       "arr": "9:38",
+       "route": "西丸子線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 26
+  }
+ },
+ {
+  "feed": "tosaden-kotsu/GTFS-Tosadentraffic_Regularbus",
+  "feed_name": "路線バス",
+  "operator": "とさでん交通株式会社",
+  "change_date": "2026-12-01",
+  "published_at": "2026-12-01T04:05:42.809447+09:00",
+  "first_seen_at": "2026-12-01T09:17:35+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/tosaden-kotsu__GTFS-Tosadentraffic_Regularbus/2026-12-01__a64425d4.json",
+  "old_uid": "89ea5822-8509-43a5-b210-5a171e31f347",
+  "new_uid": "a64425d4-67dc-449a-ade6-576717fa6785",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/tosaden-kotsu__GTFS-Tosadentraffic_Regularbus/2026-12-01__a64425d4.json",
+   "n": 200,
+   "counts": {
+    "same": 198,
+    "tiny": 2
+   },
+   "shares": {
+    "same": 0.99,
+    "tiny": 0.01
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "愛宕町一丁目",
+      "to": "南はりまや橋",
+      "day": "sat",
+      "date": "2026-11-14",
+      "cond": "11:57までに着く",
+      "before": {
+       "dep": "11:47",
+       "arr": "11:53",
+       "route": "鳥越線"
+      },
+      "after": {
+       "dep": "11:47",
+       "arr": "11:53",
+       "route": "鳥越線"
+      },
+      "notes": []
+     },
+     {
+      "from": "北福井",
+      "to": "高知日赤",
+      "day": "sat",
+      "date": "2026-12-26",
+      "cond": "17:02までに着く",
+      "before": {
+       "dep": "16:46",
+       "arr": "17:00",
+       "route": "鳥越線"
+      },
+      "after": {
+       "dep": "16:46",
+       "arr": "17:00",
+       "route": "鳥越線"
+      },
+      "notes": []
+     },
+     {
+      "from": "城北中学校前",
+      "to": "福井",
+      "day": "sat",
+      "date": "2026-11-21",
+      "cond": "12:40よりあとに乗る",
+      "before": {
+       "dep": "12:47",
+       "arr": "12:51",
+       "route": "鳥越線"
+      },
+      "after": {
+       "dep": "12:47",
+       "arr": "12:51",
+       "route": "鳥越線"
+      },
+      "notes": []
+     }
+    ],
+    "tiny": [
+     {
+      "from": "中ノ橋",
+      "to": "東福井",
+      "day": "wed",
+      "date": "2026-11-18",
+      "cond": "7:34よりあとに乗る",
+      "before": {
+       "dep": "7:39",
+       "arr": "7:47",
+       "route": "鳥越線"
+      },
+      "after": {
+       "dep": "7:38",
+       "arr": "7:47",
+       "route": "鳥越線"
+      },
+      "notes": []
+     },
+     {
+      "from": "追手筋",
+      "to": "愛宕小橋",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "13:39までに着く",
+      "before": {
+       "dep": "12:58",
+       "arr": "13:03",
+       "route": "イオンモール高知線"
+      },
+      "after": {
+       "dep": "12:57",
+       "arr": "13:03",
+       "route": "イオンモール高知線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 29
+  }
+ },
+ {
+  "feed": "tosaden-kotsu/GTFS-Tosadentraffic_Airportbus",
+  "feed_name": "空港連絡バス",
+  "operator": "とさでん交通株式会社",
+  "change_date": "2026-12-01",
+  "published_at": "2026-12-01T04:05:34.954631+09:00",
+  "first_seen_at": "2026-12-01T09:17:35+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/2026-12-01__317db5c4.json",
+  "old_uid": "98c87b94-cb54-46a4-8bf4-8238ef8e8f38",
+  "new_uid": "317db5c4-cc3b-41d2-a9f4-8300c9032ec3",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/2026-12-01__317db5c4.json",
+   "n": 200,
+   "counts": {
+    "same": 185,
+    "small": 5,
+    "will_be_able": 5,
+    "better": 3,
+    "big": 2
+   },
+   "shares": {
+    "same": 0.925,
+    "small": 0.025,
+    "will_be_able": 0.025,
+    "better": 0.015,
+    "big": 0.01
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "知寄町二丁目",
+      "to": "高知龍馬空港",
+      "day": "mon",
+      "date": "2026-11-02",
+      "cond": "15:24までに着く",
+      "before": {
+       "dep": "15:00",
+       "arr": "15:20",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "15:00",
+       "arr": "15:20",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "葛島",
+      "to": "高知龍馬空港",
+      "day": "fri",
+      "date": "2026-12-18",
+      "cond": "12:02までに着く",
+      "before": {
+       "dep": "11:42",
+       "arr": "12:00",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "11:42",
+       "arr": "12:00",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "葛島",
+      "to": "高知龍馬空港",
+      "day": "fri",
+      "date": "2026-12-04",
+      "cond": "10:01よりあとに乗る",
+      "before": {
+       "dep": "10:02",
+       "arr": "10:20",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "10:02",
+       "arr": "10:20",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     }
+    ],
+    "small": [
+     {
+      "from": "宝永町",
+      "to": "高知龍馬空港",
+      "day": "sat",
+      "date": "2026-11-28",
+      "cond": "17:13よりあとに乗る",
+      "before": {
+       "dep": "17:18",
+       "arr": "17:41",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "17:38",
+       "arr": "18:01",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "葛島",
+      "to": "高知龍馬空港",
+      "day": "sat",
+      "date": "2026-11-07",
+      "cond": "17:20よりあとに乗る",
+      "before": {
+       "dep": "17:23",
+       "arr": "17:41",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "17:43",
+       "arr": "18:01",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "知寄町二丁目",
+      "to": "高知龍馬空港",
+      "day": "tue",
+      "date": "2026-11-17",
+      "cond": "17:11よりあとに乗る",
+      "before": {
+       "dep": "17:21",
+       "arr": "17:41",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "17:41",
+       "arr": "18:01",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "菜園場町",
+      "to": "高知龍馬空港",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "17:34よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "17:37",
+       "arr": "18:01",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "葛島",
+      "to": "高知龍馬空港",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "17:39よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "17:43",
+       "arr": "18:01",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "葛島",
+      "to": "高知龍馬空港",
+      "day": "tue",
+      "date": "2026-12-15",
+      "cond": "17:33よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "17:43",
+       "arr": "18:01",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     }
+    ],
+    "better": [
+     {
+      "from": "知寄町二丁目",
+      "to": "高知龍馬空港",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "18:10までに着く",
+      "before": {
+       "dep": "17:21",
+       "arr": "17:41",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "17:41",
+       "arr": "18:01",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "高知龍馬空港",
+      "to": "高知駅バスターミナル",
+      "day": "mon",
+      "date": "2026-12-28",
+      "cond": "17:30よりあとに乗る",
+      "before": {
+       "dep": "19:35",
+       "arr": "20:00",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "17:40",
+       "arr": "18:06",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "高知龍馬空港",
+      "to": "高知橋",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "17:32よりあとに乗る",
+      "before": {
+       "dep": "19:35",
+       "arr": "19:57",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "17:40",
+       "arr": "18:03",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "知寄町二丁目",
+      "to": "高知龍馬空港",
+      "day": "fri",
+      "date": "2026-10-30",
+      "cond": "17:42までに着く",
+      "before": {
+       "dep": "17:21",
+       "arr": "17:41",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "16:40",
+       "arr": "17:00",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "葛島",
+      "to": "高知龍馬空港",
+      "day": "fri",
+      "date": "2026-11-06",
+      "cond": "17:50までに着く",
+      "before": {
+       "dep": "17:23",
+       "arr": "17:41",
+       "route": "空港連絡バス"
+      },
+      "after": {
+       "dep": "16:42",
+       "arr": "17:00",
+       "route": "空港連絡バス"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 29
+  }
+ },
+ {
+  "feed": "sankobus/sankobus",
+  "feed_name": "産交バス",
+  "operator": "産交バス",
+  "change_date": "2026-12-04",
+  "published_at": "2026-12-01T04:05:52.690008+09:00",
+  "first_seen_at": "2026-12-01T09:17:35+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/sankobus__sankobus/2026-12-04__d1a08286.json",
+  "old_uid": "77470cfe-db72-4936-a394-d9f1fb183562",
+  "new_uid": "d1a08286-66f9-48d5-82c5-53aba89f8706",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/sankobus__sankobus/2026-12-04__d1a08286.json",
+   "n": 200,
+   "counts": {
+    "same": 199,
+    "will_be_able": 1
+   },
+   "shares": {
+    "same": 0.995,
+    "will_be_able": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "東町中央",
+      "to": "木山産交",
+      "day": "sun",
+      "date": "2026-11-01",
+      "cond": "9:52までに着く",
+      "before": {
+       "dep": "9:29",
+       "arr": "9:52",
+       "route": "K4-3：桜町バスターミナル→自衛隊～佐土原→木山"
+      },
+      "after": {
+       "dep": "9:29",
+       "arr": "9:52",
+       "route": "K4-3：桜町バスターミナル→自衛隊～佐土原→木山"
+      },
+      "notes": []
+     },
+     {
+      "from": "戸島駐車場前",
+      "to": "桜町バスターミナル",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "19:15までに着く",
+      "before": {
+       "dep": "18:09",
+       "arr": "19:09",
+       "route": "G2-3：戸島→託麻原本通～熊本整形→桜町バスターミナル"
+      },
+      "after": {
+       "dep": "18:09",
+       "arr": "19:09",
+       "route": "G2-3：戸島→託麻原本通～熊本整形→桜町バスターミナル"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "宮原温泉前",
+      "to": "シルバー人材センター入口",
+      "day": "sun",
+      "date": "2026-11-22",
+      "cond": "8:29よりあとに乗る",
+      "before": {
+       "dep": "8:29",
+       "arr": "8:41",
+       "route": "A5-1：桜町バスターミナル→植木～来民バイパス→山鹿温泉"
+      },
+      "after": {
+       "dep": "8:29",
+       "arr": "8:41",
+       "route": "A5-1：桜町バスターミナル→植木～来民バイパス→山鹿温泉"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "消防局防災センター前",
+      "to": "大江渡鹿",
+      "day": "sat",
+      "date": "2026-12-05",
+      "cond": "23:44よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "23:53",
+       "arr": "23:53",
+       "route": "G2-3：桜町バスターミナル→熊本整形～深夜→戸島駐車場前"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     }
+    ]
+   },
+   "old_days": 30,
+   "new_days": 26
+  }
  }
 ]

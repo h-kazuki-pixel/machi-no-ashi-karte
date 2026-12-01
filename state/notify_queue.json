@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "feed": "uedabus/noriai_bus",
+  "change_date": "2026-12-01",
+  "queued_at": "2026-12-01T09:17:35+09:00",
+  "after": null
+ },
+ {
+  "feed": "tosaden-kotsu/GTFS-Tosadentraffic_Regularbus",
+  "change_date": "2026-12-01",
+  "queued_at": "2026-12-01T09:17:35+09:00",
+  "after": null
+ },
+ {
+  "feed": "tosaden-kotsu/GTFS-Tosadentraffic_Airportbus",
+  "change_date": "2026-12-01",
+  "queued_at": "2026-12-01T09:17:35+09:00",
+  "after": null
+ },
+ {
+  "feed": "sankobus/sankobus",
+  "change_date": "2026-12-04",
+  "queued_at": "2026-12-01T09:17:35+09:00",
+  "after": null
+ }
+]

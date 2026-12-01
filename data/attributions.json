@@ -74,6 +74,14 @@
    "text": "大町市『特急バス「雷鳥ライナー」』GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "sankobus/sankobus",
+   "operator": "産交バス",
+   "feed_name": "産交バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "産交バス「産交バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "shinjocity/ShinjoCity",
    "operator": "新庄市",
    "feed_name": "新庄市営バス",
@@ -88,6 +96,22 @@
    "license": "CC0 1.0",
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
    "text": "常滑市「コミュニティバスグルーン」GTFSデータ（CC0 1.0）"
+  },
+  {
+   "feed": "tosaden-kotsu/GTFS-Tosadentraffic_Airportbus",
+   "operator": "とさでん交通株式会社",
+   "feed_name": "空港連絡バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "とさでん交通株式会社「空港連絡バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
+   "feed": "tosaden-kotsu/GTFS-Tosadentraffic_Regularbus",
+   "operator": "とさでん交通株式会社",
+   "feed_name": "路線バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "とさでん交通株式会社「路線バス」GTFSデータ（CC BY 4.0）"
   },
   {
    "feed": "towadakankodentetsu/toutetsu_airport_line",
@@ -112,6 +136,14 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "text": "鶴田町「鶴田町地域巡回バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
+   "feed": "uedabus/noriai_bus",
+   "operator": "上田バス株式会社",
+   "feed_name": "路線バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "上田バス株式会社「路線バス」GTFSデータ（CC BY 4.0）"
   },
   {
    "feed": "ugokotsu/ugokotsu_honjo",

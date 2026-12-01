@@ -28073,32 +28073,6 @@
   "2028-05-17",
   "2026-10-25"
  ],
- "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/98c87b94-cb54-46a4-8bf4-8238ef8e8f38.json": [
-  6298,
-  21,
-  27,
-  [
-   [
-    "2026-11-01",
-    "2026-12-31"
-   ]
-  ],
-  "2028-05-17",
-  "2026-10-25"
- ],
- "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Regularbus/89ea5822-8509-43a5-b210-5a171e31f347.json": [
-  426343,
-  718,
-  820,
-  [
-   [
-    "2026-10-25",
-    "2027-09-30"
-   ]
-  ],
-  "2028-05-17",
-  "2026-10-25"
- ],
  "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Streetcar/e30063ee-668f-4a14-b280-743910b85c51.json": [
   333479,
   1024,
@@ -30046,19 +30020,6 @@
    [
     "2027-01-02",
     "2027-12-30"
-   ]
-  ],
-  "2028-05-17",
-  "2026-10-25"
- ],
- "data/timetables/uedabus__noriai_bus/6f17cfc8-697b-4106-bae1-4bfea6c0c70d.json": [
-  112393,
-  307,
-  360,
-  [
-   [
-    "2026-10-25",
-    "2027-09-30"
    ]
   ],
   "2028-05-17",
@@ -33035,19 +32996,6 @@
   "2028-05-18",
   "2026-10-26"
  ],
- "data/timetables/sankobus__sankobus/ebbeadf0-5ff5-4b17-b9ac-dbf3ac0a366d.json": [
-  6780838,
-  14176,
-  4643,
-  [
-   [
-    "2026-11-04",
-    "2027-02-26"
-   ]
-  ],
-  "2028-05-18",
-  "2026-10-26"
- ],
  "data/timetables/keneibus__nagasaki-kenei-bus/777232ab-37e2-43fe-b1b4-4097dc10c255.json": [
   2113124,
   5367,
@@ -33386,5 +33334,57 @@
   ],
   "2028-05-23",
   "2026-10-31"
+ ],
+ "data/timetables/sankobus__sankobus/d1a08286-66f9-48d5-82c5-53aba89f8706.json": [
+  7521939,
+  15973,
+  4643,
+  [
+   [
+    "2026-12-01",
+    "2027-03-04"
+   ]
+  ],
+  "2028-05-24",
+  "2026-11-01"
+ ],
+ "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/317db5c4-cc3b-41d2-a9f4-8300c9032ec3.json": [
+  11085,
+  44,
+  27,
+  [
+   [
+    "2026-12-01",
+    "2027-01-15"
+   ]
+  ],
+  "2028-05-24",
+  "2026-11-01"
+ ],
+ "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Regularbus/a64425d4-67dc-449a-ade6-576717fa6785.json": [
+  426277,
+  718,
+  820,
+  [
+   [
+    "2026-12-01",
+    "2027-09-30"
+   ]
+  ],
+  "2028-05-24",
+  "2026-11-01"
+ ],
+ "data/timetables/uedabus__noriai_bus/54d7b015-e2fb-413d-9209-f2721f27709d.json": [
+  112088,
+  307,
+  358,
+  [
+   [
+    "2026-12-01",
+    "2027-11-30"
+   ]
+  ],
+  "2028-05-24",
+  "2026-11-01"
  ]
 }

@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-01T03:29:24+09:00",
+ "built_at": "2026-12-01T09:25:08+09:00",
  "prefs": [
   {
    "code": 1,
@@ -11193,14 +11193,20 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "ebbeadf0-5ff5-4b17-b9ac-dbf3ac0a366d",
-     "from": "2026-11-04",
-     "to": "2027-02-26",
-     "published_at": "2026-11-25T04:05:53.534026+09:00",
-     "path": "data/timetables/sankobus__sankobus/ebbeadf0-5ff5-4b17-b9ac-dbf3ac0a366d.json"
+     "uid": "d1a08286-66f9-48d5-82c5-53aba89f8706",
+     "from": "2026-12-01",
+     "to": "2027-03-04",
+     "published_at": "2026-12-01T04:05:52.690008+09:00",
+     "path": "data/timetables/sankobus__sankobus/d1a08286-66f9-48d5-82c5-53aba89f8706.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-04",
+     "path": "data/revisions/sankobus__sankobus/2026-12-04__d1a08286.json",
+     "published_at": "2026-12-01T04:05:52.690008+09:00"
+    }
+   ],
    "daily": true
   },
   {
@@ -13733,16 +13739,22 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "98c87b94-cb54-46a4-8bf4-8238ef8e8f38",
-     "from": "2026-11-01",
-     "to": "2026-12-31",
-     "published_at": "2026-11-01T04:05:38.660776+09:00",
-     "path": "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/98c87b94-cb54-46a4-8bf4-8238ef8e8f38.json"
+     "uid": "317db5c4-cc3b-41d2-a9f4-8300c9032ec3",
+     "from": "2026-12-01",
+     "to": "2027-01-15",
+     "published_at": "2026-12-01T04:05:34.954631+09:00",
+     "path": "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/317db5c4-cc3b-41d2-a9f4-8300c9032ec3.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-01",
+     "path": "data/revisions/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/2026-12-01__317db5c4.json",
+     "published_at": "2026-12-01T04:05:34.954631+09:00"
+    }
+   ],
    "lead": {
-    "n": 11,
+    "n": 12,
     "late": 0,
     "censored": 3,
     "median": 7,
@@ -13760,19 +13772,25 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "89ea5822-8509-43a5-b210-5a171e31f347",
-     "from": "2026-10-01",
+     "uid": "a64425d4-67dc-449a-ade6-576717fa6785",
+     "from": "2026-12-01",
      "to": "2027-10-03",
-     "published_at": "2026-10-01T04:05:41.314049+09:00",
-     "path": "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Regularbus/89ea5822-8509-43a5-b210-5a171e31f347.json"
+     "published_at": "2026-12-01T04:05:42.809447+09:00",
+     "path": "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Regularbus/a64425d4-67dc-449a-ade6-576717fa6785.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-01",
+     "path": "data/revisions/tosaden-kotsu__GTFS-Tosadentraffic_Regularbus/2026-12-01__a64425d4.json",
+     "published_at": "2026-12-01T04:05:42.809447+09:00"
+    }
+   ],
    "lead": {
-    "n": 3,
+    "n": 4,
     "late": 0,
     "censored": 0,
-    "median": 9,
+    "median": 4,
     "earliest": 16,
     "latest": 0
    }
@@ -14711,18 +14729,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "6f17cfc8-697b-4106-bae1-4bfea6c0c70d",
-     "from": "2026-10-01",
-     "to": "2027-09-30",
-     "published_at": "2026-09-15T17:46:55.108830+09:00",
-     "path": "data/timetables/uedabus__noriai_bus/6f17cfc8-697b-4106-bae1-4bfea6c0c70d.json"
+     "uid": "54d7b015-e2fb-413d-9209-f2721f27709d",
+     "from": "2026-12-01",
+     "to": "2027-11-30",
+     "published_at": "2026-12-01T07:46:57.723746+09:00",
+     "path": "data/timetables/uedabus__noriai_bus/54d7b015-e2fb-413d-9209-f2721f27709d.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-01",
+     "path": "data/revisions/uedabus__noriai_bus/2026-12-01__54d7b015.json",
+     "published_at": "2026-12-01T07:46:57.723746+09:00"
+    }
+   ],
    "lead": {
-    "n": 0,
+    "n": 1,
     "late": 0,
-    "censored": 0
+    "censored": 0,
+    "leads": [
+     0
+    ]
    }
   },
   {
