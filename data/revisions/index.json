@@ -2478,5 +2478,383 @@
    "old_days": 33,
    "new_days": 29
   }
+ },
+ {
+  "feed": "tateyamatown/tateyama",
+  "feed_name": "立山町営バス",
+  "operator": "立山町",
+  "change_date": "2026-12-02",
+  "published_at": "2026-12-02T11:58:15.309876+09:00",
+  "first_seen_at": "2026-12-02T15:17:36+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "path": "data/revisions/tateyamatown__tateyama/2026-12-02__6ad0f880.json",
+  "old_uid": "7073f1e0-a326-4aa5-a3c2-5190642880ae",
+  "new_uid": "6ad0f880-7104-483b-97ac-edf660eeb7ec",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/tateyamatown__tateyama/2026-12-02__6ad0f880.json",
+   "n": 200,
+   "counts": {
+    "same": 125,
+    "better": 11,
+    "big": 24,
+    "tiny": 27,
+    "will_be_able": 10,
+    "small": 3
+   },
+   "shares": {
+    "same": 0.625,
+    "better": 0.055,
+    "big": 0.12,
+    "tiny": 0.135,
+    "will_be_able": 0.05,
+    "small": 0.015
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "金剛新",
+      "to": "江崎口",
+      "day": "fri",
+      "date": "2026-11-20",
+      "cond": "6:49までに着く",
+      "before": {
+       "dep": "6:40",
+       "arr": "6:41",
+       "route": "伊勢屋（白岩→五百石駅）"
+      },
+      "after": {
+       "dep": "6:40",
+       "arr": "6:41",
+       "route": "伊勢屋（白岩→五百石駅）"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "小見口",
+      "to": "KOTELO",
+      "day": "thu",
+      "date": "2026-11-12",
+      "cond": "16:17よりあとに乗る",
+      "before": {
+       "dep": "16:19",
+       "arr": "16:20",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "after": {
+       "dep": "16:19",
+       "arr": "16:20",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "notes": []
+     },
+     {
+      "from": "KOTELO",
+      "to": "雄山神社前",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "16:11よりあとに乗る",
+      "before": {
+       "dep": "16:20",
+       "arr": "16:23",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "after": {
+       "dep": "16:20",
+       "arr": "16:23",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "notes": []
+     }
+    ],
+    "better": [
+     {
+      "from": "KOTELO",
+      "to": "小見口",
+      "day": "wed",
+      "date": "2026-12-16",
+      "cond": "9:51までに着く",
+      "before": {
+       "dep": "9:11",
+       "arr": "9:12",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "after": {
+       "dep": "9:43",
+       "arr": "9:44",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "notes": []
+     },
+     {
+      "from": "雄山神社前",
+      "to": "芦峅寺",
+      "day": "wed",
+      "date": "2026-12-09",
+      "cond": "9:22までに着く",
+      "before": {
+       "dep": "8:09",
+       "arr": "8:10",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "after": {
+       "dep": "9:16",
+       "arr": "9:17",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "notes": []
+     },
+     {
+      "from": "雄山神社前",
+      "to": "芦峅寺",
+      "day": "sat",
+      "date": "2026-12-05",
+      "cond": "9:19までに着く",
+      "before": {
+       "dep": "8:09",
+       "arr": "8:10",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "after": {
+       "dep": "9:16",
+       "arr": "9:17",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "KOTELO",
+      "to": "雄山神社前",
+      "day": "wed",
+      "date": "2026-11-18",
+      "cond": "10:32までに着く",
+      "before": {
+       "dep": "10:22",
+       "arr": "10:25",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "after": {
+       "dep": "9:13",
+       "arr": "9:16",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "notes": []
+     },
+     {
+      "from": "小見口",
+      "to": "千垣駅前",
+      "day": "fri",
+      "date": "2026-10-30",
+      "cond": "14:12よりあとに乗る",
+      "before": {
+       "dep": "14:12",
+       "arr": "14:13",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "after": {
+       "dep": "15:45",
+       "arr": "15:46",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "小見口",
+      "to": "千垣駅前",
+      "day": "sat",
+      "date": "2026-11-28",
+      "cond": "9:11よりあとに乗る",
+      "before": {
+       "dep": "9:12",
+       "arr": "9:13",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "after": {
+       "dep": "9:44",
+       "arr": "9:45",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "notes": []
+     }
+    ],
+    "tiny": [
+     {
+      "from": "芦峅ふるさと交流館前",
+      "to": "小見口",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "15:47までに着く",
+      "before": {
+       "dep": "15:40",
+       "arr": "15:42",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "after": {
+       "dep": "15:43",
+       "arr": "15:45",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "小見口",
+      "to": "千垣駅前",
+      "day": "fri",
+      "date": "2026-11-27",
+      "cond": "15:50までに着く",
+      "before": {
+       "dep": "15:42",
+       "arr": "15:43",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "after": {
+       "dep": "15:45",
+       "arr": "15:46",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "雄山神社前",
+      "to": "千垣駅前",
+      "day": "thu",
+      "date": "2026-11-19",
+      "cond": "15:28よりあとに乗る",
+      "before": {
+       "dep": "15:38",
+       "arr": "15:43",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "after": {
+       "dep": "15:41",
+       "arr": "15:46",
+       "route": "芦峅寺（芦峅寺→千垣駅前）"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "千垣",
+      "to": "芦峅ふるさと交流館前",
+      "day": "tue",
+      "date": "2026-12-15",
+      "cond": "13:32よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "13:40",
+       "arr": "13:43",
+       "route": "芦峅寺（岩峅寺駅→芦峅寺）"
+      },
+      "notes": [
+       "route_starts",
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "小見口",
+      "to": "岩峅寺駅",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "13:16までに着く",
+      "before": null,
+      "after": {
+       "dep": "12:54",
+       "arr": "13:06",
+       "route": "芦峅寺（芦峅寺→岩峅寺駅）"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     },
+     {
+      "from": "KOTELO",
+      "to": "千垣",
+      "day": "wed",
+      "date": "2026-12-16",
+      "cond": "11:03よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "11:11",
+       "arr": "11:13",
+       "route": "芦峅寺（芦峅寺→岩峅寺駅）"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     }
+    ],
+    "small": [
+     {
+      "from": "KOTELO",
+      "to": "芦峅ふるさと交流館前",
+      "day": "sat",
+      "date": "2026-11-14",
+      "cond": "14:05までに着く",
+      "before": {
+       "dep": "14:04",
+       "arr": "14:05",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "after": {
+       "dep": "13:59",
+       "arr": "14:00",
+       "route": "芦峅寺（岩峅寺駅→芦峅寺）"
+      },
+      "notes": []
+     },
+     {
+      "from": "芦峅寺口",
+      "to": "雄山神社前",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "9:24までに着く",
+      "before": {
+       "dep": "9:21",
+       "arr": "9:22",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "after": {
+       "dep": "9:15",
+       "arr": "9:16",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "notes": []
+     },
+     {
+      "from": "小見口",
+      "to": "芦峅寺口",
+      "day": "wed",
+      "date": "2026-10-28",
+      "cond": "9:30までに着く",
+      "before": {
+       "dep": "9:18",
+       "arr": "9:21",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "after": {
+       "dep": "9:12",
+       "arr": "9:15",
+       "route": "芦峅寺（千垣駅前→芦峅寺）"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 28,
+   "new_days": 21
+  }
  }
 ]

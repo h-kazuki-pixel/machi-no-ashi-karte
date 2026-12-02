@@ -106,6 +106,14 @@
    "text": "神姫観光「LIMON GOLDEN ROUTE」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "tateyamatown/tateyama",
+   "operator": "立山町",
+   "feed_name": "立山町営バス",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "text": "立山町「立山町営バス」GTFSデータ（CC0 1.0）"
+  },
+  {
    "feed": "tokonamecity/Gruun",
    "operator": "常滑市",
    "feed_name": "コミュニティバスグルーン",

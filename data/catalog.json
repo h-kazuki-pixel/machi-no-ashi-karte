@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-02T09:19:20+09:00",
+ "built_at": "2026-12-02T15:18:02+09:00",
  "prefs": [
   {
    "code": 1,
@@ -13148,19 +13148,25 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "7073f1e0-a326-4aa5-a3c2-5190642880ae",
-     "from": "2026-10-13",
+     "uid": "6ad0f880-7104-483b-97ac-edf660eeb7ec",
+     "from": "2026-12-02",
      "to": "2027-03-31",
-     "published_at": "2026-09-16T14:35:12.479575+09:00",
-     "path": "data/timetables/tateyamatown__tateyama/7073f1e0-a326-4aa5-a3c2-5190642880ae.json"
+     "published_at": "2026-12-02T11:58:15.309876+09:00",
+     "path": "data/timetables/tateyamatown__tateyama/6ad0f880-7104-483b-97ac-edf660eeb7ec.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-02",
+     "path": "data/revisions/tateyamatown__tateyama/2026-12-02__6ad0f880.json",
+     "published_at": "2026-12-02T11:58:15.309876+09:00"
+    }
+   ],
    "lead": {
-    "n": 8,
+    "n": 9,
     "late": 0,
     "censored": 0,
-    "median": 10,
+    "median": 5,
     "earliest": 27,
     "latest": 0
    }
