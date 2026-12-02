@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-02T15:18:02+09:00",
+ "built_at": "2026-12-02T21:18:05+09:00",
  "prefs": [
   {
    "code": 1,
@@ -14044,11 +14044,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "3f721a67-e4e5-4335-8421-f98010b720ec",
-     "from": "2026-04-01",
+     "uid": "5df99ce7-f04c-4bf2-bd57-fd17cdfb77e3",
+     "from": "2026-12-02",
      "to": "2027-03-31",
-     "published_at": "2026-03-19T20:35:12.343131+09:00",
-     "path": "data/timetables/toyamacity__horikawaminamicommunitybus/3f721a67-e4e5-4335-8421-f98010b720ec.json"
+     "published_at": "2026-12-02T18:36:55.272258+09:00",
+     "path": "data/timetables/toyamacity__horikawaminamicommunitybus/5df99ce7-f04c-4bf2-bd57-fd17cdfb77e3.json"
     }
    ],
    "revisions": [],
@@ -14089,11 +14089,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "9f285d88-b5aa-4403-a235-2681cf677537",
-     "from": "2026-04-01",
+     "uid": "cd7179eb-bf36-46a8-988c-5cb5cfd4e3ec",
+     "from": "2026-12-02",
      "to": "2027-03-31",
-     "published_at": "2026-03-19T20:20:25.869811+09:00",
-     "path": "data/timetables/toyamacity__kurehaikiikibus/9f285d88-b5aa-4403-a235-2681cf677537.json"
+     "published_at": "2026-12-02T18:35:02.728134+09:00",
+     "path": "data/timetables/toyamacity__kurehaikiikibus/cd7179eb-bf36-46a8-988c-5cb5cfd4e3ec.json"
     }
    ],
    "revisions": [],
