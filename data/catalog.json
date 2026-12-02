@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-02T03:29:25+09:00",
+ "built_at": "2026-12-02T09:19:20+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5914,14 +5914,20 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "068c4b20-17eb-4724-be17-b67af4b10890",
-     "from": "2026-11-23",
-     "to": "2027-03-02",
-     "published_at": "2026-11-25T04:05:47.387631+09:00",
-     "path": "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/068c4b20-17eb-4724-be17-b67af4b10890.json"
+     "uid": "c50be81e-75dd-46cd-b833-88b31fe5e1b0",
+     "from": "2026-12-02",
+     "to": "2027-03-05",
+     "published_at": "2026-12-02T04:05:44.267896+09:00",
+     "path": "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/c50be81e-75dd-46cd-b833-88b31fe5e1b0.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-02",
+     "path": "data/revisions/kumamotodentetsu__kumamotodentetsu-bus/2026-12-02__c50be81e.json",
+     "published_at": "2026-12-02T04:05:44.267896+09:00"
+    }
+   ],
    "daily": true
   },
   {
@@ -11943,7 +11949,7 @@
   },
   {
    "feed": "shinkikanko/limonbus",
-   "name": "Limon Bus",
+   "name": "LIMON GOLDEN ROUTE",
    "operator": "神姫観光",
    "pref": 27,
    "license": "CC BY 4.0",
@@ -11956,15 +11962,28 @@
      "to": "2027-03-31",
      "published_at": "2026-03-27T14:50:09.612935+09:00",
      "path": "data/timetables/shinkikanko__limonbus/885b89e7-b28a-4387-a9ec-20f27e3c318c.json"
+    },
+    {
+     "uid": "c378cd95-e1d0-4a1c-b845-650770608d8d",
+     "from": "2026-12-16",
+     "to": "2027-03-15",
+     "published_at": "2026-12-02T06:33:27.773801+09:00",
+     "path": "data/timetables/shinkikanko__limonbus/c378cd95-e1d0-4a1c-b845-650770608d8d.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-16",
+     "path": "data/revisions/shinkikanko__limonbus/2026-12-16__c378cd95.json",
+     "published_at": "2026-12-02T06:33:27.773801+09:00"
+    }
+   ],
    "lead": {
-    "n": 4,
+    "n": 5,
     "late": 0,
     "censored": 0,
-    "median": 4,
-    "earliest": 5,
+    "median": 5,
+    "earliest": 14,
     "latest": -3
    }
   },

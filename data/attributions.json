@@ -50,6 +50,14 @@
    "text": "熊本バス「熊本バス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "kumamotodentetsu/kumamotodentetsu-bus",
+   "operator": "熊本電鉄",
+   "feed_name": "熊本電鉄バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "熊本電鉄「熊本電鉄バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "meikobus/meikobus",
    "operator": "明光バス株式会社",
    "feed_name": "明光バス",
@@ -88,6 +96,14 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "text": "新庄市「新庄市営バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
+   "feed": "shinkikanko/limonbus",
+   "operator": "神姫観光",
+   "feed_name": "LIMON GOLDEN ROUTE",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "神姫観光「LIMON GOLDEN ROUTE」GTFSデータ（CC BY 4.0）"
   },
   {
    "feed": "tokonamecity/Gruun",

@@ -2134,5 +2134,349 @@
    "old_days": 30,
    "new_days": 26
   }
+ },
+ {
+  "feed": "shinkikanko/limonbus",
+  "feed_name": "LIMON GOLDEN ROUTE",
+  "operator": "神姫観光",
+  "change_date": "2026-12-16",
+  "published_at": "2026-12-02T06:33:27.773801+09:00",
+  "first_seen_at": "2026-12-02T09:17:37+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/shinkikanko__limonbus/2026-12-16__c378cd95.json",
+  "old_uid": "885b89e7-b28a-4387-a9ec-20f27e3c318c",
+  "new_uid": "c378cd95-e1d0-4a1c-b845-650770608d8d",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/shinkikanko__limonbus/2026-12-16__c378cd95.json",
+   "n": 200,
+   "counts": {
+    "same": 167,
+    "cannot": 17,
+    "will_be_able": 8,
+    "small": 8
+   },
+   "shares": {
+    "same": 0.835,
+    "cannot": 0.085,
+    "will_be_able": 0.04,
+    "small": 0.04
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "河口湖駅",
+      "to": "ハイランドリゾートホテル＆スパ",
+      "day": "sat",
+      "date": "2026-11-21",
+      "cond": "16:07までに着く",
+      "before": {
+       "dep": "15:45",
+       "arr": "16:00",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": {
+       "dep": "15:45",
+       "arr": "16:00",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "河口湖駅",
+      "to": "東京八重洲",
+      "day": "sun",
+      "date": "2026-12-20",
+      "cond": "18:45までに着く",
+      "before": {
+       "dep": "15:45",
+       "arr": "18:40",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": {
+       "dep": "15:45",
+       "arr": "18:40",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "金沢駅",
+      "to": "京都駅",
+      "day": "sat",
+      "date": "2026-11-14",
+      "cond": "13:15よりあとに乗る",
+      "before": {
+       "dep": "13:20",
+       "arr": "17:40",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": {
+       "dep": "13:20",
+       "arr": "17:40",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "cannot": [
+     {
+      "from": "平湯",
+      "to": "松本",
+      "day": "thu",
+      "date": "2026-11-12",
+      "cond": "9:54よりあとに乗る",
+      "before": {
+       "dep": "9:55",
+       "arr": "11:15",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": null,
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "松本",
+      "to": "ひだホテルプラザ",
+      "day": "mon",
+      "date": "2026-11-30",
+      "cond": "17:04までに着く",
+      "before": {
+       "dep": "14:15",
+       "arr": "17:00",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": null,
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "高山駅",
+      "to": "ハイランドリゾートホテル＆スパ",
+      "day": "fri",
+      "date": "2026-11-20",
+      "cond": "8:50よりあとに乗る",
+      "before": {
+       "dep": "8:50",
+       "arr": "16:00",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": null,
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "東京八重洲",
+      "to": "河口湖駅",
+      "day": "mon",
+      "date": "2027-01-04",
+      "cond": "7:41よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "7:50",
+       "arr": "11:45",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "東京八重洲",
+      "to": "ハイランドリゾートホテル＆スパ",
+      "day": "tue",
+      "date": "2026-12-22",
+      "cond": "7:47よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "7:50",
+       "arr": "11:30",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "東京八重洲",
+      "to": "河口湖駅",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "7:49よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "7:50",
+       "arr": "11:45",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "small": [
+     {
+      "from": "東京八重洲",
+      "to": "河口湖駅",
+      "day": "tue",
+      "date": "2027-01-19",
+      "cond": "11:48までに着く",
+      "before": {
+       "dep": "7:40",
+       "arr": "11:45",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": {
+       "dep": "7:50",
+       "arr": "11:45",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "東京八重洲",
+      "to": "ハイランドリゾートホテル＆スパ",
+      "day": "tue",
+      "date": "2026-11-24",
+      "cond": "11:38までに着く",
+      "before": {
+       "dep": "7:40",
+       "arr": "11:30",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": {
+       "dep": "7:50",
+       "arr": "11:30",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "東京八重洲",
+      "to": "ハイランドリゾートホテル＆スパ",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "11:40までに着く",
+      "before": {
+       "dep": "7:40",
+       "arr": "11:30",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "after": {
+       "dep": "7:50",
+       "arr": "11:30",
+       "route": "LIMON GOLDEN ROUTE"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 34,
+   "new_days": 16
+  }
+ },
+ {
+  "feed": "kumamotodentetsu/kumamotodentetsu-bus",
+  "feed_name": "熊本電鉄バス",
+  "operator": "熊本電鉄",
+  "change_date": "2026-12-02",
+  "published_at": "2026-12-02T04:05:44.267896+09:00",
+  "first_seen_at": "2026-12-02T09:17:37+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/kumamotodentetsu__kumamotodentetsu-bus/2026-12-02__c50be81e.json",
+  "old_uid": "a8a76489-869c-4472-ae1a-366c502eab23",
+  "new_uid": "c50be81e-75dd-46cd-b833-88b31fe5e1b0",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/kumamotodentetsu__kumamotodentetsu-bus/2026-12-02__c50be81e.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "東京エレクトロン九州前",
+      "to": "原水駅（終点）",
+      "day": "wed",
+      "date": "2026-11-04",
+      "cond": "20:09までに着く",
+      "before": {
+       "dep": "19:54",
+       "arr": "20:03",
+       "route": "SC：原水駅北口→ソニーセミコン→東京エレクトロン→原水駅北口"
+      },
+      "after": {
+       "dep": "19:54",
+       "arr": "20:03",
+       "route": "SC：原水駅北口→ソニーセミコン→東京エレクトロン→原水駅北口"
+      },
+      "notes": []
+     },
+     {
+      "from": "万石",
+      "to": "武蔵中学校前",
+      "day": "sun",
+      "date": "2026-12-20",
+      "cond": "18:16までに着く",
+      "before": {
+       "dep": "17:51",
+       "arr": "18:12",
+       "route": "C9-2：桜町バスターミナル→水道町→三軒町→清水ヶ丘→楠団地→光の森駅"
+      },
+      "after": {
+       "dep": "17:51",
+       "arr": "18:12",
+       "route": "C9-2：桜町バスターミナル→水道町→三軒町→清水ヶ丘→楠団地→光の森駅"
+      },
+      "notes": []
+     },
+     {
+      "from": "武蔵ヶ丘四丁目",
+      "to": "藤崎宮前",
+      "day": "wed",
+      "date": "2026-11-04",
+      "cond": "18:19よりあとに乗る",
+      "before": {
+       "dep": "18:28",
+       "arr": "19:03",
+       "route": "C7-5：下群→楠団地→麻生田小→清水ヶ丘→三軒町→水道町→桜町バスターミナル→熊本駅前"
+      },
+      "after": {
+       "dep": "18:28",
+       "arr": "19:03",
+       "route": "C7-5：下群→楠団地→麻生田小→清水ヶ丘→三軒町→水道町→桜町バスターミナル→熊本駅前"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 29
+  }
  }
 ]
