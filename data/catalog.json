@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-02T21:18:05+09:00",
+ "built_at": "2026-12-03T03:29:51+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5126,13 +5126,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "9df3510c-4c10-4cad-9e4f-38e1de38a718",
-     "from": "2026-12-01",
-     "to": "2027-03-13",
-     "published_at": "2026-11-20T15:39:59.913077+09:00",
-     "path": "data/timetables/kochi-ekimae-kanko__GTFS-Ekimae_Expressbus/9df3510c-4c10-4cad-9e4f-38e1de38a718.json"
-    },
     {
      "uid": "78ad0760-238f-4b0e-89e3-279341c2d7f0",
      "from": "2026-12-03",
