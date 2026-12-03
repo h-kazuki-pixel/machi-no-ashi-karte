@@ -1,16 +1,19 @@
 {
- "last_checked_at": "2026-12-03T21:17:36+09:00",
+ "last_checked_at": "2026-12-04T03:17:35+09:00",
  "bootstrap": "調査(2026-11-23)の版の一覧から始めた",
- "last_run_started_at": "2026-12-03T21:17:36+09:00",
- "last_run_finished_at": "2026-12-03T21:18:18+09:00",
+ "last_run_started_at": "2026-12-04T03:17:35+09:00",
+ "last_run_finished_at": "2026-12-04T03:29:47+09:00",
  "last_run_mode": "normal",
- "last_run_errors": [],
+ "last_run_errors": [
+  "hakubavalley/bus-hakubavalley-nagano-jp c5bb12c1 の印: <HTTPError 404: 'Not Found'>",
+  "keneibus/nagasaki-kenei-bus 9dc8e290 の印: <HTTPError 404: 'Not Found'>"
+ ],
  "feeds_total": 614,
- "versions_seen": 10183,
+ "versions_seen": 10184,
  "revisions": 27,
- "last_etag_check_at": "2026-12-03T03:17:49+09:00",
+ "last_etag_check_at": "2026-12-04T03:17:35+09:00",
  "last_etag_check": {
-  "versions": 575,
+  "versions": 579,
   "changed": 1
  },
  "last_full_check_at": "2026-11-29T09:04:25+09:00"

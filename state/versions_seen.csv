@@ -10182,3 +10182,4 @@ sankobus/sankobus,0b9a70b7-e248-42d4-82b3-34534840fe33,2026-12-03T09:17:36+09:00
 ryugasakicity/Ryugasakishi-communitybus,3e4d1383-8fc4-4b2c-8ede-ba313764a72b,2026-12-03T15:17:38+09:00,watch,2026-12-03T09:56:01.492724+09:00,2025-09-01,2027-12-31,current,その他,CC BY 4.0,B,,,,
 kuroiwa-kanko/GTFS-Kuroiwakanko_Localbus,32833e32-8361-4631-921e-67541648ccd4,2026-12-03T15:17:38+09:00,watch,2026-12-03T10:52:06.291172+09:00,2026-12-01,2027-03-26,current,臨時ダイヤ,CC BY 4.0,B,,,,
 chitetsu/chitetsubus,9bd95860-00c5-447c-bec9-c5a542006021,2026-12-03T21:17:36+09:00,watch,2026-12-03T21:00:39.356954+09:00,2026-12-03,2027-12-02,current,その他,CC0 1.0,A,2026-12-05,2,data/revisions/chitetsu__chitetsubus/2026-12-05__9bd95860.json,
+hakubavalley/bus-hakubavalley-nagano-jp,2b29dc4b-2d67-440a-bb9a-dcea0e939000,2026-12-04T03:17:35+09:00,watch,2026-12-03T21:35:19.184552+09:00,2026-12-14,2027-04-06,next_1,時刻表+路線+停留所+運賃+期間,CC BY 4.0,C,,,,

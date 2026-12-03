@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-03T21:18:19+09:00",
+ "built_at": "2026-12-04T03:29:47+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1739,11 +1739,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "c5bb12c1-ddcf-4bd2-87f4-5f19c0a21c0d",
+     "uid": "2b29dc4b-2d67-440a-bb9a-dcea0e939000",
      "from": "2026-12-14",
-     "to": "2027-04-26",
-     "published_at": "2026-11-18T15:37:44.691008+09:00",
-     "path": "data/timetables/hakubavalley__bus-hakubavalley-nagano-jp/c5bb12c1-ddcf-4bd2-87f4-5f19c0a21c0d.json"
+     "to": "2027-04-06",
+     "published_at": "2026-12-03T21:35:19.184552+09:00",
+     "path": "data/timetables/hakubavalley__bus-hakubavalley-nagano-jp/2b29dc4b-2d67-440a-bb9a-dcea0e939000.json"
     }
    ],
    "revisions": [],
