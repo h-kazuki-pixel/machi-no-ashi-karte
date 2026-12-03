@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-03T15:18:02+09:00",
+ "built_at": "2026-12-03T21:18:19+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1072,19 +1072,25 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "32d380ca-066e-4718-b201-a95c81c1226f",
-     "from": "2026-10-22",
-     "to": "2027-10-21",
-     "published_at": "2026-10-22T13:42:30.448639+09:00",
-     "path": "data/timetables/chitetsu__chitetsubus/32d380ca-066e-4718-b201-a95c81c1226f.json"
+     "uid": "9bd95860-00c5-447c-bec9-c5a542006021",
+     "from": "2026-12-03",
+     "to": "2027-12-02",
+     "published_at": "2026-12-03T21:00:39.356954+09:00",
+     "path": "data/timetables/chitetsu__chitetsubus/9bd95860-00c5-447c-bec9-c5a542006021.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-05",
+     "path": "data/revisions/chitetsu__chitetsubus/2026-12-05__9bd95860.json",
+     "published_at": "2026-12-03T21:00:39.356954+09:00"
+    }
+   ],
    "lead": {
-    "n": 9,
+    "n": 10,
     "late": 1,
     "censored": 0,
-    "median": -2,
+    "median": -1,
     "earliest": 11,
     "latest": -20
    }

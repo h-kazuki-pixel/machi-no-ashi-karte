@@ -2856,5 +2856,90 @@
    "old_days": 28,
    "new_days": 21
   }
+ },
+ {
+  "feed": "chitetsu/chitetsubus",
+  "feed_name": "富山地方鉄道バス",
+  "operator": "富山地方鉄道",
+  "change_date": "2026-12-05",
+  "published_at": "2026-12-03T21:00:39.356954+09:00",
+  "first_seen_at": "2026-12-03T21:17:36+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "path": "data/revisions/chitetsu__chitetsubus/2026-12-05__9bd95860.json",
+  "old_uid": "32d380ca-066e-4718-b201-a95c81c1226f",
+  "new_uid": "9bd95860-00c5-447c-bec9-c5a542006021",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/chitetsu__chitetsubus/2026-12-05__9bd95860.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "中新口",
+      "to": "生地駅",
+      "day": "sat",
+      "date": "2026-10-31",
+      "cond": "13:02までに着く",
+      "before": {
+       "dep": "12:46",
+       "arr": "12:59",
+       "route": "01　生地循環線"
+      },
+      "after": {
+       "dep": "12:46",
+       "arr": "12:59",
+       "route": "01　生地循環線"
+      },
+      "notes": []
+     },
+     {
+      "from": "総曲輪",
+      "to": "畑中",
+      "day": "sun",
+      "date": "2026-12-27",
+      "cond": "13:15までに着く",
+      "before": {
+       "dep": "13:07",
+       "arr": "13:14",
+       "route": "新桜・老人・石坂～中央病院線"
+      },
+      "after": {
+       "dep": "13:07",
+       "arr": "13:14",
+       "route": "新桜・老人・石坂～中央病院線"
+      },
+      "notes": []
+     },
+     {
+      "from": "栗山",
+      "to": "星井町",
+      "day": "thu",
+      "date": "2026-11-12",
+      "cond": "15:09よりあとに乗る",
+      "before": {
+       "dep": "15:13",
+       "arr": "15:29",
+       "route": "４１号線（笹津・猪谷）線"
+      },
+      "after": {
+       "dep": "15:13",
+       "arr": "15:29",
+       "route": "４１号線（笹津・猪谷）線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 29
+  }
  }
 ]

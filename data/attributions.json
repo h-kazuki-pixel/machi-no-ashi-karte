@@ -2,6 +2,14 @@
  "note": "このサイトの改正のデータは、GTFSデータリポジトリ（https://gtfs-data.jp/）で公開されている次のGTFSデータを、まちの足カルテが加工して作成したものです。",
  "items": [
   {
+   "feed": "chitetsu/chitetsubus",
+   "operator": "富山地方鉄道",
+   "feed_name": "富山地方鉄道バス",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "text": "富山地方鉄道「富山地方鉄道バス」GTFSデータ（CC0 1.0）"
+  },
+  {
    "feed": "hokushin-bus/hokushinbus",
    "operator": "北振バス株式会社",
    "feed_name": "北振バス",
