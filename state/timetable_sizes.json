@@ -9510,19 +9510,6 @@
   "2028-05-17",
   "2026-10-25"
  ],
- "data/timetables/kochi-kanko-convention__GTFS-KVCA_MY-YUbus/3ca5927d-f4a0-4457-8d9c-1bb5705bb2eb.json": [
-  13622,
-  96,
-  16,
-  [
-   [
-    "2026-11-01",
-    "2027-03-31"
-   ]
-  ],
-  "2028-05-17",
-  "2026-10-25"
- ],
  "data/timetables/kochi-konancity__GTFS-Konancity_Bus/61890faf-344d-4364-b32e-ec5ed0df875d.json": [
   46414,
   117,
@@ -9535,19 +9522,6 @@
    [
     "2027-01-03",
     "2027-10-01"
-   ]
-  ],
-  "2028-05-17",
-  "2026-10-25"
- ],
- "data/timetables/kochi-koryo-kotsu__GTFS-Koryotraffic_Localbus/757e536e-e606-4e28-b70e-95b857ec5c7a.json": [
-  110081,
-  121,
-  583,
-  [
-   [
-    "2026-10-25",
-    "2026-12-30"
    ]
   ],
   "2028-05-17",
@@ -32298,19 +32272,6 @@
   "2028-05-17",
   "2026-10-25"
  ],
- "data/timetables/kumamoto-toshibus__kumamoto-toshibus/44da4d70-ea9f-4ceb-860c-1b69ef925ef4.json": [
-  762683,
-  2495,
-  635,
-  [
-   [
-    "2026-10-26",
-    "2027-02-26"
-   ]
-  ],
-  "2028-05-18",
-  "2026-10-26"
- ],
  "data/timetables/rittocity__rittoukurichanbus/377b53cb-7ee9-4fb4-a90f-05801f9be74e.json": [
   19060,
   20,
@@ -32463,19 +32424,6 @@
   "2028-05-19",
   "2026-10-27"
  ],
- "data/timetables/mie-kotsu__sancoinanki/6715987a-bc67-4e23-b227-2b45aefd0d58.json": [
-  59966,
-  121,
-  254,
-  [
-   [
-    "2026-10-27",
-    "2027-02-26"
-   ]
-  ],
-  "2028-05-19",
-  "2026-10-27"
- ],
  "data/timetables/shinkikanko__kanibus/bd2d27ab-d4d8-442f-b02f-a41a61f7e8d7.json": [
   7447,
   2,
@@ -32539,19 +32487,6 @@
   ],
   "2028-05-19",
   "2026-10-27"
- ],
- "data/timetables/kumamoto-toshibus__kumamoto-toshibus/f62f2088-0a53-4696-8188-06e52a4c8b83.json": [
-  1482628,
-  4990,
-  635,
-  [
-   [
-    "2026-10-28",
-    "2026-12-30"
-   ]
-  ],
-  "2028-05-20",
-  "2026-10-28"
  ],
  "data/timetables/nishiocity__meitestu_tobu/4999fe08-d2f1-45d3-8828-b47f039ea6f0.json": [
   67006,
@@ -32762,19 +32697,6 @@
   ],
   "2028-05-23",
   "2026-10-31"
- ],
- "data/timetables/sankobus__sankobus/d1a08286-66f9-48d5-82c5-53aba89f8706.json": [
-  7521939,
-  15973,
-  4643,
-  [
-   [
-    "2026-12-01",
-    "2027-03-04"
-   ]
-  ],
-  "2028-05-24",
-  "2026-11-01"
  ],
  "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/317db5c4-cc3b-41d2-a9f4-8300c9032ec3.json": [
   11085,
@@ -33108,19 +33030,6 @@
   "2028-05-25",
   "2026-11-02"
  ],
- "data/timetables/mie-kotsu__sancochusei/0616ee2b-6d8b-45db-ba75-198b3acd5d3a.json": [
-  637535,
-  1855,
-  923,
-  [
-   [
-    "2026-11-03",
-    "2027-03-05"
-   ]
-  ],
-  "2028-05-26",
-  "2026-11-03"
- ],
  "data/timetables/mie-kotsu__sancoiga/435f5992-d61b-436d-b0e1-cc1a66d0afeb.json": [
   243004,
   823,
@@ -33254,6 +33163,84 @@
    [
     "2026-12-14",
     "2027-03-26"
+   ]
+  ],
+  "2028-05-27",
+  "2026-11-04"
+ ],
+ "data/timetables/kochi-kanko-convention__GTFS-KVCA_MY-YUbus/8e601498-1e1c-4501-a5de-828db64b2a97.json": [
+  13622,
+  96,
+  16,
+  [
+   [
+    "2026-11-04",
+    "2027-03-31"
+   ]
+  ],
+  "2028-05-27",
+  "2026-11-04"
+ ],
+ "data/timetables/kochi-koryo-kotsu__GTFS-Koryotraffic_Localbus/e544aec4-35fd-4b61-a185-c2efda8eb2fc.json": [
+  197530,
+  255,
+  583,
+  [
+   [
+    "2026-12-01",
+    "2027-03-20"
+   ]
+  ],
+  "2028-05-27",
+  "2026-11-04"
+ ],
+ "data/timetables/kumamoto-toshibus__kumamoto-toshibus/1529e9ec-5409-4086-bb75-46f3c66e9a7d.json": [
+  1592560,
+  5340,
+  635,
+  [
+   [
+    "2026-12-01",
+    "2027-04-07"
+   ]
+  ],
+  "2028-05-27",
+  "2026-11-04"
+ ],
+ "data/timetables/mie-kotsu__sancochusei/ac1adb56-090f-4657-842b-2eaacda15d44.json": [
+  638733,
+  1863,
+  923,
+  [
+   [
+    "2026-11-04",
+    "2027-03-06"
+   ]
+  ],
+  "2028-05-27",
+  "2026-11-04"
+ ],
+ "data/timetables/mie-kotsu__sancoinanki/6a3aaefc-db6f-4636-bb7a-6482d252a8ac.json": [
+  59966,
+  121,
+  254,
+  [
+   [
+    "2026-11-04",
+    "2027-03-06"
+   ]
+  ],
+  "2028-05-27",
+  "2026-11-04"
+ ],
+ "data/timetables/sankobus__sankobus/532c0277-a832-416d-8115-29eec0a8643c.json": [
+  5624189,
+  12209,
+  4643,
+  [
+   [
+    "2026-12-04",
+    "2027-03-07"
    ]
   ],
   "2028-05-27",

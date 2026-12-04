@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-04T03:29:47+09:00",
+ "built_at": "2026-12-04T09:18:53+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5160,11 +5160,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "3ca5927d-f4a0-4457-8d9c-1bb5705bb2eb",
-     "from": "2026-11-01",
+     "uid": "8e601498-1e1c-4501-a5de-828db64b2a97",
+     "from": "2026-11-03",
      "to": "2027-03-31",
-     "published_at": "2026-11-04T13:27:37.851718+09:00",
-     "path": "data/timetables/kochi-kanko-convention__GTFS-KVCA_MY-YUbus/3ca5927d-f4a0-4457-8d9c-1bb5705bb2eb.json"
+     "published_at": "2026-12-04T04:05:35.545179+09:00",
+     "path": "data/timetables/kochi-kanko-convention__GTFS-KVCA_MY-YUbus/8e601498-1e1c-4501-a5de-828db64b2a97.json"
     }
    ],
    "revisions": [],
@@ -5214,11 +5214,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "757e536e-e606-4e28-b70e-95b857ec5c7a",
-     "from": "2026-10-01",
-     "to": "2026-12-30",
-     "published_at": "2026-11-03T04:05:40.991841+09:00",
-     "path": "data/timetables/kochi-koryo-kotsu__GTFS-Koryotraffic_Localbus/757e536e-e606-4e28-b70e-95b857ec5c7a.json"
+     "uid": "e544aec4-35fd-4b61-a185-c2efda8eb2fc",
+     "from": "2026-12-01",
+     "to": "2027-03-20",
+     "published_at": "2026-12-04T04:05:38.961536+09:00",
+     "path": "data/timetables/kochi-koryo-kotsu__GTFS-Koryotraffic_Localbus/e544aec4-35fd-4b61-a185-c2efda8eb2fc.json"
     }
    ],
    "revisions": [],
@@ -5859,18 +5859,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "f62f2088-0a53-4696-8188-06e52a4c8b83",
-     "from": "2026-06-06",
-     "to": "2026-12-30",
-     "published_at": "2026-11-27T04:05:48.728230+09:00",
-     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/f62f2088-0a53-4696-8188-06e52a4c8b83.json"
-    },
-    {
-     "uid": "44da4d70-ea9f-4ceb-860c-1b69ef925ef4",
-     "from": "2026-06-06",
-     "to": "2027-02-26",
-     "published_at": "2026-11-25T04:05:47.412058+09:00",
-     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/44da4d70-ea9f-4ceb-860c-1b69ef925ef4.json"
+     "uid": "1529e9ec-5409-4086-bb75-46f3c66e9a7d",
+     "from": "2026-12-01",
+     "to": "2027-04-07",
+     "published_at": "2026-12-04T04:05:49.259406+09:00",
+     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/1529e9ec-5409-4086-bb75-46f3c66e9a7d.json"
     }
    ],
    "revisions": [],
@@ -6709,11 +6702,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "0616ee2b-6d8b-45db-ba75-198b3acd5d3a",
+     "uid": "ac1adb56-090f-4657-842b-2eaacda15d44",
      "from": "2026-10-07",
-     "to": "2027-03-05",
-     "published_at": "2026-12-03T04:05:40.325875+09:00",
-     "path": "data/timetables/mie-kotsu__sancochusei/0616ee2b-6d8b-45db-ba75-198b3acd5d3a.json"
+     "to": "2027-03-06",
+     "published_at": "2026-12-04T04:05:41.313699+09:00",
+     "path": "data/timetables/mie-kotsu__sancochusei/ac1adb56-090f-4657-842b-2eaacda15d44.json"
     }
    ],
    "revisions": [],
@@ -6749,11 +6742,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "6715987a-bc67-4e23-b227-2b45aefd0d58",
+     "uid": "6a3aaefc-db6f-4636-bb7a-6482d252a8ac",
      "from": "2026-04-01",
-     "to": "2027-02-26",
-     "published_at": "2026-11-26T04:05:44.976838+09:00",
-     "path": "data/timetables/mie-kotsu__sancoinanki/6715987a-bc67-4e23-b227-2b45aefd0d58.json"
+     "to": "2027-03-06",
+     "published_at": "2026-12-04T04:05:44.761388+09:00",
+     "path": "data/timetables/mie-kotsu__sancoinanki/6a3aaefc-db6f-4636-bb7a-6482d252a8ac.json"
     }
    ],
    "revisions": [],
@@ -11198,11 +11191,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "d1a08286-66f9-48d5-82c5-53aba89f8706",
-     "from": "2026-12-01",
-     "to": "2027-03-04",
-     "published_at": "2026-12-01T04:05:52.690008+09:00",
-     "path": "data/timetables/sankobus__sankobus/d1a08286-66f9-48d5-82c5-53aba89f8706.json"
+     "uid": "532c0277-a832-416d-8115-29eec0a8643c",
+     "from": "2026-12-04",
+     "to": "2027-03-07",
+     "published_at": "2026-12-04T04:05:51.186766+09:00",
+     "path": "data/timetables/sankobus__sankobus/532c0277-a832-416d-8115-29eec0a8643c.json"
     }
    ],
    "revisions": [
