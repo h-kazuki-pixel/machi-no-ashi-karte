@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-04T21:18:05+09:00",
+ "built_at": "2026-12-05T03:29:40+09:00",
  "prefs": [
   {
    "code": 1,
@@ -8022,22 +8022,15 @@
    "pref": 20,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "cd7ab229-36f3-4e6f-9a6f-be969ca5d58e",
-     "from": "2026-04-07",
-     "to": "2026-12-04",
-     "published_at": "2026-07-06T11:23:05.483679+09:00",
-     "path": "data/timetables/nagadenbus__nagadenbus-exp/cd7ab229-36f3-4e6f-9a6f-be969ca5d58e.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "nagadenbus/nagadenbus-iizuna",
