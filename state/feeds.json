@@ -7795,7 +7795,7 @@
   "last_published_at": "2026-03-21",
   "latest_feed_start_date": "2026-03-21",
   "latest_feed_end_date": "2027-03-31",
-  "feed_is_discontinued": false
+  "feed_is_discontinued": true
  },
  "kitakyushucity/higashitani": {
   "organization_id": "kitakyushucity",
@@ -8571,7 +8571,7 @@
   "organization_id": "shinkikanko",
   "organization_name": "神姫観光",
   "feed_id": "kanibus",
-  "feed_name": "Limonかにバス",
+  "feed_name": "LIMON かにバス",
   "feed_pref_id": 27,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
