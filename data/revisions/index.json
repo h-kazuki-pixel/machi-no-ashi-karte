@@ -2941,5 +2941,210 @@
    "old_days": 33,
    "new_days": 29
   }
+ },
+ {
+  "feed": "nemurokotsu/nemurobus",
+  "feed_name": "根室交通株式会社",
+  "operator": "根室交通株式会社",
+  "change_date": "2026-12-04",
+  "published_at": "2026-12-04T17:12:31.513887+09:00",
+  "first_seen_at": "2026-12-04T21:17:36+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "path": "data/revisions/nemurokotsu__nemurobus/2026-12-04__f86ce770.json",
+  "old_uid": "31577a0e-b0e1-47fe-aeef-a839516856dc",
+  "new_uid": "f86ce770-ff1a-4229-a3d0-9e2b1d1b4c0d",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/nemurokotsu__nemurobus/2026-12-04__f86ce770.json",
+   "n": 200,
+   "counts": {
+    "same": 194,
+    "will_be_able": 2,
+    "tiny": 1,
+    "better": 1,
+    "cannot": 1,
+    "small": 1
+   },
+   "shares": {
+    "same": 0.97,
+    "will_be_able": 0.01,
+    "tiny": 0.005,
+    "better": 0.005,
+    "cannot": 0.005,
+    "small": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "月ヶ丘分岐点",
+      "to": "市立病院前",
+      "day": "fri",
+      "date": "2026-10-30",
+      "cond": "9:32までに着く",
+      "before": {
+       "dep": "9:23",
+       "arr": "9:29",
+       "route": "①公住循環線"
+      },
+      "after": {
+       "dep": "9:23",
+       "arr": "9:29",
+       "route": "①公住循環線"
+      },
+      "notes": []
+     },
+     {
+      "from": "望洋団地中央",
+      "to": "市役所前",
+      "day": "fri",
+      "date": "2026-12-18",
+      "cond": "17:06までに着く",
+      "before": {
+       "dep": "16:48",
+       "arr": "17:03",
+       "route": "花咲線"
+      },
+      "after": {
+       "dep": "16:48",
+       "arr": "17:03",
+       "route": "花咲線"
+      },
+      "notes": []
+     },
+     {
+      "from": "厚床駅前",
+      "to": "奥行",
+      "day": "sun",
+      "date": "2026-11-15",
+      "cond": "11:24よりあとに乗る",
+      "before": {
+       "dep": "11:24",
+       "arr": "11:37",
+       "route": "中標津空港線"
+      },
+      "after": {
+       "dep": "11:24",
+       "arr": "11:37",
+       "route": "中標津空港線"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "西浜ナオエー前",
+      "to": "穂香",
+      "day": "sun",
+      "date": "2026-12-27",
+      "cond": "16:21よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "16:25",
+       "arr": "16:28",
+       "route": "厚床線"
+      },
+      "notes": []
+     },
+     {
+      "from": "柏陵中学校前",
+      "to": "厚床小中学校前",
+      "day": "sun",
+      "date": "2026-12-13",
+      "cond": "16:19よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "16:23",
+       "arr": "17:00",
+       "route": "厚床線"
+      },
+      "notes": []
+     }
+    ],
+    "tiny": [
+     {
+      "from": "市営住宅前",
+      "to": "昭和町",
+      "day": "fri",
+      "date": "2026-10-30",
+      "cond": "7:46よりあとに乗る",
+      "before": {
+       "dep": "7:55",
+       "arr": "7:57",
+       "route": "根高線成央回り登校"
+      },
+      "after": {
+       "dep": "7:57",
+       "arr": "7:59",
+       "route": "①公住循環線"
+      },
+      "notes": []
+     }
+    ],
+    "better": [
+     {
+      "from": "ペンケ東梅",
+      "to": "湖南中央",
+      "day": "sun",
+      "date": "2026-12-06",
+      "cond": "17:03までに着く",
+      "before": {
+       "dep": "12:39",
+       "arr": "12:55",
+       "route": "厚床線"
+      },
+      "after": {
+       "dep": "16:39",
+       "arr": "16:55",
+       "route": "厚床線"
+      },
+      "notes": []
+     }
+    ],
+    "cannot": [
+     {
+      "from": "中標津トーヨーグランドホテル",
+      "to": "札幌駅前",
+      "day": "sat",
+      "date": "2026-11-07",
+      "cond": "22:38よりあとに乗る",
+      "before": {
+       "dep": "22:40",
+       "arr": "30:00",
+       "route": "札幌根室線"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "stop_not_served",
+       "route_ends"
+      ]
+     }
+    ],
+    "small": [
+     {
+      "from": "根室別院前",
+      "to": "根室高校",
+      "day": "fri",
+      "date": "2026-12-04",
+      "cond": "8:15までに着く",
+      "before": {
+       "dep": "7:53",
+       "arr": "8:14",
+       "route": "根高線望洋回り登校"
+      },
+      "after": {
+       "dep": "7:48",
+       "arr": "8:09",
+       "route": "根高線望洋回り登校"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 28
+  }
  }
 ]

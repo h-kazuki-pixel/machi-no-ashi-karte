@@ -74,6 +74,14 @@
    "text": "明光バス株式会社「明光バス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "nemurokotsu/nemurobus",
+   "operator": "根室交通株式会社",
+   "feed_name": "根室交通株式会社",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "text": "根室交通株式会社「根室交通株式会社」GTFSデータ（CC0 1.0）"
+  },
+  {
    "feed": "nishiocity/meitestu_tobu",
    "operator": "西尾市",
    "feed_name": "名鉄東部交通バス",

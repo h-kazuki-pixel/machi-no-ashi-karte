@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-04T15:18:00+09:00",
+ "built_at": "2026-12-04T21:18:05+09:00",
  "prefs": [
   {
    "code": 1,
@@ -9280,16 +9280,22 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "31577a0e-b0e1-47fe-aeef-a839516856dc",
-     "from": "2026-05-26",
-     "to": "2027-05-25",
-     "published_at": "2026-05-26T08:49:58.170404+09:00",
-     "path": "data/timetables/nemurokotsu__nemurobus/31577a0e-b0e1-47fe-aeef-a839516856dc.json"
+     "uid": "f86ce770-ff1a-4229-a3d0-9e2b1d1b4c0d",
+     "from": "2026-12-04",
+     "to": "2027-12-03",
+     "published_at": "2026-12-04T17:12:31.513887+09:00",
+     "path": "data/timetables/nemurokotsu__nemurobus/f86ce770-ff1a-4229-a3d0-9e2b1d1b4c0d.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-04",
+     "path": "data/revisions/nemurokotsu__nemurobus/2026-12-04__f86ce770.json",
+     "published_at": "2026-12-04T17:12:31.513887+09:00"
+    }
+   ],
    "lead": {
-    "n": 4,
+    "n": 5,
     "late": 1,
     "censored": 0,
     "median": 0,
