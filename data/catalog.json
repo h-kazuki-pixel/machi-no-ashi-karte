@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-05T04:00:19+09:00",
+ "built_at": "2026-12-05T09:18:24+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5786,11 +5786,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "fa93361a-b2cc-4dde-af1e-3c7c64977469",
-     "from": "2026-10-01",
-     "to": "2027-03-04",
-     "published_at": "2026-11-28T04:05:46.282382+09:00",
-     "path": "data/timetables/kuma-bus__kuma-bus/fa93361a-b2cc-4dde-af1e-3c7c64977469.json"
+     "uid": "69d88c45-491c-4ba7-bc65-8f7d15879a14",
+     "from": "2026-12-02",
+     "to": "2027-03-08",
+     "published_at": "2026-12-05T04:05:44.159905+09:00",
+     "path": "data/timetables/kuma-bus__kuma-bus/69d88c45-491c-4ba7-bc65-8f7d15879a14.json"
     }
    ],
    "revisions": [
