@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-06T03:29:40+09:00",
+ "built_at": "2026-12-06T09:18:37+09:00",
  "prefs": [
   {
    "code": 1,
@@ -6789,11 +6789,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "cff2ede4-d5a8-4854-8087-0d7523613108",
+     "uid": "b57460b4-e058-4de0-a2d3-aeb3c42361ca",
      "from": "2026-10-17",
-     "to": "2027-03-05",
-     "published_at": "2026-12-03T04:05:39.589956+09:00",
-     "path": "data/timetables/mie-kotsu__sancokuwana/cff2ede4-d5a8-4854-8087-0d7523613108.json"
+     "to": "2027-03-17",
+     "published_at": "2026-12-06T04:05:41.487694+09:00",
+     "path": "data/timetables/mie-kotsu__sancokuwana/b57460b4-e058-4de0-a2d3-aeb3c42361ca.json"
     }
    ],
    "revisions": [],
