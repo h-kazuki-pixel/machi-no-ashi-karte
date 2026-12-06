@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-06T15:17:51+09:00",
+ "built_at": "2026-12-06T21:17:59+09:00",
  "prefs": [
   {
    "code": 1,
@@ -7854,11 +7854,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "a5f20d75-0ced-4966-9f26-60fd4b138e6c",
+     "uid": "f9546aa1-2dd0-450b-bea2-7314e5174ad3",
      "from": "2022-04-01",
      "to": "2027-03-31",
-     "published_at": "2026-03-06T10:52:59.000882+09:00",
-     "path": "data/timetables/munakatacity__MunakataCityJinoshimaFerry/a5f20d75-0ced-4966-9f26-60fd4b138e6c.json"
+     "published_at": "2026-12-06T20:06:25.957725+09:00",
+     "path": "data/timetables/munakatacity__MunakataCityJinoshimaFerry/f9546aa1-2dd0-450b-bea2-7314e5174ad3.json"
     }
    ],
    "revisions": [],
@@ -7878,11 +7878,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "e41acd82-70e6-4004-94d4-f925c26b3228",
+     "uid": "dcff148f-bc51-4163-9948-352494606e65",
      "from": "2022-04-01",
      "to": "2027-03-31",
-     "published_at": "2026-03-06T10:46:56.130322+09:00",
-     "path": "data/timetables/munakatacity__MunakataCityOshimaFerry/e41acd82-70e6-4004-94d4-f925c26b3228.json"
+     "published_at": "2026-12-06T20:05:53.823406+09:00",
+     "path": "data/timetables/munakatacity__MunakataCityOshimaFerry/dcff148f-bc51-4163-9948-352494606e65.json"
     }
    ],
    "revisions": [],
