@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-07T15:18:14+09:00",
+ "built_at": "2026-12-07T21:18:05+09:00",
  "prefs": [
   {
    "code": 1,
@@ -2649,17 +2649,17 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "c7a4f6ca-86c9-4dcc-ac46-bb4102a3f102",
+     "uid": "66cedbd5-cd82-4e88-abfb-e904da8ace44",
      "from": "2026-04-01",
      "to": "2027-03-31",
-     "published_at": "2026-10-07T08:57:21.217004+09:00",
-     "path": "data/timetables/ichinosekicity__Ichinosekibus/c7a4f6ca-86c9-4dcc-ac46-bb4102a3f102.json"
+     "published_at": "2026-12-07T15:50:48.768872+09:00",
+     "path": "data/timetables/ichinosekicity__Ichinosekibus/66cedbd5-cd82-4e88-abfb-e904da8ace44.json"
     }
    ],
    "revisions": [],
    "lead": {
     "n": 1,
-    "late": 1,
+    "late": 2,
     "censored": 0,
     "leads": [
      4

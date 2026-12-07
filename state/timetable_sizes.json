@@ -5502,19 +5502,6 @@
   "2028-05-17",
   "2026-10-25"
  ],
- "data/timetables/ichinosekicity__Ichinosekibus/c7a4f6ca-86c9-4dcc-ac46-bb4102a3f102.json": [
-  105897,
-  223,
-  516,
-  [
-   [
-    "2026-10-25",
-    "2027-03-31"
-   ]
-  ],
-  "2028-05-17",
-  "2026-10-25"
- ],
  "data/timetables/igacity__communitybus/81ad2058-7a66-4482-85ff-f0d6f0c0eea2.json": [
   64060,
   112,
@@ -33258,6 +33245,19 @@
    [
     "2027-03-29",
     "2027-04-01"
+   ]
+  ],
+  "2028-05-30",
+  "2026-11-07"
+ ],
+ "data/timetables/ichinosekicity__Ichinosekibus/66cedbd5-cd82-4e88-abfb-e904da8ace44.json": [
+  105851,
+  223,
+  518,
+  [
+   [
+    "2026-11-07",
+    "2027-03-31"
    ]
   ],
   "2028-05-30",
