@@ -10239,3 +10239,8 @@ kuma-bus/kuma-bus,5d03cc50-51b0-407e-adbd-36b02ca6ea45,2026-12-07T09:17:37+09:00
 kumamoto-toshibus/kumamoto-toshibus,6663288e-3a9e-4c06-b248-94f278c8470d,2026-12-07T09:17:37+09:00,watch,2026-12-07T04:05:49.262355+09:00,2026-12-01,2027-04-07,current,申告なし,CC BY 4.0,same(指紋),,,,
 kumamotodentetsu/kumamotodentetsu-bus,3907e3c5-9299-4a35-8ff1-d160248631f7,2026-12-07T09:17:37+09:00,watch,2026-12-07T04:05:44.686794+09:00,2026-12-02,2027-03-10,current,申告なし,CC BY 4.0,same(指紋),,,,
 sankobus/sankobus,291fae5a-78b6-4fff-81e4-44c27111ba02,2026-12-07T09:17:37+09:00,watch,2026-12-07T04:05:51.035442+09:00,2026-12-04,2027-03-10,current,申告なし,CC BY 4.0,same(指紋),,,,
+jr-east-morioka/JReast_wandotaxi,dab54534-ae4e-40cb-9f55-14c22467cff8,2026-12-07T15:17:36+09:00,watch,2026-12-07T14:14:33.793982+09:00,2026-12-14,2027-04-01,next_1,時刻表,CC BY 4.0,A,2026-12-14,7,data/revisions/jr-east-morioka__JReast_wandotaxi/2026-12-14__dab54534.json,
+samukawatown/mokusei-go_kuramiomuraroute,b5480d9f-dcbc-4a37-94d4-c92a994ea1fc,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:50:53.467288+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,
+samukawatown/mokusei-go_southroute,a2f293a5-7bb1-41e7-950e-ff3cd7e75072,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:34:00.279700+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,
+samukawatown/mokusei-go_eastroute,9cf958d2-57b6-428e-aceb-d1c767b6216c,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:32:07.374952+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,
+shimantotown/GTFS-Shimantotown_Bus,d62a9858-53bc-4de5-a9c6-d0f6a0940b09,2026-12-07T15:17:36+09:00,watch,2026-12-07T10:46:10.784656+09:00,2026-11-01,2027-04-01,current,停留所+その他,CC BY 4.0,C,,,,

@@ -18,6 +18,14 @@
    "text": "北振バス株式会社「北振バス」GTFSデータ（CC0 1.0）"
   },
   {
+   "feed": "jr-east-morioka/JReast_wandotaxi",
+   "operator": "JR東日本盛岡支社",
+   "feed_name": "わんタク定時便",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "JR東日本盛岡支社「わんタク定時便」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "kaetsunou/kaetsunouippan",
    "operator": "加越能バス",
    "feed_name": "加越能バス（一般路線）",

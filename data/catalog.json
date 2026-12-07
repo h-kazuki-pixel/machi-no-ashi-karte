@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-07T09:18:32+09:00",
+ "built_at": "2026-12-07T15:18:14+09:00",
  "prefs": [
   {
    "code": 1,
@@ -3326,14 +3326,27 @@
      "to": "2026-12-31",
      "published_at": "2026-04-17T19:06:04.168146+09:00",
      "path": "data/timetables/jr-east-morioka__JReast_wandotaxi/132c7c57-dae0-4bd5-a6b9-895be6715808.json"
+    },
+    {
+     "uid": "dab54534-ae4e-40cb-9f55-14c22467cff8",
+     "from": "2026-12-14",
+     "to": "2027-04-01",
+     "published_at": "2026-12-07T14:14:33.793982+09:00",
+     "path": "data/timetables/jr-east-morioka__JReast_wandotaxi/dab54534-ae4e-40cb-9f55-14c22467cff8.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-14",
+     "path": "data/revisions/jr-east-morioka__JReast_wandotaxi/2026-12-14__dab54534.json",
+     "published_at": "2026-12-07T14:14:33.793982+09:00"
+    }
+   ],
    "lead": {
-    "n": 3,
+    "n": 4,
     "late": 0,
     "censored": 0,
-    "median": 10,
+    "median": 8,
     "earliest": 14,
     "latest": 4
    }
@@ -11104,11 +11117,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "0e94a1ac-9270-4a3b-bc2c-2cd01894c583",
-     "from": "2025-12-01",
-     "to": "2026-12-31",
-     "published_at": "2025-12-25T09:48:08.315934+09:00",
-     "path": "data/timetables/samukawatown__mokusei-go_eastroute/0e94a1ac-9270-4a3b-bc2c-2cd01894c583.json"
+     "uid": "9cf958d2-57b6-428e-aceb-d1c767b6216c",
+     "from": "2026-12-01",
+     "to": "2027-12-31",
+     "published_at": "2026-12-07T11:32:07.374952+09:00",
+     "path": "data/timetables/samukawatown__mokusei-go_eastroute/9cf958d2-57b6-428e-aceb-d1c767b6216c.json"
     }
    ],
    "revisions": [],
@@ -11128,11 +11141,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "cb8f2162-dde2-4c33-94df-cf48acddb6c9",
-     "from": "2025-12-01",
-     "to": "2026-12-31",
-     "published_at": "2025-12-25T09:50:36.408012+09:00",
-     "path": "data/timetables/samukawatown__mokusei-go_kuramiomuraroute/cb8f2162-dde2-4c33-94df-cf48acddb6c9.json"
+     "uid": "b5480d9f-dcbc-4a37-94d4-c92a994ea1fc",
+     "from": "2026-12-01",
+     "to": "2027-12-31",
+     "published_at": "2026-12-07T11:50:53.467288+09:00",
+     "path": "data/timetables/samukawatown__mokusei-go_kuramiomuraroute/b5480d9f-dcbc-4a37-94d4-c92a994ea1fc.json"
     }
    ],
    "revisions": [],
@@ -11152,11 +11165,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "4bcb15f8-ec9e-408c-b0a1-506e9a35c922",
-     "from": "2025-12-01",
-     "to": "2026-12-31",
-     "published_at": "2025-12-25T09:49:48.607995+09:00",
-     "path": "data/timetables/samukawatown__mokusei-go_southroute/4bcb15f8-ec9e-408c-b0a1-506e9a35c922.json"
+     "uid": "a2f293a5-7bb1-41e7-950e-ff3cd7e75072",
+     "from": "2026-12-01",
+     "to": "2027-12-31",
+     "published_at": "2026-12-07T11:34:00.279700+09:00",
+     "path": "data/timetables/samukawatown__mokusei-go_southroute/a2f293a5-7bb1-41e7-950e-ff3cd7e75072.json"
     }
    ],
    "revisions": [],
@@ -11720,11 +11733,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "8def4a1f-f98b-4d2f-8780-369d1ed77d04",
-     "from": "2026-03-02",
+     "uid": "d62a9858-53bc-4de5-a9c6-d0f6a0940b09",
+     "from": "2026-11-01",
      "to": "2027-04-01",
-     "published_at": "2026-02-13T09:35:26.586438+09:00",
-     "path": "data/timetables/shimantotown__GTFS-Shimantotown_Bus/8def4a1f-f98b-4d2f-8780-369d1ed77d04.json"
+     "published_at": "2026-12-07T10:46:10.784656+09:00",
+     "path": "data/timetables/shimantotown__GTFS-Shimantotown_Bus/d62a9858-53bc-4de5-a9c6-d0f6a0940b09.json"
     }
    ],
    "revisions": [],
