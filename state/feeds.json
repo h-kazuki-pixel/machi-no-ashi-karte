@@ -2667,9 +2667,9 @@
   "feed_pref_id": 16,
   "feed_license": "CC0 1.0",
   "feed_license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
-  "last_updated_at": "2026-04-21",
-  "last_published_at": "2026-04-21",
-  "latest_feed_start_date": "2026-04-20",
+  "last_updated_at": "2026-12-08",
+  "last_published_at": "2026-12-08",
+  "latest_feed_start_date": "2026-12-08",
   "latest_feed_end_date": "2027-03-31",
   "feed_is_discontinued": false
  },
@@ -7791,10 +7791,10 @@
   "feed_pref_id": 40,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-03-21",
-  "last_published_at": "2026-03-21",
+  "last_updated_at": "2026-12-08",
+  "last_published_at": "2026-12-08",
   "latest_feed_start_date": "2026-03-21",
-  "latest_feed_end_date": "2027-03-31",
+  "latest_feed_end_date": "2026-12-31",
   "feed_is_discontinued": true
  },
  "kitakyushucity/higashitani": {
@@ -8099,8 +8099,8 @@
   "feed_pref_id": 40,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-05-15",
-  "last_published_at": "2026-05-15",
+  "last_updated_at": "2026-12-08",
+  "last_published_at": "2026-12-08",
   "latest_feed_start_date": "2026-04-01",
   "latest_feed_end_date": "2027-03-31",
   "feed_is_discontinued": false

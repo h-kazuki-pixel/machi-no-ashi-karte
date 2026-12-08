@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-08T15:18:18+09:00",
+ "built_at": "2026-12-08T21:18:14+09:00",
  "prefs": [
   {
    "code": 1,
@@ -12794,11 +12794,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "80d0d348-9522-4c23-87d4-3a21bde31d85",
+     "uid": "4db542e6-45b9-4927-a0be-27e5abdfcd6c",
      "from": "2026-04-01",
      "to": "2027-03-31",
-     "published_at": "2026-05-15T17:24:03.558362+09:00",
-     "path": "data/timetables/taiyo-koutu__taiyo-koutu/80d0d348-9522-4c23-87d4-3a21bde31d85.json"
+     "published_at": "2026-12-08T16:38:41.937399+09:00",
+     "path": "data/timetables/taiyo-koutu__taiyo-koutu/4db542e6-45b9-4927-a0be-27e5abdfcd6c.json"
     }
    ],
    "revisions": [],
@@ -14234,21 +14234,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "98fb29f4-a328-4d28-a3d8-bd33d5249f0a",
-     "from": "2026-04-20",
+     "uid": "39fa5a87-6c85-4e7f-8bab-ac3ee9d44e31",
+     "from": "2026-12-08",
      "to": "2027-03-31",
-     "published_at": "2026-04-21T07:57:02.381070+09:00",
-     "path": "data/timetables/toyamacity__yatsuocommunitybus/98fb29f4-a328-4d28-a3d8-bd33d5249f0a.json"
+     "published_at": "2026-12-08T17:00:40.957521+09:00",
+     "path": "data/timetables/toyamacity__yatsuocommunitybus/39fa5a87-6c85-4e7f-8bab-ac3ee9d44e31.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-08",
+     "path": "data/revisions/toyamacity__yatsuocommunitybus/2026-12-08__39fa5a87.json",
+     "published_at": "2026-12-08T17:00:40.957521+09:00"
+    }
+   ],
    "lead": {
-    "n": 3,
+    "n": 4,
     "late": 1,
     "censored": 0,
-    "median": 8,
+    "median": 6,
     "earliest": 11,
-    "latest": 4
+    "latest": 0
    }
   },
   {

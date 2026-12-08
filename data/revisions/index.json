@@ -3680,5 +3680,112 @@
    "old_days": 25,
    "new_days": 29
   }
+ },
+ {
+  "feed": "toyamacity/yatsuocommunitybus",
+  "feed_name": "八尾コミュニティバス",
+  "operator": "富山市",
+  "change_date": "2026-12-08",
+  "published_at": "2026-12-08T17:00:40.957521+09:00",
+  "first_seen_at": "2026-12-08T21:17:36+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "path": "data/revisions/toyamacity__yatsuocommunitybus/2026-12-08__39fa5a87.json",
+  "old_uid": "98fb29f4-a328-4d28-a3d8-bd33d5249f0a",
+  "new_uid": "39fa5a87-6c85-4e7f-8bab-ac3ee9d44e31",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/toyamacity__yatsuocommunitybus/2026-12-08__39fa5a87.json",
+   "n": 200,
+   "counts": {
+    "same": 199,
+    "cannot": 1
+   },
+   "shares": {
+    "same": 0.995,
+    "cannot": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "八尾駅",
+      "to": "八尾高校前",
+      "day": "thu",
+      "date": "2026-12-03",
+      "cond": "8:09までに着く",
+      "before": {
+       "dep": "8:00",
+       "arr": "8:05",
+       "route": "八尾高校線（八尾高校行き）"
+      },
+      "after": {
+       "dep": "8:00",
+       "arr": "8:05",
+       "route": "八尾高校線（八尾高校行き）"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "眼鏡橋",
+      "to": "井田",
+      "day": "sun",
+      "date": "2026-12-27",
+      "cond": "9:03までに着く",
+      "before": {
+       "dep": "8:49",
+       "arr": "8:55",
+       "route": "八尾環状線（左回り）"
+      },
+      "after": {
+       "dep": "8:49",
+       "arr": "8:55",
+       "route": "八尾環状線（左回り）"
+      },
+      "notes": []
+     },
+     {
+      "from": "梅苑町公民館前",
+      "to": "ゆうゆう館",
+      "day": "sun",
+      "date": "2026-11-08",
+      "cond": "13:56よりあとに乗る",
+      "before": {
+       "dep": "14:03",
+       "arr": "14:05",
+       "route": "杉原線（ゆうゆう館循環）左回り"
+      },
+      "after": {
+       "dep": "14:03",
+       "arr": "14:05",
+       "route": "杉原線（ゆうゆう館循環）左回り"
+      },
+      "notes": []
+     }
+    ],
+    "cannot": [
+     {
+      "from": "天の平",
+      "to": "三田消防器具庫前",
+      "day": "wed",
+      "date": "2026-11-25",
+      "cond": "18:03までに着く",
+      "before": {
+       "dep": "17:45",
+       "arr": "17:53",
+       "route": "保内線（冬季便）"
+      },
+      "after": null,
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 22
+  }
  }
 ]

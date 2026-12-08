@@ -178,6 +178,14 @@
    "text": "十和田観光電鉄株式会社「十和田観光電鉄（八戸～三沢空港線）」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "toyamacity/yatsuocommunitybus",
+   "operator": "富山市",
+   "feed_name": "八尾コミュニティバス",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "text": "富山市「八尾コミュニティバス」GTFSデータ（CC0 1.0）"
+  },
+  {
    "feed": "toyotacity/kikanbus",
    "operator": "豊田市",
    "feed_name": "とよたおいでんバス",
