@@ -10259,3 +10259,8 @@ kuma-bus/kuma-bus,3dbbe8fa-c23b-431e-8f49-2dc2eed49699,2026-12-08T09:17:34+09:00
 kumamoto-toshibus/kumamoto-toshibus,a15c3c7a-c8bc-4f3a-992b-2156670cb15b,2026-12-08T09:17:34+09:00,watch,2026-12-08T04:05:48.442760+09:00,2026-12-01,2027-04-07,current,申告なし,CC BY 4.0,same(指紋),,,,
 kumamotodentetsu/kumamotodentetsu-bus,5d3c982c-5262-4a51-9371-53132fb8c0ba,2026-12-08T09:17:34+09:00,watch,2026-12-08T04:05:44.537561+09:00,2026-12-02,2027-03-11,current,申告なし,CC BY 4.0,same(指紋),,,,
 sankobus/sankobus,d973f652-921b-40ea-9f94-f6b94ca2fc64,2026-12-08T09:17:34+09:00,watch,2026-12-08T04:05:51.894773+09:00,2026-12-04,2027-03-11,current,申告なし,CC BY 4.0,same(指紋),,,,
+mamurogawatown/MamurogawaTown,3e9a7fd3-7c1c-4a8d-a7c3-28a68f93e618,2026-12-08T15:17:39+09:00,watch,2026-12-08T12:12:43.672727+09:00,2027-01-04,2027-02-28,next_1,時刻表,CC BY 4.0,A,2027-01-04,27,data/revisions/mamurogawatown__MamurogawaTown/2027-01-04__3e9a7fd3.json,
+hannocity/odekakemuma-minamikoma,98bdb3f4-7221-4947-85fa-3ad1c3feec56,2026-12-08T15:17:39+09:00,watch,2026-12-08T14:42:45.394576+09:00,2024-10-01,2028-03-31,prev_1,その他,CC0 1.0,C,,,,
+hannocity/odekakemuma-haraichiba,35c9f117-c1f2-46c6-a204-fdc780c6de4a,2026-12-08T15:17:39+09:00,watch,2026-12-08T14:40:11.690421+09:00,2024-10-01,2028-03-31,prev_1,期間,CC0 1.0,C,,,,
+nagadenbus/nagadenbus-exp,2426348c-76a2-4447-aac3-772f278fd5be,2026-12-08T15:17:39+09:00,watch,2026-12-08T10:08:56.139111+09:00,2026-12-05,2027-04-05,current,時刻表,CC BY 4.0,error,,,,
+kumamotodentetsu/kumamotodentetsu,de49a079-a2fc-4118-9640-0ed1b549e16d,2026-12-08T15:17:39+09:00,watch,2026-12-08T11:30:17.221737+09:00,2026-05-11,2027-03-31,current,臨時ダイヤ,CC0 1.0,C,,,,

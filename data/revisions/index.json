@@ -3533,5 +3533,152 @@
    "old_days": 34,
    "new_days": 28
   }
+ },
+ {
+  "feed": "mamurogawatown/MamurogawaTown",
+  "feed_name": "真室川町営バス",
+  "operator": "真室川町",
+  "change_date": "2027-01-04",
+  "published_at": "2026-12-08T12:12:43.672727+09:00",
+  "first_seen_at": "2026-12-08T15:17:39+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/mamurogawatown__MamurogawaTown/2027-01-04__3e9a7fd3.json",
+  "old_uid": "21b4de4d-db8d-4614-8305-62863a3378e0",
+  "new_uid": "3e9a7fd3-7c1c-4a8d-a7c3-28a68f93e618",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/mamurogawatown__MamurogawaTown/2027-01-04__3e9a7fd3.json",
+   "n": 200,
+   "counts": {
+    "same": 197,
+    "big": 1,
+    "small": 1,
+    "will_be_able": 1
+   },
+   "shares": {
+    "same": 0.985,
+    "big": 0.005,
+    "small": 0.005,
+    "will_be_able": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "大滝上",
+      "to": "栗谷沢上",
+      "day": "wed",
+      "date": "2026-12-09",
+      "cond": "8:14までに着く",
+      "before": {
+       "dep": "7:47",
+       "arr": "8:08",
+       "route": "真室川町路線バス　"
+      },
+      "after": {
+       "dep": "7:47",
+       "arr": "8:08",
+       "route": "真室川町路線バス　"
+      },
+      "notes": []
+     },
+     {
+      "from": "元町",
+      "to": "宮町",
+      "day": "fri",
+      "date": "2027-01-15",
+      "cond": "15:15までに着く",
+      "before": {
+       "dep": "14:52",
+       "arr": "14:53",
+       "route": "真室川町路線バス　東循環路線〔東町2〕経由"
+      },
+      "after": {
+       "dep": "14:52",
+       "arr": "14:53",
+       "route": "真室川町路線バス　東循環路線〔東町2〕経由"
+      },
+      "notes": []
+     },
+     {
+      "from": "こども園",
+      "to": "役場前",
+      "day": "tue",
+      "date": "2026-12-08",
+      "cond": "14:25よりあとに乗る",
+      "before": {
+       "dep": "14:30",
+       "arr": "14:41",
+       "route": "真室川町路線バス　西循環線〔新町・梅の里団地〕経由"
+      },
+      "after": {
+       "dep": "14:30",
+       "arr": "14:41",
+       "route": "真室川町路線バス　西循環線〔新町・梅の里団地〕経由"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "真室川病院",
+      "to": "真室川駅",
+      "day": "mon",
+      "date": "2026-11-30",
+      "cond": "19:43までに着く",
+      "before": {
+       "dep": "19:30",
+       "arr": "19:35",
+       "route": "真室川町路線バス　"
+      },
+      "after": {
+       "dep": "17:40",
+       "arr": "17:45",
+       "route": "真室川町路線バス　"
+      },
+      "notes": []
+     }
+    ],
+    "small": [
+     {
+      "from": "新橋通り",
+      "to": "公民館前",
+      "day": "mon",
+      "date": "2026-12-07",
+      "cond": "19:28よりあとに乗る",
+      "before": {
+       "dep": "19:36",
+       "arr": "19:47",
+       "route": "真室川町路線バス　"
+      },
+      "after": {
+       "dep": "20:01",
+       "arr": "20:12",
+       "route": "真室川町路線バス　"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "上野",
+      "to": "高坂",
+      "day": "wed",
+      "date": "2027-01-27",
+      "cond": "20:04よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "20:07",
+       "arr": "20:21",
+       "route": "真室川町路線バス　"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 25,
+   "new_days": 29
+  }
  }
 ]

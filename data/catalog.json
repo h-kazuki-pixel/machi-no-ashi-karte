@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-08T09:18:34+09:00",
+ "built_at": "2026-12-08T15:18:18+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1850,11 +1850,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "3f3f81aa-c18a-4058-ab70-af12161782d3",
-     "from": "2025-01-01",
-     "to": "2026-12-31",
-     "published_at": "2025-12-25T10:44:47.840232+09:00",
-     "path": "data/timetables/hannocity__odekakemuma-haraichiba/3f3f81aa-c18a-4058-ab70-af12161782d3.json"
+     "uid": "35c9f117-c1f2-46c6-a204-fdc780c6de4a",
+     "from": "2024-10-01",
+     "to": "2028-03-31",
+     "published_at": "2026-12-08T14:40:11.690421+09:00",
+     "path": "data/timetables/hannocity__odekakemuma-haraichiba/35c9f117-c1f2-46c6-a204-fdc780c6de4a.json"
     }
    ],
    "revisions": [],
@@ -1874,11 +1874,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "c5cf923e-d368-40a7-b563-d0e1e9701c25",
-     "from": "2025-01-01",
-     "to": "2026-12-31",
-     "published_at": "2025-12-25T10:46:54.485159+09:00",
-     "path": "data/timetables/hannocity__odekakemuma-minamikoma/c5cf923e-d368-40a7-b563-d0e1e9701c25.json"
+     "uid": "98bdb3f4-7221-4947-85fa-3ad1c3feec56",
+     "from": "2024-10-01",
+     "to": "2028-03-31",
+     "published_at": "2026-12-08T14:42:45.394576+09:00",
+     "path": "data/timetables/hannocity__odekakemuma-minamikoma/98bdb3f4-7221-4947-85fa-3ad1c3feec56.json"
     }
    ],
    "revisions": [],
@@ -5899,11 +5899,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "4d8e3a90-47f8-43d9-8d37-aaa72a5034c0",
+     "uid": "de49a079-a2fc-4118-9640-0ed1b549e16d",
      "from": "2026-05-11",
-     "to": "2026-12-28",
-     "published_at": "2026-11-11T12:22:27.499083+09:00",
-     "path": "data/timetables/kumamotodentetsu__kumamotodentetsu/4d8e3a90-47f8-43d9-8d37-aaa72a5034c0.json"
+     "to": "2027-03-31",
+     "published_at": "2026-12-08T11:30:17.221737+09:00",
+     "path": "data/timetables/kumamotodentetsu__kumamotodentetsu/de49a079-a2fc-4118-9640-0ed1b549e16d.json"
     }
    ],
    "revisions": [],
@@ -6378,15 +6378,28 @@
      "to": "2027-03-31",
      "published_at": "2026-02-25T10:11:59.874303+09:00",
      "path": "data/timetables/mamurogawatown__MamurogawaTown/21b4de4d-db8d-4614-8305-62863a3378e0.json"
+    },
+    {
+     "uid": "3e9a7fd3-7c1c-4a8d-a7c3-28a68f93e618",
+     "from": "2027-01-04",
+     "to": "2027-02-28",
+     "published_at": "2026-12-08T12:12:43.672727+09:00",
+     "path": "data/timetables/mamurogawatown__MamurogawaTown/3e9a7fd3-7c1c-4a8d-a7c3-28a68f93e618.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-04",
+     "path": "data/revisions/mamurogawatown__MamurogawaTown/2027-01-04__3e9a7fd3.json",
+     "published_at": "2026-12-08T12:12:43.672727+09:00"
+    }
+   ],
    "lead": {
-    "n": 4,
+    "n": 5,
     "late": 0,
     "censored": 0,
-    "median": 14,
-    "earliest": 22,
+    "median": 17,
+    "earliest": 27,
     "latest": 2
    }
   },

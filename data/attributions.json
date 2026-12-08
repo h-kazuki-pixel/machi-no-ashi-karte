@@ -74,6 +74,14 @@
    "text": "熊本電鉄「熊本電鉄バス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "mamurogawatown/MamurogawaTown",
+   "operator": "真室川町",
+   "feed_name": "真室川町営バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "真室川町「真室川町営バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "meikobus/meikobus",
    "operator": "明光バス株式会社",
    "feed_name": "明光バス",
