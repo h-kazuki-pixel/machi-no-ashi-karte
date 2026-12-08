@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-08T03:30:02+09:00",
+ "built_at": "2026-12-08T09:18:34+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5398,11 +5398,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "20ea14e8-b4de-4428-bd1b-cfae6141c496",
-     "from": "2026-10-01",
-     "to": "2027-01-04",
-     "published_at": "2026-11-03T04:05:49.562819+09:00",
-     "path": "data/timetables/kochi-suzakicity__GTFS-Susakicity_Bus/20ea14e8-b4de-4428-bd1b-cfae6141c496.json"
+     "uid": "75e4717f-11a2-4d55-8bf7-fbf977cf5813",
+     "from": "2026-12-01",
+     "to": "2027-03-31",
+     "published_at": "2026-12-08T04:05:46.701919+09:00",
+     "path": "data/timetables/kochi-suzakicity__GTFS-Susakicity_Bus/75e4717f-11a2-4d55-8bf7-fbf977cf5813.json"
     }
    ],
    "revisions": [],
@@ -5422,11 +5422,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "6c80075b-8a5d-4662-918c-b5bee3eee0cb",
-     "from": "2025-12-01",
-     "to": "2027-01-04",
-     "published_at": "2026-11-03T04:05:45.623530+09:00",
-     "path": "data/timetables/kochi-suzakicity__GTFS-Susakicity_Ferry/6c80075b-8a5d-4662-918c-b5bee3eee0cb.json"
+     "uid": "787f00d5-82b1-45e0-9b56-85449e089853",
+     "from": "2026-12-01",
+     "to": "2028-01-04",
+     "published_at": "2026-12-08T04:05:44.142558+09:00",
+     "path": "data/timetables/kochi-suzakicity__GTFS-Susakicity_Ferry/787f00d5-82b1-45e0-9b56-85449e089853.json"
     }
    ],
    "revisions": [],
