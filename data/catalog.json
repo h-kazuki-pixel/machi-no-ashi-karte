@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-09T15:18:04+09:00",
+ "built_at": "2026-12-09T21:18:15+09:00",
  "prefs": [
   {
    "code": 1,
@@ -9411,11 +9411,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "eb3182e0-0368-4fad-976c-6b9c3dbf3587",
+     "uid": "09de29ae-0da4-4ab3-94da-0ab4e059629a",
      "from": "2022-10-01",
-     "to": "2026-12-31",
-     "published_at": "2026-10-15T15:22:00.788263+09:00",
-     "path": "data/timetables/ninomiyatown__Ninomiyatowncommunitybus/eb3182e0-0368-4fad-976c-6b9c3dbf3587.json"
+     "to": "2027-12-31",
+     "published_at": "2026-12-09T15:41:40.823777+09:00",
+     "path": "data/timetables/ninomiyatown__Ninomiyatowncommunitybus/09de29ae-0da4-4ab3-94da-0ab4e059629a.json"
     }
    ],
    "revisions": [],
@@ -10288,21 +10288,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "7084f1db-3362-4863-8d52-ad323e9fe089",
-     "from": "2026-10-01",
+     "uid": "42dc3f6c-03e5-4b07-a8d2-60d3c3a80cf6",
+     "from": "2026-12-09",
      "to": "2027-03-31",
-     "published_at": "2026-09-15T11:08:24.761961+09:00",
-     "path": "data/timetables/oshucity__bus-oshucity-iwate-jp/7084f1db-3362-4863-8d52-ad323e9fe089.json"
+     "published_at": "2026-12-09T18:44:14.778427+09:00",
+     "path": "data/timetables/oshucity__bus-oshucity-iwate-jp/42dc3f6c-03e5-4b07-a8d2-60d3c3a80cf6.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-09",
+     "path": "data/revisions/oshucity__bus-oshucity-iwate-jp/2026-12-09__42dc3f6c.json",
+     "published_at": "2026-12-09T18:44:14.778427+09:00"
+    }
+   ],
    "lead": {
-    "n": 4,
+    "n": 5,
     "late": 0,
     "censored": 0,
-    "median": 18,
+    "median": 16,
     "earliest": 146,
-    "latest": 4
+    "latest": 0
    }
   },
   {

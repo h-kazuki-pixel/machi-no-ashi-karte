@@ -3787,5 +3787,94 @@
    "old_days": 33,
    "new_days": 22
   }
+ },
+ {
+  "feed": "oshucity/bus-oshucity-iwate-jp",
+  "feed_name": "奥州市コミュニティバス",
+  "operator": "奥州市",
+  "change_date": "2026-12-09",
+  "published_at": "2026-12-09T18:44:14.778427+09:00",
+  "first_seen_at": "2026-12-09T21:17:43+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/oshucity__bus-oshucity-iwate-jp/2026-12-09__42dc3f6c.json",
+  "old_uid": "7084f1db-3362-4863-8d52-ad323e9fe089",
+  "new_uid": "42dc3f6c-03e5-4b07-a8d2-60d3c3a80cf6",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/oshucity__bus-oshucity-iwate-jp/2026-12-09__42dc3f6c.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "田原地区センター",
+      "to": "鹿野",
+      "day": "mon",
+      "date": "2026-11-16",
+      "cond": "9:54までに着く",
+      "before": {
+       "dep": "9:43",
+       "arr": "9:51",
+       "route": "市営バス 田原線"
+      },
+      "after": {
+       "dep": "9:43",
+       "arr": "9:51",
+       "route": "市営バス 田原線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "田中前",
+      "to": "匠田",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "11:50までに着く",
+      "before": {
+       "dep": "11:41",
+       "arr": "11:50",
+       "route": "胆沢水沢線"
+      },
+      "after": {
+       "dep": "11:41",
+       "arr": "11:50",
+       "route": "胆沢水沢線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "雇用促進西宿舎前",
+      "to": "南大鐘",
+      "day": "thu",
+      "date": "2026-11-26",
+      "cond": "11:48よりあとに乗る",
+      "before": {
+       "dep": "11:48",
+       "arr": "12:07",
+       "route": "胆沢水沢線"
+      },
+      "after": {
+       "dep": "11:48",
+       "arr": "12:07",
+       "route": "胆沢水沢線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 29,
+   "new_days": 28
+  }
  }
 ]

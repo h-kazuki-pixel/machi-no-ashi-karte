@@ -114,6 +114,14 @@
    "text": "大町市『特急バス「雷鳥ライナー」』GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "oshucity/bus-oshucity-iwate-jp",
+   "operator": "奥州市",
+   "feed_name": "奥州市コミュニティバス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "奥州市「奥州市コミュニティバス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "sankobus/sankobus",
    "operator": "産交バス",
    "feed_name": "産交バス",

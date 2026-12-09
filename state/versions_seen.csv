@@ -10283,3 +10283,5 @@ samukawatown/mokusei-go_kuramiomuraroute,052aaab9-25a9-427c-90c9-fe5477c71c67,20
 samukawatown/mokusei-go_southroute,8d1e2619-649d-4875-9a27-9aed88924491,2026-12-09T15:17:36+09:00,watch,2026-12-09T10:58:45.842138+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,error,,,,
 samukawatown/mokusei-go_eastroute,55208c37-61a8-4625-b55c-6a327f02a3c8,2026-12-09T15:17:36+09:00,watch,2026-12-09T11:02:24.747323+09:00,2025-12-01,2026-12-31,current,期間,CC BY 4.0,error,,,,
 matsumotocity/guruttomatsumotobus3,a9f2031b-2845-4cad-88e4-ee31107579dc,2026-12-09T15:17:36+09:00,watch,2026-12-09T09:19:51.583877+09:00,2026-12-08,2028-03-31,current,その他,CC BY 4.0,first,,,,
+oshucity/bus-oshucity-iwate-jp,42dc3f6c-03e5-4b07-a8d2-60d3c3a80cf6,2026-12-09T21:17:43+09:00,watch,2026-12-09T18:44:14.778427+09:00,2026-12-09,2027-03-31,current,臨時ダイヤ+その他,CC BY 4.0,A,2026-12-09,0,data/revisions/oshucity__bus-oshucity-iwate-jp/2026-12-09__42dc3f6c.json,
+ninomiyatown/Ninomiyatowncommunitybus,09de29ae-0da4-4ab3-94da-0ab4e059629a,2026-12-09T21:17:43+09:00,watch,2026-12-09T15:41:40.823777+09:00,2022-10-01,2027-12-31,current,期間+臨時ダイヤ,CC BY 4.0,B,,,,
