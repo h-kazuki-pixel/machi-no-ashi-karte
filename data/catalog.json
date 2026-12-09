@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-09T03:30:34+09:00",
+ "built_at": "2026-12-09T09:18:27+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5926,11 +5926,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "c50be81e-75dd-46cd-b833-88b31fe5e1b0",
+     "uid": "f4aac2a2-a3b6-46a0-bd63-0dcbe889b9a4",
      "from": "2026-12-02",
-     "to": "2027-03-05",
-     "published_at": "2026-12-02T04:05:44.267896+09:00",
-     "path": "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/c50be81e-75dd-46cd-b833-88b31fe5e1b0.json"
+     "to": "2027-03-12",
+     "published_at": "2026-12-09T04:05:45.071198+09:00",
+     "path": "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/f4aac2a2-a3b6-46a0-bd63-0dcbe889b9a4.json"
     }
    ],
    "revisions": [

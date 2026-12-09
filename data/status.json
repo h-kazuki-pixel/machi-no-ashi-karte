@@ -1,15 +1,12 @@
 {
- "last_checked_at": "2026-12-09T03:17:56+09:00",
+ "last_checked_at": "2026-12-09T09:17:38+09:00",
  "bootstrap": "調査(2026-11-23)の版の一覧から始めた",
- "last_run_started_at": "2026-12-09T03:17:56+09:00",
- "last_run_finished_at": "2026-12-09T03:30:34+09:00",
+ "last_run_started_at": "2026-12-09T09:17:38+09:00",
+ "last_run_finished_at": "2026-12-09T09:18:27+09:00",
  "last_run_mode": "normal",
- "last_run_errors": [
-  "keneibus/nagasaki-kenei-bus 9dc8e290 の印: <HTTPError 404: 'Not Found'>",
-  "kitakyushucity/koyanose-kusubashi-hoshigaoka 84c5c12c の印: <HTTPError 404: 'Not Found'>"
- ],
+ "last_run_errors": [],
  "feeds_total": 614,
- "versions_seen": 10268,
+ "versions_seen": 10280,
  "revisions": 31,
  "last_etag_check_at": "2026-12-09T03:17:56+09:00",
  "last_etag_check": {

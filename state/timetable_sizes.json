@@ -32310,19 +32310,6 @@
   "2028-05-24",
   "2026-11-01"
  ],
- "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/c50be81e-75dd-46cd-b833-88b31fe5e1b0.json": [
-  683061,
-  1634,
-  568,
-  [
-   [
-    "2026-12-02",
-    "2027-03-05"
-   ]
-  ],
-  "2028-05-25",
-  "2026-11-02"
- ],
  "data/timetables/shinkikanko__limonbus/c378cd95-e1d0-4a1c-b845-650770608d8d.json": [
   3015,
   6,
@@ -33811,5 +33798,18 @@
   ],
   "2028-05-31",
   "2026-11-08"
+ ],
+ "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/f4aac2a2-a3b6-46a0-bd63-0dcbe889b9a4.json": [
+  683061,
+  1634,
+  568,
+  [
+   [
+    "2026-12-02",
+    "2027-03-12"
+   ]
+  ],
+  "2028-06-01",
+  "2026-11-09"
  ]
 }
