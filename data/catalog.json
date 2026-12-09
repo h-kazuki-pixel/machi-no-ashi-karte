@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-09T09:18:27+09:00",
+ "built_at": "2026-12-09T15:18:04+09:00",
  "prefs": [
   {
    "code": 1,
@@ -95,7 +95,7 @@
   {
    "code": 20,
    "name": "長野県",
-   "feeds": 51
+   "feeds": 52
   },
   {
    "code": 21,
@@ -6588,6 +6588,30 @@
     "median": 7,
     "earliest": 10,
     "latest": 4
+   }
+  },
+  {
+   "feed": "matsumotocity/guruttomatsumotobus3",
+   "name": "松本市路線バス",
+   "operator": "松本市",
+   "pref": 20,
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "a9f2031b-2845-4cad-88e4-ee31107579dc",
+     "from": "2026-12-08",
+     "to": "2028-03-31",
+     "published_at": "2026-12-09T09:19:51.583877+09:00",
+     "path": "data/timetables/matsumotocity__guruttomatsumotobus3/a9f2031b-2845-4cad-88e4-ee31107579dc.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
    }
   },
   {

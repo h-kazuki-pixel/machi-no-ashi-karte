@@ -2023,8 +2023,8 @@
   "feed_pref_id": 14,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-12-07",
-  "last_published_at": "2026-12-07",
+  "last_updated_at": "2026-12-09",
+  "last_published_at": "2026-12-09",
   "latest_feed_start_date": "2026-12-01",
   "latest_feed_end_date": "2027-12-31",
   "feed_is_discontinued": false
@@ -2037,8 +2037,8 @@
   "feed_pref_id": 14,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-12-07",
-  "last_published_at": "2026-12-07",
+  "last_updated_at": "2026-12-09",
+  "last_published_at": "2026-12-09",
   "latest_feed_start_date": "2026-12-01",
   "latest_feed_end_date": "2027-12-31",
   "feed_is_discontinued": false
@@ -2051,10 +2051,10 @@
   "feed_pref_id": 14,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-12-07",
-  "last_published_at": "2026-12-07",
-  "latest_feed_start_date": "2026-12-01",
-  "latest_feed_end_date": "2027-12-31",
+  "last_updated_at": "2026-12-09",
+  "last_published_at": "2026-12-09",
+  "latest_feed_start_date": "2025-12-01",
+  "latest_feed_end_date": "2026-12-31",
   "feed_is_discontinued": false
  },
  "yokosukacity/hamachanbus": {
@@ -8593,6 +8593,20 @@
   "last_published_at": "2026-11-26",
   "latest_feed_start_date": "2026-11-24",
   "latest_feed_end_date": "2027-03-31",
+  "feed_is_discontinued": false
+ },
+ "matsumotocity/guruttomatsumotobus3": {
+  "organization_id": "matsumotocity",
+  "organization_name": "松本市",
+  "feed_id": "guruttomatsumotobus3",
+  "feed_name": "松本市路線バス",
+  "feed_pref_id": 20,
+  "feed_license": "CC BY 4.0",
+  "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "last_updated_at": "2026-12-09",
+  "last_published_at": "2026-12-09",
+  "latest_feed_start_date": "2026-12-08",
+  "latest_feed_end_date": "2028-03-31",
   "feed_is_discontinued": false
  }
 }
