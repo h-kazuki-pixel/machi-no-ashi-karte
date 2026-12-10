@@ -1,12 +1,14 @@
 {
- "last_checked_at": "2026-12-10T15:17:37+09:00",
+ "last_checked_at": "2026-12-10T21:17:38+09:00",
  "bootstrap": "調査(2026-11-23)の版の一覧から始めた",
- "last_run_started_at": "2026-12-10T15:17:37+09:00",
- "last_run_finished_at": "2026-12-10T15:17:54+09:00",
+ "last_run_started_at": "2026-12-10T21:17:38+09:00",
+ "last_run_finished_at": "2026-12-10T21:17:56+09:00",
  "last_run_mode": "normal",
- "last_run_errors": [],
+ "last_run_errors": [
+  "hakubavalley/bus-hakubavalley-nagano-jp 348a85ae: RuntimeError(\"<HTTPError 404: 'Not Found'>\")"
+ ],
  "feeds_total": 615,
- "versions_seen": 10298,
+ "versions_seen": 10299,
  "revisions": 32,
  "last_etag_check_at": "2026-12-10T03:17:38+09:00",
  "last_etag_check": {
