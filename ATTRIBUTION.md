@@ -7,6 +7,7 @@
 - JR東日本盛岡支社「わんタク定時便」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 加越能バス「加越能バス（一般路線）」GTFSデータ（CC0 1.0） — https://creativecommons.org/publicdomain/zero/1.0/deed.ja
 - 河北町「河北町営バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
+- 香取市「香取市循環バス」GTFSデータ（CC0 1.0） — https://creativecommons.org/publicdomain/zero/1.0/deed.ja
 - 長崎県営バス「長崎県営バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 株式会社高知駅前観光「空港連絡バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 熊本バス「熊本バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja

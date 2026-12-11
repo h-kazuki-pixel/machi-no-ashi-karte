@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-11T15:18:00+09:00",
+ "built_at": "2026-12-11T21:18:05+09:00",
  "prefs": [
   {
    "code": 1,
@@ -4302,13 +4302,26 @@
      "to": "2027-04-30",
      "published_at": "2026-11-30T18:53:32.295960+09:00",
      "path": "data/timetables/katoricity__katori-junkan/fd59b684-86e5-4f26-b5d2-3f2dc7c0444a.json"
+    },
+    {
+     "uid": "54f1abc5-d8f4-4860-acde-6cae64f8aa86",
+     "from": "2027-01-01",
+     "to": "2027-06-30",
+     "published_at": "2026-12-11T17:36:50.130273+09:00",
+     "path": "data/timetables/katoricity__katori-junkan/54f1abc5-d8f4-4860-acde-6cae64f8aa86.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-04",
+     "path": "data/revisions/katoricity__katori-junkan/2027-01-04__54f1abc5.json",
+     "published_at": "2026-12-11T17:36:50.130273+09:00"
+    }
+   ],
    "lead": {
     "n": 2,
     "late": 0,
-    "censored": 0,
+    "censored": 1,
     "leads": [
      15,
      28

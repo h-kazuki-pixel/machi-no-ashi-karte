@@ -4007,5 +4007,338 @@
    "old_days": 29,
    "new_days": 24
   }
+ },
+ {
+  "feed": "katoricity/katori-junkan",
+  "feed_name": "香取市循環バス",
+  "operator": "香取市",
+  "change_date": "2027-01-04",
+  "published_at": "2026-12-11T17:36:50.130273+09:00",
+  "first_seen_at": "2026-12-11T21:17:36+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "path": "data/revisions/katoricity__katori-junkan/2027-01-04__54f1abc5.json",
+  "old_uid": "fd59b684-86e5-4f26-b5d2-3f2dc7c0444a",
+  "new_uid": "54f1abc5-d8f4-4860-acde-6cae64f8aa86",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/katoricity__katori-junkan/2027-01-04__54f1abc5.json",
+   "n": 200,
+   "counts": {
+    "same": 169,
+    "better": 1,
+    "cannot": 18,
+    "small": 4,
+    "big": 3,
+    "will_be_able": 5
+   },
+   "shares": {
+    "same": 0.845,
+    "better": 0.005,
+    "cannot": 0.09,
+    "small": 0.02,
+    "big": 0.015,
+    "will_be_able": 0.025
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "諏訪神社",
+      "to": "水郷佐原山車会館",
+      "day": "sun",
+      "date": "2026-12-27",
+      "cond": "12:24までに着く",
+      "before": {
+       "dep": "12:12",
+       "arr": "12:15",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "after": {
+       "dep": "12:12",
+       "arr": "12:15",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "新田橋",
+      "to": "東大根塚",
+      "day": "wed",
+      "date": "2027-01-13",
+      "cond": "11:37までに着く",
+      "before": {
+       "dep": "11:17",
+       "arr": "11:29",
+       "route": "香取市循環バス小見川市街地ルート 北東ルート"
+      },
+      "after": {
+       "dep": "11:17",
+       "arr": "11:29",
+       "route": "香取市循環バス小見川市街地ルート 北東ルート"
+      },
+      "notes": []
+     },
+     {
+      "from": "諏訪神社",
+      "to": "県立佐原病院",
+      "day": "sun",
+      "date": "2027-02-07",
+      "cond": "15:30よりあとに乗る",
+      "before": {
+       "dep": "15:32",
+       "arr": "15:39",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "after": {
+       "dep": "15:32",
+       "arr": "15:39",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "better": [
+     {
+      "from": "篠原東",
+      "to": "香取市役所",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "13:17よりあとに乗る",
+      "before": {
+       "dep": "13:25",
+       "arr": "13:35",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "after": {
+       "dep": "13:17",
+       "arr": "13:35",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "notes": [
+       "split"
+      ]
+     }
+    ],
+    "cannot": [
+     {
+      "from": "香取神宮",
+      "to": "佐原駅",
+      "day": "sun",
+      "date": "2026-12-27",
+      "cond": "8:50までに着く",
+      "before": {
+       "dep": "8:25",
+       "arr": "8:42",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "水の郷さわら",
+      "to": "佐原駅",
+      "day": "sun",
+      "date": "2026-12-20",
+      "cond": "12:28よりあとに乗る",
+      "before": {
+       "dep": "12:33",
+       "arr": "12:42",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "水の郷さわら",
+      "to": "水郷佐原山車会館",
+      "day": "sat",
+      "date": "2027-02-06",
+      "cond": "13:40までに着く",
+      "before": {
+       "dep": "13:28",
+       "arr": "13:32",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served"
+      ]
+     }
+    ],
+    "small": [
+     {
+      "from": "篠原西",
+      "to": "佐原駅",
+      "day": "wed",
+      "date": "2027-02-03",
+      "cond": "13:45までに着く",
+      "before": {
+       "dep": "13:26",
+       "arr": "13:43",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "after": {
+       "dep": "13:16",
+       "arr": "13:43",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "notes": []
+     },
+     {
+      "from": "篠原東",
+      "to": "北２丁目",
+      "day": "wed",
+      "date": "2026-12-16",
+      "cond": "14:36までに着く",
+      "before": {
+       "dep": "14:18",
+       "arr": "14:32",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "after": {
+       "dep": "14:10",
+       "arr": "14:32",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "notes": [
+       "split"
+      ]
+     },
+     {
+      "from": "篠原東",
+      "to": "白楊高校前",
+      "day": "tue",
+      "date": "2026-12-08",
+      "cond": "13:41までに着く",
+      "before": {
+       "dep": "13:25",
+       "arr": "13:41",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "after": {
+       "dep": "13:17",
+       "arr": "13:41",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "佐原駅",
+      "to": "東関戸",
+      "day": "sat",
+      "date": "2026-12-26",
+      "cond": "8:00よりあとに乗る",
+      "before": {
+       "dep": "8:10",
+       "arr": "8:40",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "after": {
+       "dep": "9:20",
+       "arr": "9:50",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "notes": []
+     },
+     {
+      "from": "牧野",
+      "to": "佐原駅",
+      "day": "sat",
+      "date": "2027-02-06",
+      "cond": "13:11よりあとに乗る",
+      "before": {
+       "dep": "13:12",
+       "arr": "13:37",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "after": {
+       "dep": "13:57",
+       "arr": "14:22",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "notes": []
+     },
+     {
+      "from": "東関戸",
+      "to": "佐原駅",
+      "day": "sat",
+      "date": "2026-12-19",
+      "cond": "14:06までに着く",
+      "before": {
+       "dep": "14:00",
+       "arr": "14:02",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "after": {
+       "dep": "13:10",
+       "arr": "13:12",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "県立佐原病院",
+      "to": "水の郷さわら（臨時）",
+      "day": "sun",
+      "date": "2027-01-31",
+      "cond": "15:53までに着く",
+      "before": null,
+      "after": {
+       "dep": "15:39",
+       "arr": "15:53",
+       "route": "香取市循環バス休日周遊ルート"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "香取神宮（臨時）",
+      "to": "香取市役所",
+      "day": "fri",
+      "date": "2027-01-15",
+      "cond": "10:27よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "10:35",
+       "arr": "10:50",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "notes": []
+     },
+     {
+      "from": "香取神宮（臨時）",
+      "to": "寺宿",
+      "day": "thu",
+      "date": "2027-01-14",
+      "cond": "16:46までに着く",
+      "before": null,
+      "after": {
+       "dep": "16:36",
+       "arr": "16:43",
+       "route": "香取市循環バス佐原市街地ルート 東側ルート"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 28,
+   "new_days": 34
+  }
  }
 ]

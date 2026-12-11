@@ -42,6 +42,14 @@
    "text": "河北町「河北町営バス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "katoricity/katori-junkan",
+   "operator": "香取市",
+   "feed_name": "香取市循環バス",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "text": "香取市「香取市循環バス」GTFSデータ（CC0 1.0）"
+  },
+  {
    "feed": "keneibus/nagasaki-kenei-bus",
    "operator": "長崎県営バス",
    "feed_name": "長崎県営バス",
