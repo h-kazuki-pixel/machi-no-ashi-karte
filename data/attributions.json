@@ -202,6 +202,14 @@
    "text": "豊田市「とよたおいでんバス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "tsugarucity/tsugarucity_localtransportation",
+   "operator": "つがる市",
+   "feed_name": "つがる市地域内交通",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "つがる市「つがる市地域内交通」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "tsurutatown/tsuruta-townbus",
    "operator": "鶴田町",
    "feed_name": "鶴田町地域巡回バス",

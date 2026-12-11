@@ -3876,5 +3876,136 @@
    "old_days": 29,
    "new_days": 28
   }
+ },
+ {
+  "feed": "tsugarucity/tsugarucity_localtransportation",
+  "feed_name": "つがる市地域内交通",
+  "operator": "つがる市",
+  "change_date": "2026-12-11",
+  "published_at": "2026-12-11T14:50:42.054294+09:00",
+  "first_seen_at": "2026-12-11T15:17:34+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/tsugarucity__tsugarucity_localtransportation/2026-12-11__babfa0b7.json",
+  "old_uid": "75e0011d-0d4a-471d-b0ab-610bf0942c39",
+  "new_uid": "babfa0b7-0308-420a-bec4-dec36caade17",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/tsugarucity__tsugarucity_localtransportation/2026-12-11__babfa0b7.json",
+   "n": 200,
+   "counts": {
+    "same": 191,
+    "will_be_able": 9
+   },
+   "shares": {
+    "same": 0.955,
+    "will_be_able": 0.045
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "下古川",
+      "to": "じょっぱり温泉前",
+      "day": "mon",
+      "date": "2026-11-09",
+      "cond": "16:38までに着く",
+      "before": {
+       "dep": "16:28",
+       "arr": "16:35",
+       "route": "地域内交通 柏線"
+      },
+      "after": {
+       "dep": "16:28",
+       "arr": "16:35",
+       "route": "地域内交通 柏線"
+      },
+      "notes": []
+     },
+     {
+      "from": "越水郵便局前",
+      "to": "三ツ館下町",
+      "day": "thu",
+      "date": "2027-01-14",
+      "cond": "7:13までに着く",
+      "before": {
+       "dep": "7:09",
+       "arr": "7:11",
+       "route": "地域内交通 吹原線"
+      },
+      "after": {
+       "dep": "7:09",
+       "arr": "7:11",
+       "route": "地域内交通 吹原線"
+      },
+      "notes": []
+     },
+     {
+      "from": "イオンモールつがる柏",
+      "to": "商工会館前",
+      "day": "fri",
+      "date": "2026-11-27",
+      "cond": "13:49よりあとに乗る",
+      "before": {
+       "dep": "13:55",
+       "arr": "14:07",
+       "route": "地域内交通 柏線"
+      },
+      "after": {
+       "dep": "13:55",
+       "arr": "14:07",
+       "route": "地域内交通 柏線"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "柏支所前",
+      "to": "上相野",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "11:53よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "12:03",
+       "arr": "12:08",
+       "route": "地域内交通 柏線"
+      },
+      "notes": []
+     },
+     {
+      "from": "笹木・小中野",
+      "to": "小中野",
+      "day": "sat",
+      "date": "2027-01-09",
+      "cond": "10:11よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "10:15",
+       "arr": "10:16",
+       "route": "地域内交通 柏線"
+      },
+      "notes": []
+     },
+     {
+      "from": "笹木・小中野",
+      "to": "下桑野木田",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "14:06までに着く",
+      "before": null,
+      "after": {
+       "dep": "13:55",
+       "arr": "13:58",
+       "route": "地域内交通 柏線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 29,
+   "new_days": 24
+  }
  }
 ]
