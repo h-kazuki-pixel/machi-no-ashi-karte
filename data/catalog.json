@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-12T03:29:49+09:00",
+ "built_at": "2026-12-12T04:00:20+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1743,22 +1743,15 @@
    "pref": 20,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "2b29dc4b-2d67-440a-bb9a-dcea0e939000",
-     "from": "2026-12-14",
-     "to": "2027-04-06",
-     "published_at": "2026-12-03T21:35:19.184552+09:00",
-     "path": "data/timetables/hakubavalley__bus-hakubavalley-nagano-jp/2b29dc4b-2d67-440a-bb9a-dcea0e939000.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "hakusancity/hakusan_bus_meguru",
@@ -4883,22 +4876,15 @@
    "pref": 40,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "84c5c12c-efd1-4bb6-a756-df8f5cf96463",
-     "from": "2026-03-21",
-     "to": "2027-03-31",
-     "published_at": "2026-03-21T10:44:53.908682+09:00",
-     "path": "data/timetables/kitakyushucity__koyanose-kusubashi-hoshigaoka/84c5c12c-efd1-4bb6-a756-df8f5cf96463.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "kitakyushucity/okura",
@@ -11177,22 +11163,15 @@
    "pref": 14,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "9cf958d2-57b6-428e-aceb-d1c767b6216c",
-     "from": "2026-12-01",
-     "to": "2027-12-31",
-     "published_at": "2026-12-07T11:32:07.374952+09:00",
-     "path": "data/timetables/samukawatown__mokusei-go_eastroute/9cf958d2-57b6-428e-aceb-d1c767b6216c.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "samukawatown/mokusei-go_kuramiomuraroute",
@@ -11201,22 +11180,15 @@
    "pref": 14,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "b5480d9f-dcbc-4a37-94d4-c92a994ea1fc",
-     "from": "2026-12-01",
-     "to": "2027-12-31",
-     "published_at": "2026-12-07T11:50:53.467288+09:00",
-     "path": "data/timetables/samukawatown__mokusei-go_kuramiomuraroute/b5480d9f-dcbc-4a37-94d4-c92a994ea1fc.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "samukawatown/mokusei-go_southroute",
@@ -11225,22 +11197,15 @@
    "pref": 14,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "a2f293a5-7bb1-41e7-950e-ff3cd7e75072",
-     "from": "2026-12-01",
-     "to": "2027-12-31",
-     "published_at": "2026-12-07T11:34:00.279700+09:00",
-     "path": "data/timetables/samukawatown__mokusei-go_southroute/a2f293a5-7bb1-41e7-950e-ff3cd7e75072.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "sanjocity/guruttosan",

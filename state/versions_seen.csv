@@ -94,7 +94,7 @@ hanamakicity/hanamaki,f6c0f57d-74f4-466c-a6f0-d0076e556278,,調査(2026-11-23),2
 hanamakicity/hanamaki,6d963ba5-071f-4a0b-b443-ffaedfbfdd97,,調査(2026-11-23),2025-03-24T10:58:56.717091+09:00,2025-04-01,2026-03-31,prev_4,路線+期間,CC BY 4.0,,,,,
 hanamakicity/hanamaki,a1f50ecb-685d-4dfe-a7b3-688b6712de35,,調査(2026-11-23),2025-12-24T21:52:42.249760+09:00,2024-12-23,2025-03-31,prev_5,臨時ダイヤ,CC BY 4.0,,,,,
 hanamakicity/hanamaki,08d2fb5c-f2eb-4e94-94da-98513da17dcf,,調査(2026-11-23),2025-12-24T21:52:44.529537+09:00,2024-10-09,2025-03-31,prev_6,時刻表,CC BY 4.0,,,,,
-ichinosekicity/Ichinosekibus,c7a4f6ca-86c9-4dcc-ac46-bb4102a3f102,,調査(2026-11-23),2026-10-07T08:57:21.217004+09:00,2026-04-01,2027-03-31,current,時刻表+路線+停留所,CC BY 4.0,,,,,
+ichinosekicity/Ichinosekibus,c7a4f6ca-86c9-4dcc-ac46-bb4102a3f102,,調査(2026-11-23),2026-10-07T08:57:21.217004+09:00,2026-04-01,2027-03-31,current,時刻表+路線+停留所,CC BY 4.0,,,,,2026-12-12T03:47:51+09:00
 ichinosekicity/Ichinosekibus,75c1d647-de08-45ab-9767-153797c02b57,,調査(2026-11-23),2025-03-28T11:44:02.925937+09:00,2025-04-01,2026-03-31,prev_1,時刻表,CC BY 4.0,,,,,
 ichinosekicity/Ichinosekibus,524e5734-05b7-42ab-88ff-4fdd126387de,,調査(2026-11-23),2024-05-15T10:51:00.404792+09:00,2024-04-01,2025-03-31,prev_2,時刻表,CC BY 4.0,,,,,
 ichinosekicity/Ichinosekibus,ec023f86-642d-4c59-aeec-bb68efd3e901,,調査(2026-11-23),2024-05-02T11:13:42.645128+09:00,2024-04-01,2025-03-31,prev_3,申告なし(すべて未選択),CC BY 4.0,,,,,
@@ -577,13 +577,13 @@ oizumitown/kouikikoukyoubasuaozora,bdd68a00-9651-49ef-a472-69f0c7c79b4f,,調査(
 oizumitown/kouikikoukyoubasuaozora,3e700252-2134-4607-b922-0d81f87b204a,,調査(2026-11-23),2023-04-19T11:30:03.133052+09:00,2023-04-17,2024-04-16,prev_4,停留所,CC BY 4.0,,,,,
 oizumitown/kouikikoukyoubasuaozora,6333fba4-f35e-46ad-9a4a-a30b16eb1344,,調査(2026-11-23),2023-03-07T11:50:55.580065+09:00,2022-10-06,2023-10-05,prev_5,申告なし(すべて未選択),CC BY 4.0,,,,,
 hannocity/odekakemuma-minamikoma,c5cf923e-d368-40a7-b563-d0e1e9701c25,,調査(2026-11-23),2025-12-25T10:46:54.485159+09:00,2025-01-01,2026-12-31,current,期間,CC0 1.0,,,,,
-hannocity/odekakemuma-minamikoma,32674ac1-24b5-4857-be4a-d88271e54e29,,調査(2026-11-23),2025-12-25T09:28:03.547071+09:00,2024-10-01,2025-12-31,prev_1,時刻表,CC0 1.0,,,,,
+hannocity/odekakemuma-minamikoma,32674ac1-24b5-4857-be4a-d88271e54e29,,調査(2026-11-23),2025-12-25T09:28:03.547071+09:00,2024-10-01,2025-12-31,prev_1,時刻表,CC0 1.0,,,,,2026-12-12T03:47:51+09:00
 hannocity/odekakemuma-minamikoma,d74b8974-5676-478c-9855-c10c4a8bb1f4,,調査(2026-11-23),2024-03-13T13:12:43.964965+09:00,2023-09-01,2024-12-31,prev_2,路線,CC0 1.0,,,,,
 hannocity/odekakemuma-seimei-kaji,4fd38f4d-63f6-4b0a-b406-672a9a6baa26,,調査(2026-11-23),2026-03-17T13:56:23.340133+09:00,2025-04-01,2027-03-31,current,期間,CC0 1.0,,,,,
 hannocity/odekakemuma-seimei-kaji,38269ec0-3868-4eef-b0a3-e5a9772929aa,,調査(2026-11-23),2025-02-14T16:30:20.602843+09:00,2025-02-14,2025-12-31,prev_1,期間,CC0 1.0,,,,,
 hannocity/odekakemuma-seimei-kaji,278749b3-a769-4419-8335-f4cc404a9619,,調査(2026-11-23),2024-03-13T13:09:25.133219+09:00,2024-02-21,2025-02-20,prev_2,路線,CC0 1.0,,,,,
 hannocity/odekakemuma-haraichiba,3f3f81aa-c18a-4058-ab70-af12161782d3,,調査(2026-11-23),2025-12-25T10:44:47.840232+09:00,2025-01-01,2026-12-31,current,期間,CC0 1.0,,,,,
-hannocity/odekakemuma-haraichiba,cda28481-ed4f-48e9-a40b-f0083496b4f7,,調査(2026-11-23),2025-12-25T09:30:20.141438+09:00,2024-10-01,2025-12-31,prev_1,時刻表,CC0 1.0,,,,,
+hannocity/odekakemuma-haraichiba,cda28481-ed4f-48e9-a40b-f0083496b4f7,,調査(2026-11-23),2025-12-25T09:30:20.141438+09:00,2024-10-01,2025-12-31,prev_1,時刻表,CC0 1.0,,,,,2026-12-12T03:47:51+09:00
 hannocity/odekakemuma-haraichiba,30d74532-6e01-41b4-9184-9e48f14e3751,,調査(2026-11-23),2025-12-25T09:30:23.421576+09:00,2023-09-01,2024-12-31,prev_2,路線,CC0 1.0,,,,,
 kumagayacity/yuuyuubus,9355b5ec-5335-4e4c-9b2e-c6d6feaa42bf,,調査(2026-11-23),2026-03-27T13:33:23.179901+09:00,2026-04-01,2027-12-31,current,時刻表+路線+停留所,CC BY 4.0,,,,,
 kumagayacity/yuuyuubus,ee58e77a-2545-4dd9-85bb-6f597a761432,,調査(2026-11-23),2025-10-14T11:47:09.287445+09:00,2025-10-01,2026-12-31,prev_1,時刻表+路線+停留所,CC BY 4.0,,,,,
@@ -686,14 +686,14 @@ chigasakicity/eboshigou,13693a4c-5b61-4868-9cc8-839d504d964f,,調査(2026-11-23)
 chigasakicity/eboshigou,07e2dd28-1163-4426-802a-a37da0225aa1,,調査(2026-11-23),2026-04-27T12:01:55.372467+09:00,2024-10-01,2026-05-01,prev_1,期間,CC BY 4.0,,,,,2026-11-28T03:47:51+09:00
 daishinto/Radiant-City,b50c5eb9-4280-40ef-9029-b9d8f8e77dbd,,調査(2026-11-23),2026-02-26T10:28:23.100944+09:00,2026-03-01,2027-02-28,current,運賃+期間+臨時ダイヤ,CC0 1.0,,,,,
 daishinto/Radiant-City,a684d364-ec15-46c4-b9e3-3d5ddcd449d6,,調査(2026-11-23),2025-05-23T16:41:46.309764+09:00,2025-05-25,2026-05-24,prev_1,その他,CC0 1.0,,,,,
-ninomiyatown/Ninomiyatowncommunitybus,eb3182e0-0368-4fad-976c-6b9c3dbf3587,,調査(2026-11-23),2026-10-15T15:22:00.788263+09:00,2022-10-01,2026-12-31,current,臨時ダイヤ,CC BY 4.0,,,,,
+ninomiyatown/Ninomiyatowncommunitybus,eb3182e0-0368-4fad-976c-6b9c3dbf3587,,調査(2026-11-23),2026-10-15T15:22:00.788263+09:00,2022-10-01,2026-12-31,current,臨時ダイヤ,CC BY 4.0,,,,,2026-12-12T03:47:51+09:00
 samukawatown/mokusei-go_kuramiomuraroute,cb8f2162-dde2-4c33-94df-cf48acddb6c9,,調査(2026-11-23),2025-12-25T09:50:36.408012+09:00,2025-12-01,2026-12-31,current,期間,CC BY 4.0,,,,,
 samukawatown/mokusei-go_kuramiomuraroute,fab9113f-6ae2-4e70-b3e7-931ead4394a6,,調査(2026-11-23),2025-01-06T09:46:48.791867+09:00,2024-12-01,2025-12-31,prev_1,期間,CC BY 4.0,,,,,
 samukawatown/mokusei-go_kuramiomuraroute,e4a725dd-a0cc-4baa-a60c-1c81a1994f59,,調査(2026-11-23),2024-01-06T01:16:52.469267+09:00,2023-12-01,2024-12-31,prev_2,申告なし(すべて未選択),CC BY 4.0,,,,,
 samukawatown/mokusei-go_southroute,4bcb15f8-ec9e-408c-b0a1-506e9a35c922,,調査(2026-11-23),2025-12-25T09:49:48.607995+09:00,2025-12-01,2026-12-31,current,期間,CC BY 4.0,,,,,
 samukawatown/mokusei-go_southroute,0a2c8cfa-f508-44f6-8f45-e47419acae59,,調査(2026-11-23),2025-01-06T09:46:03.979265+09:00,2024-12-01,2025-12-31,prev_1,期間,CC BY 4.0,,,,,
 samukawatown/mokusei-go_southroute,dda90c9e-1e91-45f4-936b-57cbed33e7fa,,調査(2026-11-23),2024-01-06T01:14:37.315192+09:00,2023-12-01,2024-12-31,prev_2,申告なし(すべて未選択),CC BY 4.0,,,,,
-samukawatown/mokusei-go_eastroute,0e94a1ac-9270-4a3b-bc2c-2cd01894c583,,調査(2026-11-23),2025-12-25T09:48:08.315934+09:00,2025-12-01,2026-12-31,current,期間,CC BY 4.0,,,,,
+samukawatown/mokusei-go_eastroute,0e94a1ac-9270-4a3b-bc2c-2cd01894c583,,調査(2026-11-23),2025-12-25T09:48:08.315934+09:00,2025-12-01,2026-12-31,current,期間,CC BY 4.0,,,,,2026-12-12T03:47:51+09:00
 samukawatown/mokusei-go_eastroute,8646bdae-e4ae-44b6-ad84-2a5cd7015400,,調査(2026-11-23),2025-01-06T09:45:06.594955+09:00,2024-12-01,2025-12-31,prev_1,期間,CC BY 4.0,,,,,
 samukawatown/mokusei-go_eastroute,f2ab92c0-676a-4944-adee-30d302462dbc,,調査(2026-11-23),2024-01-06T01:07:09.396646+09:00,2023-12-01,2024-12-31,prev_2,申告なし(すべて未選択),CC BY 4.0,,,,,
 yokosukacity/hamachanbus,b11e5c54-2a75-4f8b-bec9-f225a2f5bc46,,調査(2026-11-23),2026-03-16T14:55:12.027977+09:00,2023-06-01,2028-03-31,current,期間,CC BY 4.0,,,,,
@@ -1260,7 +1260,7 @@ minamishinshu/Minamishinshu-takagi-1,d361ee7f-f33b-4429-9e78-d4c30273254e,,調�
 minamishinshu/Minamishinshu-takagi-1,3d073b51-fa18-408e-8a39-92f004d3d09c,,調査(2026-11-23),2024-03-28T13:59:01.365724+09:00,2024-04-01,2025-03-31,prev_10,時刻表+路線+停留所,CC BY 4.0,,,,,
 minamishinshu/Minamishinshu-takagi-1,174321d2-a87e-4509-b861-b22be1c0e777,,調査(2026-11-23),2023-05-01T11:07:06.076770+09:00,2023-04-13,2024-03-31,prev_11,路線,CC BY 4.0,,,,,
 nagadenbus/nagadenbus-iizuna,f0696a8a-ef0e-4019-a7e1-08d474ed97b8,,調査(2026-11-23),2026-04-15T11:34:55.980642+09:00,2026-04-15,2027-04-14,current,その他,CC BY 4.0,,,,,
-nagadenbus/nagadenbus-exp,cd7ab229-36f3-4e6f-9a6f-be969ca5d58e,,調査(2026-11-23),2026-07-06T11:23:05.483679+09:00,2026-04-07,2026-12-04,current,その他,CC BY 4.0,,,,,
+nagadenbus/nagadenbus-exp,cd7ab229-36f3-4e6f-9a6f-be969ca5d58e,,調査(2026-11-23),2026-07-06T11:23:05.483679+09:00,2026-04-07,2026-12-04,current,その他,CC BY 4.0,,,,,2026-12-12T03:47:51+09:00
 nagadenbus/nagadenbus-nakano,761a0f21-d928-444a-a1cd-6759f4c467bb,,調査(2026-11-23),2026-04-15T12:45:01.115685+09:00,2026-04-15,2027-04-14,current,時刻表,CC BY 4.0,,,,,
 nagadenbus/nagadenbus-nagano,c8991724-9bd2-42e9-a2f8-7ab4d3eaaf8c,,調査(2026-11-23),2026-11-06T16:34:49.452660+09:00,2026-03-30,2027-03-29,current,臨時ダイヤ,CC BY 4.0,,,,,
 nagadenbus/obuse-romango,2727e3e5-32d7-49c7-9359-95be62a4ea43,,調査(2026-11-23),2026-04-25T16:56:29.569567+09:00,2026-04-25,2026-11-23,current,申告なし(すべて未選択),CC BY 4.0,,,,,
@@ -7989,7 +7989,7 @@ kitakyushucity/oma-dobaru,42ddbbab-4094-48de-8607-dccf2481ad4c,,調査(2026-11-2
 kitakyushucity/oma-dobaru,80f7bc44-162d-415b-b8a3-90f9175a4aad,,調査(2026-11-23),2025-03-19T18:14:15.121454+09:00,2025-04-01,2026-03-31,prev_3,期間,CC BY 4.0,,,,,
 kitakyushucity/oma-dobaru,4e9b2813-6eb5-428c-8e37-b96133cdb13f,,調査(2026-11-23),2024-12-25T17:43:48.026308+09:00,2024-04-01,2025-03-31,prev_4,臨時ダイヤ,CC BY 4.0,,,,,
 kitakyushucity/oma-dobaru,472f4631-b281-46b6-9299-4d7e6365b577,,調査(2026-11-23),2023-12-21T15:02:26.537937+09:00,2023-04-01,2024-03-31,prev_5,路線,CC BY 4.0,,,,,
-kitakyushucity/koyanose-kusubashi-hoshigaoka,84c5c12c-efd1-4bb6-a756-df8f5cf96463,,調査(2026-11-23),2026-03-21T10:44:53.908682+09:00,2026-03-21,2027-03-31,current,期間,CC BY 4.0,,,,,
+kitakyushucity/koyanose-kusubashi-hoshigaoka,84c5c12c-efd1-4bb6-a756-df8f5cf96463,,調査(2026-11-23),2026-03-21T10:44:53.908682+09:00,2026-03-21,2027-03-31,current,期間,CC BY 4.0,,,,,2026-12-12T03:47:51+09:00
 kitakyushucity/koyanose-kusubashi-hoshigaoka,34a3605a-414b-435d-a6d7-a50e54409f1b,,調査(2026-11-23),2025-12-18T17:53:10.949015+09:00,2025-12-16,2026-03-31,prev_1,臨時ダイヤ,CC BY 4.0,,,,,
 kitakyushucity/koyanose-kusubashi-hoshigaoka,c7d32b73-47b9-461e-bc0a-2e3856e76acf,,調査(2026-11-23),2025-03-19T17:05:18.704397+09:00,2025-04-01,2026-03-31,prev_2,期間,CC BY 4.0,,,,,
 kitakyushucity/koyanose-kusubashi-hoshigaoka,4cebeafe-6d94-40a1-a37f-a0ea69e9aae0,,調査(2026-11-23),2024-10-03T16:41:42.516282+09:00,2024-04-01,2025-03-31,prev_3,その他,CC BY 4.0,,,,,
@@ -8028,11 +8028,11 @@ munakatacity/MunakataCityFureaiBus,4b1827c9-21f6-411f-84d3-0dc43ef93f45,,調査(
 munakatacity/MunakataCityFureaiBus,e7d8c1e4-9309-4277-876e-4963cd400e04,,調査(2026-11-23),2026-03-23T09:48:40.039414+09:00,2026-04-01,2027-03-31,prev_1,路線+期間,CC BY 4.0,,,,,
 munakatacity/MunakataCityFureaiBus,d3df91f2-62b4-451c-b030-2ca253ac0f76,,調査(2026-11-23),2025-02-19T13:22:52.825183+09:00,2022-03-07,2026-03-31,prev_2,期間,CC BY 4.0,,,,,
 munakatacity/MunakataMankitsuShuyuBus,112c74f1-e3ae-4de2-a04a-2338aa315f27,,調査(2026-11-23),2025-08-01T14:32:59.966076+09:00,2025-07-19,2025-10-26,prev_1,申告なし(すべて未選択),CC BY 4.0,,,,,
-munakatacity/MunakataCityOshimaFerry,e41acd82-70e6-4004-94d4-f925c26b3228,,調査(2026-11-23),2026-03-06T10:46:56.130322+09:00,2022-04-01,2027-03-31,current,期間,CC BY 4.0,,,,,
+munakatacity/MunakataCityOshimaFerry,e41acd82-70e6-4004-94d4-f925c26b3228,,調査(2026-11-23),2026-03-06T10:46:56.130322+09:00,2022-04-01,2027-03-31,current,期間,CC BY 4.0,,,,,2026-12-12T03:47:51+09:00
 munakatacity/MiyawakaMunakataLine,866522b6-4ddd-4582-b7ac-f108c5142d64,,調査(2026-11-23),2026-09-20T15:47:56.065131+09:00,2026-04-01,2027-03-31,current,その他,CC BY 4.0,,,,,
 munakatacity/MiyawakaMunakataLine,c958213f-1d72-4bd2-bfb8-01dd60a4073a,,調査(2026-11-23),2025-07-30T21:14:02.752229+09:00,2025-08-01,2026-03-31,prev_1,時刻表,CC BY 4.0,,,,,
 munakatacity/MiyawakaMunakataLine,a61bc724-bff4-4349-b548-0f9d6b012f70,,調査(2026-11-23),2025-07-30T21:13:02.267849+09:00,2025-04-01,2025-07-31,prev_2,申告なし(すべて未選択),CC BY 4.0,,,,,
-munakatacity/MunakataCityJinoshimaFerry,a5f20d75-0ced-4966-9f26-60fd4b138e6c,,調査(2026-11-23),2026-03-06T10:52:59.000882+09:00,2022-04-01,2027-03-31,current,期間,CC BY 4.0,,,,,
+munakatacity/MunakataCityJinoshimaFerry,a5f20d75-0ced-4966-9f26-60fd4b138e6c,,調査(2026-11-23),2026-03-06T10:52:59.000882+09:00,2022-04-01,2027-03-31,current,期間,CC BY 4.0,,,,,2026-12-12T03:47:51+09:00
 nogatacity/NogataCityCommunityBus,1dbd525b-a5d7-4699-97c0-0da13a621e42,,調査(2026-11-23),2026-09-24T11:57:41.806508+09:00,2026-10-01,2027-03-31,current,時刻表+路線+停留所,CC BY 4.0,,,,,
 nogatacity/NogataCityCommunityBus,7f18ec59-2b03-4566-92d3-c04badf50b7e,,調査(2026-11-23),2026-03-18T19:50:48.221703+09:00,2026-04-01,2027-03-31,prev_1,時刻表+路線+停留所+期間,CC BY 4.0,,,,,
 nogatacity/NogataCityCommunityBus,0cec384e-a78c-4c18-a811-028a44622078,,調査(2026-11-23),2025-03-17T12:17:18.330024+09:00,2024-03-01,2026-03-31,prev_2,期間,CC BY 4.0,,,,,
@@ -8066,7 +8066,7 @@ tagawacity/TagawaCityCommunityBus,351973d9-eb67-4363-abe9-b5f8806941e6,,調査(2
 tagawacity/TagawaCityCommunityBus,240f719d-6492-4bee-8fa3-aef8f8a0fc94,,調査(2026-11-23),2025-08-20T08:35:47.377833+09:00,2025-01-06,2025-10-05,prev_2,期間,CC BY 4.0,,,,,
 tagawacity/TagawaCityCommunityBus,6fbef016-8dd8-42be-9843-4cfad086da68,,調査(2026-11-23),2024-10-29T20:25:21.341671+09:00,2024-10-07,2025-10-03,prev_3,その他,CC BY 4.0,,,,,
 tagawacity/TagawaCityCommunityBus,6b49b0ee-84dc-4054-9c35-6acc5c3c0d43,,調査(2026-11-23),2024-02-27T14:50:53.192018+09:00,2023-10-02,2025-03-31,prev_4,その他,CC BY 4.0,,,,,
-taiyo-koutu/taiyo-koutu,80d0d348-9522-4c23-87d4-3a21bde31d85,,調査(2026-11-23),2026-05-15T17:24:03.558362+09:00,2026-04-01,2027-03-31,current,その他,CC BY 4.0,,,,,
+taiyo-koutu/taiyo-koutu,80d0d348-9522-4c23-87d4-3a21bde31d85,,調査(2026-11-23),2026-05-15T17:24:03.558362+09:00,2026-04-01,2027-03-31,current,その他,CC BY 4.0,,,,,2026-12-12T03:47:51+09:00
 yanagawacity/YanagawaCityCommunityBus,ef43f8dd-62fa-4e2a-8cf3-1be01ce9f65b,,調査(2026-11-23),2026-07-22T15:37:33.032542+09:00,2026-10-01,2027-09-30,current,時刻表+停留所+期間,CC BY 4.0,,,,,
 yanagawacity/YanagawaCityCommunityBus,e930b3fe-59a3-4c7d-90ac-f81b77d9c2d7,,調査(2026-11-23),2026-02-26T08:10:28.408457+09:00,2025-10-01,2027-03-31,prev_1,期間,CC BY 4.0,,,,,
 yanagawacity/YanagawaCityCommunityBus,4b1a4ccf-c9b1-4c13-b335-7fb63e69dece,,調査(2026-11-23),2025-08-31T20:28:34.563522+09:00,2024-10-01,2025-09-30,prev_2,期間,CC BY 4.0,,,,,
@@ -9511,7 +9511,7 @@ kumamotodentetsu/kumamotodentetsu-bus,af48577f-5275-47b9-92c6-6fa6396c3e94,,調�
 kumamotodentetsu/kumamotodentetsu-bus,fae743b0-5c71-42cb-b534-c45016bee1d3,,調査(2026-11-23),2025-08-11T04:05:50.162142+09:00,2025-05-12,2025-11-17,prev_468,申告なし(すべて未選択),CC BY 4.0,,,,,
 kumamotodentetsu/kumamotodentetsu-bus,8b63911e-ffca-4148-a6db-f7bd9cffb243,,調査(2026-11-23),2025-08-10T04:05:51.000955+09:00,2025-05-12,2025-11-17,prev_469,申告なし(すべて未選択),CC BY 4.0,,,,,
 kumamotodentetsu/kumamotodentetsu-bus,8d32050b-7ad5-4fd8-94d6-03cf1f43ed88,,調査(2026-11-23),2025-08-09T04:05:49.961490+09:00,2025-05-12,2025-11-17,prev_470,申告なし(すべて未選択),CC BY 4.0,,,,,
-kumamotodentetsu/kumamotodentetsu,4d8e3a90-47f8-43d9-8d37-aaa72a5034c0,,調査(2026-11-23),2026-11-11T12:22:27.499083+09:00,2026-05-11,2026-12-28,current,その他,CC0 1.0,,,,,
+kumamotodentetsu/kumamotodentetsu,4d8e3a90-47f8-43d9-8d37-aaa72a5034c0,,調査(2026-11-23),2026-11-11T12:22:27.499083+09:00,2026-05-11,2026-12-28,current,その他,CC0 1.0,,,,,2026-12-12T03:47:51+09:00
 kumamotodentetsu/kumamotodentetsu,4dba830b-9a22-4228-8e40-9c2c49255be4,,調査(2026-11-23),2025-12-19T16:33:13.246898+09:00,2025-12-01,2026-12-28,prev_1,期間+臨時ダイヤ,CC0 1.0,,,,,
 kumamotodentetsu/kumamotodentetsu,90045f50-d269-436f-a51d-dd39ead07ee8,,調査(2026-11-23),2025-09-29T21:43:37.092064+09:00,2025-10-01,2025-12-28,prev_2,運賃,CC0 1.0,,,,,
 kumamotodentetsu/kumamotodentetsu,a8bd4e9e-7dc8-4c2e-9741-8f149cd2856f,,調査(2026-11-23),2025-07-22T22:19:51.645724+09:00,2025-07-01,2025-12-28,prev_3,臨時ダイヤ,CC0 1.0,,,,,
@@ -10182,7 +10182,7 @@ sankobus/sankobus,0b9a70b7-e248-42d4-82b3-34534840fe33,2026-12-03T09:17:36+09:00
 ryugasakicity/Ryugasakishi-communitybus,3e4d1383-8fc4-4b2c-8ede-ba313764a72b,2026-12-03T15:17:38+09:00,watch,2026-12-03T09:56:01.492724+09:00,2025-09-01,2027-12-31,current,その他,CC BY 4.0,B,,,,
 kuroiwa-kanko/GTFS-Kuroiwakanko_Localbus,32833e32-8361-4631-921e-67541648ccd4,2026-12-03T15:17:38+09:00,watch,2026-12-03T10:52:06.291172+09:00,2026-12-01,2027-03-26,current,臨時ダイヤ,CC BY 4.0,B,,,,
 chitetsu/chitetsubus,9bd95860-00c5-447c-bec9-c5a542006021,2026-12-03T21:17:36+09:00,watch,2026-12-03T21:00:39.356954+09:00,2026-12-03,2027-12-02,current,その他,CC0 1.0,A,2026-12-05,2,data/revisions/chitetsu__chitetsubus/2026-12-05__9bd95860.json,
-hakubavalley/bus-hakubavalley-nagano-jp,2b29dc4b-2d67-440a-bb9a-dcea0e939000,2026-12-04T03:17:35+09:00,watch,2026-12-03T21:35:19.184552+09:00,2026-12-14,2027-04-06,next_1,時刻表+路線+停留所+運賃+期間,CC BY 4.0,C,,,,
+hakubavalley/bus-hakubavalley-nagano-jp,2b29dc4b-2d67-440a-bb9a-dcea0e939000,2026-12-04T03:17:35+09:00,watch,2026-12-03T21:35:19.184552+09:00,2026-12-14,2027-04-06,next_1,時刻表+路線+停留所+運賃+期間,CC BY 4.0,C,,,,2026-12-12T03:47:51+09:00
 mie-kotsu/sancoinanki,6a3aaefc-db6f-4636-bb7a-6482d252a8ac,2026-12-04T09:17:35+09:00,watch,2026-12-04T04:05:44.761388+09:00,2026-04-01,2027-03-06,current,申告なし,CC BY 4.0,same(指紋),,,,
 mie-kotsu/sancochusei,ac1adb56-090f-4657-842b-2eaacda15d44,2026-12-04T09:17:35+09:00,watch,2026-12-04T04:05:41.313699+09:00,2026-10-07,2027-03-06,current,申告なし,CC BY 4.0,A,2026-10-07,-58,作らない（30日より前の改正）,
 mie-kotsu/sancoiga,9cbf2509-5d58-4ada-b6ae-af6f976374fe,2026-12-04T09:17:35+09:00,watch,2026-12-04T04:05:39.553960+09:00,2026-10-01,2027-03-06,current,申告なし,CC BY 4.0,same(指紋),,,,
@@ -10240,9 +10240,9 @@ kumamoto-toshibus/kumamoto-toshibus,6663288e-3a9e-4c06-b248-94f278c8470d,2026-12
 kumamotodentetsu/kumamotodentetsu-bus,3907e3c5-9299-4a35-8ff1-d160248631f7,2026-12-07T09:17:37+09:00,watch,2026-12-07T04:05:44.686794+09:00,2026-12-02,2027-03-10,current,申告なし,CC BY 4.0,same(指紋),,,,
 sankobus/sankobus,291fae5a-78b6-4fff-81e4-44c27111ba02,2026-12-07T09:17:37+09:00,watch,2026-12-07T04:05:51.035442+09:00,2026-12-04,2027-03-10,current,申告なし,CC BY 4.0,same(指紋),,,,
 jr-east-morioka/JReast_wandotaxi,dab54534-ae4e-40cb-9f55-14c22467cff8,2026-12-07T15:17:36+09:00,watch,2026-12-07T14:14:33.793982+09:00,2026-12-14,2027-04-01,next_1,時刻表,CC BY 4.0,A,2026-12-14,7,data/revisions/jr-east-morioka__JReast_wandotaxi/2026-12-14__dab54534.json,
-samukawatown/mokusei-go_kuramiomuraroute,b5480d9f-dcbc-4a37-94d4-c92a994ea1fc,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:50:53.467288+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,
-samukawatown/mokusei-go_southroute,a2f293a5-7bb1-41e7-950e-ff3cd7e75072,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:34:00.279700+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,
-samukawatown/mokusei-go_eastroute,9cf958d2-57b6-428e-aceb-d1c767b6216c,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:32:07.374952+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,
+samukawatown/mokusei-go_kuramiomuraroute,b5480d9f-dcbc-4a37-94d4-c92a994ea1fc,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:50:53.467288+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,2026-12-12T03:47:51+09:00
+samukawatown/mokusei-go_southroute,a2f293a5-7bb1-41e7-950e-ff3cd7e75072,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:34:00.279700+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,2026-12-12T03:47:51+09:00
+samukawatown/mokusei-go_eastroute,9cf958d2-57b6-428e-aceb-d1c767b6216c,2026-12-07T15:17:36+09:00,watch,2026-12-07T11:32:07.374952+09:00,2026-12-01,2027-12-31,current,期間,CC BY 4.0,C,,,,2026-12-12T03:47:51+09:00
 shimantotown/GTFS-Shimantotown_Bus,d62a9858-53bc-4de5-a9c6-d0f6a0940b09,2026-12-07T15:17:36+09:00,watch,2026-12-07T10:46:10.784656+09:00,2026-11-01,2027-04-01,current,停留所+その他,CC BY 4.0,C,,,,
 ichinosekicity/Ichinosekibus,66cedbd5-cd82-4e88-abfb-e904da8ace44,2026-12-07T21:17:37+09:00,watch,2026-12-07T15:50:48.768872+09:00,2026-04-01,2027-03-31,current,停留所,CC BY 4.0,A,2026-04-01,-250,作らない（30日より前の改正）,
 mie-kotsu/sancoinanki,e4a4fdc4-faeb-431e-82c0-495778a125bc,2026-12-08T09:17:34+09:00,watch,2026-12-08T04:05:45.486161+09:00,2026-04-01,2027-03-10,current,申告なし,CC BY 4.0,same(指紋),,,,
@@ -10297,7 +10297,7 @@ kuma-bus/kuma-bus,2125eeb7-d7df-46ff-86fd-d14289b4e8ae,2026-12-10T09:17:40+09:00
 kumamoto-toshibus/kumamoto-toshibus,0a8c3586-8f03-41cc-a45e-c570651273af,2026-12-10T09:17:40+09:00,watch,2026-12-10T04:05:49.860385+09:00,2026-12-01,2027-01-11,current,申告なし,CC BY 4.0,same(指紋),,,,
 kumamotodentetsu/kumamotodentetsu-bus,e983a7f7-da59-4d55-b815-ee7b48df459a,2026-12-10T09:17:40+09:00,watch,2026-12-10T04:05:44.220829+09:00,2026-12-02,2027-03-13,current,申告なし,CC BY 4.0,same(指紋),,,,
 sankobus/sankobus,63aff425-4d3e-4bd8-a991-94434b9b4c95,2026-12-10T09:17:40+09:00,watch,2026-12-10T04:05:51.591550+09:00,2026-12-04,2027-03-13,current,申告なし,CC BY 4.0,same(指紋),,,,
-hakubavalley/bus-hakubavalley-nagano-jp,348a85ae-bea0-4000-a16c-1edee8c58760,2026-12-10T21:17:38+09:00,watch,2026-12-10T16:03:50.951696+09:00,2026-12-14,2027-04-16,next_1,時刻表+路線+停留所+運賃+期間,CC BY 4.0,error,,,,
+hakubavalley/bus-hakubavalley-nagano-jp,348a85ae-bea0-4000-a16c-1edee8c58760,2026-12-10T21:17:38+09:00,watch,2026-12-10T16:03:50.951696+09:00,2026-12-14,2027-04-16,next_1,時刻表+路線+停留所+運賃+期間,CC BY 4.0,error,,,,2026-12-12T03:47:51+09:00
 mie-kotsu/sancoinanki,5cc2ea16-2c7c-47b5-a9d6-76a882afeede,2026-12-11T09:17:37+09:00,watch,2026-12-11T04:05:45.783941+09:00,2026-04-01,2027-03-13,current,申告なし,CC BY 4.0,same(指紋),,,,
 mie-kotsu/sancochusei,dbb1552b-530e-453a-a55a-2f612ab4e004,2026-12-11T09:17:37+09:00,watch,2026-12-11T04:05:40.300776+09:00,2026-10-07,2027-03-13,current,申告なし,CC BY 4.0,same(指紋),,,,
 mie-kotsu/sancoiga,b8cf6153-a599-4eb6-bbc0-4327447440b8,2026-12-11T09:17:37+09:00,watch,2026-12-11T04:05:39.770003+09:00,2026-10-01,2027-03-13,current,申告なし,CC BY 4.0,same(指紋),,,,
