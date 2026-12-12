@@ -10,6 +10,14 @@
    "text": "富山地方鉄道「富山地方鉄道バス」GTFSデータ（CC0 1.0）"
   },
   {
+   "feed": "hachinohe/hachinohe-citybus",
+   "operator": "八戸市交通部",
+   "feed_name": "八戸市営バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "八戸市交通部「八戸市営バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "hokushin-bus/hokushinbus",
    "operator": "北振バス株式会社",
    "feed_name": "北振バス",
@@ -96,6 +104,14 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "text": "明光バス株式会社「明光バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
+   "feed": "mie-kotsu/sancoshima",
+   "operator": "三重交通",
+   "feed_name": "志摩営業所",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "三重交通「志摩営業所」GTFSデータ（CC BY 4.0）"
   },
   {
    "feed": "nemurokotsu/nemurobus",

@@ -4340,5 +4340,340 @@
    "old_days": 28,
    "new_days": 34
   }
+ },
+ {
+  "feed": "hachinohe/hachinohe-citybus",
+  "feed_name": "八戸市営バス",
+  "operator": "八戸市交通部",
+  "change_date": "2026-12-12",
+  "published_at": "2026-12-12T08:18:21.908637+09:00",
+  "first_seen_at": "2026-12-12T09:17:34+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/hachinohe__hachinohe-citybus/2026-12-12__fc95c59f.json",
+  "old_uid": "11ebf75a-7423-46d8-9f11-60b43ac31a42",
+  "new_uid": "fc95c59f-b15c-4b57-9b1a-db751b1363fe",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/hachinohe__hachinohe-citybus/2026-12-12__fc95c59f.json",
+   "n": 200,
+   "counts": {
+    "same": 181,
+    "cannot": 10,
+    "will_be_able": 9
+   },
+   "shares": {
+    "same": 0.905,
+    "cannot": 0.05,
+    "will_be_able": 0.045
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "十三日町",
+      "to": "旭ヶ丘団地",
+      "day": "thu",
+      "date": "2026-12-03",
+      "cond": "8:35までに着く",
+      "before": {
+       "dep": "8:07",
+       "arr": "8:32",
+       "route": "八戸駅（西高校）線"
+      },
+      "after": {
+       "dep": "8:07",
+       "arr": "8:32",
+       "route": "八戸駅（西高校）線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "十六日町",
+      "to": "新荒町",
+      "day": "sat",
+      "date": "2026-12-19",
+      "cond": "15:36までに着く",
+      "before": {
+       "dep": "15:32",
+       "arr": "15:34",
+       "route": "旭ヶ丘・中心街線"
+      },
+      "after": {
+       "dep": "15:32",
+       "arr": "15:34",
+       "route": "旭ヶ丘・中心街線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "美保野二区",
+      "to": "旭ヶ丘東口",
+      "day": "sat",
+      "date": "2026-12-05",
+      "cond": "8:04よりあとに乗る",
+      "before": {
+       "dep": "8:10",
+       "arr": "8:23",
+       "route": "美保野線"
+      },
+      "after": {
+       "dep": "8:10",
+       "arr": "8:23",
+       "route": "美保野線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "cannot": [
+     {
+      "from": "八戸中心街ターミナル（八日町）",
+      "to": "栄町",
+      "day": "sun",
+      "date": "2026-12-06",
+      "cond": "14:55までに着く",
+      "before": {
+       "dep": "14:48",
+       "arr": "14:52",
+       "route": "鮫（上柳町まわり）・長者中学校線"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "八戸中心街ターミナル（六日町）",
+      "to": "十三日町",
+      "day": "fri",
+      "date": "2026-11-20",
+      "cond": "7:06までに着く",
+      "before": {
+       "dep": "6:13",
+       "arr": "7:00",
+       "route": "八戸ニュータウン・高専線"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "旭ヶ丘営業所",
+      "to": "八戸中心街ターミナル（六日町）",
+      "day": "sat",
+      "date": "2026-12-05",
+      "cond": "16:07よりあとに乗る",
+      "before": {
+       "dep": "16:10",
+       "arr": "16:25",
+       "route": "八戸駅（西高校）線"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "too_few_dates"
+      ]
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "松園町",
+      "to": "八戸中心街ターミナル　八日町",
+      "day": "fri",
+      "date": "2026-12-25",
+      "cond": "18:19までに着く",
+      "before": null,
+      "after": {
+       "dep": "17:55",
+       "arr": "18:12",
+       "route": "八戸ニュータウン・高専線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "北日本造船前",
+      "to": "八戸中心街ターミナル　朔日町",
+      "day": "wed",
+      "date": "2026-12-23",
+      "cond": "18:47よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "18:49",
+       "arr": "19:01",
+       "route": "市内循環線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "八戸中心街ターミナル　中央通り",
+      "to": "旭ヶ丘東口",
+      "day": "sun",
+      "date": "2026-12-13",
+      "cond": "16:58までに着く",
+      "before": null,
+      "after": {
+       "dep": "16:23",
+       "arr": "16:48",
+       "route": "八戸駅（西高校）線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 34,
+   "new_days": 17
+  }
+ },
+ {
+  "feed": "mie-kotsu/sancoshima",
+  "feed_name": "志摩営業所",
+  "operator": "三重交通",
+  "change_date": "2026-12-14",
+  "published_at": "2026-12-12T04:05:44.649270+09:00",
+  "first_seen_at": "2026-12-12T09:17:34+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/mie-kotsu__sancoshima/2026-12-14__22b1ec5d.json",
+  "old_uid": "7f8065dc-03a6-4591-89e2-255bbb0f067c",
+  "new_uid": "22b1ec5d-288d-436e-ab9c-ed99c615272d",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/mie-kotsu__sancoshima/2026-12-14__22b1ec5d.json",
+   "n": 200,
+   "counts": {
+    "same": 197,
+    "will_be_able": 3
+   },
+   "shares": {
+    "same": 0.985,
+    "will_be_able": 0.015
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "志摩スペイン村",
+      "to": "ホテル志摩スペイン村",
+      "day": "mon",
+      "date": "2026-11-16",
+      "cond": "10:15までに着く",
+      "before": {
+       "dep": "10:10",
+       "arr": "10:12",
+       "route": "志摩スペイン村線"
+      },
+      "after": {
+       "dep": "10:10",
+       "arr": "10:12",
+       "route": "志摩スペイン村線"
+      },
+      "notes": []
+     },
+     {
+      "from": "福祉センタ－前（外）",
+      "to": "甲賀小学校前",
+      "day": "tue",
+      "date": "2026-12-22",
+      "cond": "12:08までに着く",
+      "before": {
+       "dep": "11:43",
+       "arr": "12:06",
+       "route": "志島循環線（うらじろ経由）"
+      },
+      "after": {
+       "dep": "11:43",
+       "arr": "12:06",
+       "route": "志島循環線（うらじろ経由）"
+      },
+      "notes": []
+     },
+     {
+      "from": "ホテル志摩スペイン村",
+      "to": "志摩スペイン村",
+      "day": "mon",
+      "date": "2026-11-09",
+      "cond": "17:35よりあとに乗る",
+      "before": {
+       "dep": "17:39",
+       "arr": "17:43",
+       "route": "志摩スペイン村線"
+      },
+      "after": {
+       "dep": "17:39",
+       "arr": "17:43",
+       "route": "志摩スペイン村線"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "川辺",
+      "to": "内宮前",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "11:46よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "11:56",
+       "arr": "12:29",
+       "route": "パールシャトル線"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     },
+     {
+      "from": "賢島宝生苑",
+      "to": "川辺",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "11:20よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "11:20",
+       "arr": "11:56",
+       "route": "パールシャトル線"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     },
+     {
+      "from": "賢島駅前",
+      "to": "ホテル志摩スペイン村",
+      "day": "thu",
+      "date": "2027-01-14",
+      "cond": "11:45までに着く",
+      "before": null,
+      "after": {
+       "dep": "11:15",
+       "arr": "11:45",
+       "route": "パールシャトル線"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     }
+    ]
+   },
+   "old_days": 34,
+   "new_days": 28
+  }
  }
 ]

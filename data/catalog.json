@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-12T04:00:20+09:00",
+ "built_at": "2026-12-12T09:19:18+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1703,13 +1703,29 @@
      "to": "2027-03-31",
      "published_at": "2026-11-18T08:20:40.870841+09:00",
      "path": "data/timetables/hachinohe__hachinohe-citybus/11ebf75a-7423-46d8-9f11-60b43ac31a42.json"
+    },
+    {
+     "uid": "fc95c59f-b15c-4b57-9b1a-db751b1363fe",
+     "from": "2026-12-12",
+     "to": "2026-12-30",
+     "published_at": "2026-12-12T08:18:21.908637+09:00",
+     "path": "data/timetables/hachinohe__hachinohe-citybus/fc95c59f-b15c-4b57-9b1a-db751b1363fe.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-12",
+     "path": "data/revisions/hachinohe__hachinohe-citybus/2026-12-12__fc95c59f.json",
+     "published_at": "2026-12-12T08:18:21.908637+09:00"
+    }
+   ],
    "lead": {
-    "n": 0,
+    "n": 1,
     "late": 1,
-    "censored": 0
+    "censored": 0,
+    "leads": [
+     0
+    ]
    }
   },
   {
@@ -6885,14 +6901,20 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "0efa38cb-60a4-4e60-a71a-89faa6ba4086",
+     "uid": "22b1ec5d-288d-436e-ab9c-ed99c615272d",
      "from": "2026-10-01",
-     "to": "2027-03-12",
-     "published_at": "2026-12-10T04:05:38.514457+09:00",
-     "path": "data/timetables/mie-kotsu__sancoshima/0efa38cb-60a4-4e60-a71a-89faa6ba4086.json"
+     "to": "2027-03-17",
+     "published_at": "2026-12-12T04:05:44.649270+09:00",
+     "path": "data/timetables/mie-kotsu__sancoshima/22b1ec5d-288d-436e-ab9c-ed99c615272d.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-14",
+     "path": "data/revisions/mie-kotsu__sancoshima/2026-12-14__22b1ec5d.json",
+     "published_at": "2026-12-12T04:05:44.649270+09:00"
+    }
+   ],
    "daily": true
   },
   {
