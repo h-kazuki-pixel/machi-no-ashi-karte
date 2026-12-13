@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-13T21:17:52+09:00",
+ "built_at": "2026-12-14T03:29:40+09:00",
  "prefs": [
   {
    "code": 1,
@@ -3329,13 +3329,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "132c7c57-dae0-4bd5-a6b9-895be6715808",
-     "from": "2026-05-01",
-     "to": "2026-12-31",
-     "published_at": "2026-04-17T19:06:04.168146+09:00",
-     "path": "data/timetables/jr-east-morioka__JReast_wandotaxi/132c7c57-dae0-4bd5-a6b9-895be6715808.json"
-    },
     {
      "uid": "dab54534-ae4e-40cb-9f55-14c22467cff8",
      "from": "2026-12-14",

@@ -6191,19 +6191,6 @@
   "2028-05-17",
   "2026-10-25"
  ],
- "data/timetables/jr-east-morioka__JReast_wandotaxi/132c7c57-dae0-4bd5-a6b9-895be6715808.json": [
-  7005,
-  8,
-  44,
-  [
-   [
-    "2026-10-25",
-    "2026-12-31"
-   ]
-  ],
-  "2028-05-17",
-  "2026-10-25"
- ],
  "data/timetables/jr-shikoku-bus-kochi__GTFS-JRbus_Otochi/e7a178f6-ec5e-457a-9c4d-dbb04bf50165.json": [
   10101,
   22,
