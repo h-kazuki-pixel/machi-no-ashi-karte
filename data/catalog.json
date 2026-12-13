@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-13T03:29:48+09:00",
+ "built_at": "2026-12-13T09:18:30+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5814,11 +5814,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "69d88c45-491c-4ba7-bc65-8f7d15879a14",
+     "uid": "d4fa6a36-9c2a-44eb-9f29-0b1ebe8a2f45",
      "from": "2026-12-02",
-     "to": "2027-03-08",
-     "published_at": "2026-12-05T04:05:44.159905+09:00",
-     "path": "data/timetables/kuma-bus__kuma-bus/69d88c45-491c-4ba7-bc65-8f7d15879a14.json"
+     "to": "2027-03-16",
+     "published_at": "2026-12-13T04:05:43.723762+09:00",
+     "path": "data/timetables/kuma-bus__kuma-bus/d4fa6a36-9c2a-44eb-9f29-0b1ebe8a2f45.json"
     }
    ],
    "revisions": [
@@ -6861,11 +6861,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "b57460b4-e058-4de0-a2d3-aeb3c42361ca",
+     "uid": "8f00e7ae-4a5c-485b-9cb4-5ef892d9623f",
      "from": "2026-10-17",
      "to": "2027-03-17",
-     "published_at": "2026-12-06T04:05:41.487694+09:00",
-     "path": "data/timetables/mie-kotsu__sancokuwana/b57460b4-e058-4de0-a2d3-aeb3c42361ca.json"
+     "published_at": "2026-12-13T04:05:41.474001+09:00",
+     "path": "data/timetables/mie-kotsu__sancokuwana/8f00e7ae-4a5c-485b-9cb4-5ef892d9623f.json"
     }
    ],
    "revisions": [],
