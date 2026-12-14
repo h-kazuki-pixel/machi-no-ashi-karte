@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-14T15:17:53+09:00",
+ "built_at": "2026-12-14T21:18:18+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1671,11 +1671,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "baa286a4-27cb-4df8-a264-d8adc877b123",
-     "from": "2026-07-21",
+     "uid": "b2e8664b-8fda-4c2f-b0fd-3611adb051ff",
+     "from": "2026-12-14",
      "to": "2027-03-31",
-     "published_at": "2026-07-20T11:58:43.113823+09:00",
-     "path": "data/timetables/hachikanbus__hachimanbus/baa286a4-27cb-4df8-a264-d8adc877b123.json"
+     "published_at": "2026-12-14T15:20:59.865447+09:00",
+     "path": "data/timetables/hachikanbus__hachimanbus/b2e8664b-8fda-4c2f-b0fd-3611adb051ff.json"
     }
    ],
    "revisions": [],
@@ -12390,20 +12390,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "26556798-431b-4e73-bea6-e4120849ff79",
-     "from": "2026-10-25",
+     "uid": "283a5ce4-5759-4e98-8fb0-ac313c8020b0",
+     "from": "2026-12-01",
      "to": "2027-03-31",
-     "published_at": "2026-10-21T11:59:31.069227+09:00",
-     "path": "data/timetables/shonaikotsu__SHONAIKOTSU/26556798-431b-4e73-bea6-e4120849ff79.json"
+     "published_at": "2026-12-14T16:22:44.743145+09:00",
+     "path": "data/timetables/shonaikotsu__SHONAIKOTSU/283a5ce4-5759-4e98-8fb0-ac313c8020b0.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-01",
+     "path": "data/revisions/shonaikotsu__SHONAIKOTSU/2026-12-01__283a5ce4.json",
+     "published_at": "2026-12-14T16:22:44.743145+09:00"
+    }
+   ],
    "lead": {
-    "n": 1,
+    "n": 2,
     "late": 2,
     "censored": 0,
     "leads": [
-     4
+     4,
+     -13
     ]
    }
   },
@@ -13519,11 +13526,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "1d9e1250-0543-45e0-bf7b-4ab78c81b9b7",
-     "from": "2026-02-01",
-     "to": "2026-12-31",
-     "published_at": "2026-01-21T15:51:35.050955+09:00",
-     "path": "data/timetables/tokicity__communitybus/1d9e1250-0543-45e0-bf7b-4ab78c81b9b7.json"
+     "uid": "da8487d2-357b-47c4-bc28-07e200868a8b",
+     "from": "2026-12-14",
+     "to": "2027-12-31",
+     "published_at": "2026-12-14T16:16:12.830438+09:00",
+     "path": "data/timetables/tokicity__communitybus/da8487d2-357b-47c4-bc28-07e200868a8b.json"
     }
    ],
    "revisions": [],

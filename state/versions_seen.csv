@@ -10351,3 +10351,6 @@ kuma-bus/kuma-bus,74f90be0-1662-4cd8-b6ce-98398e119d4c,2026-12-14T09:17:44+09:00
 kumamoto-toshibus/kumamoto-toshibus,37495c16-d2bf-4a07-92f4-8fe88bf634f2,2026-12-14T09:17:44+09:00,watch,2026-12-14T04:05:51.183758+09:00,2026-12-01,2027-04-15,current,申告なし,CC BY 4.0,same(指紋),,,,
 kumamotodentetsu/kumamotodentetsu-bus,85cd2312-b031-42f7-948e-03b2b5e5eca5,2026-12-14T09:17:44+09:00,watch,2026-12-14T04:05:44.222979+09:00,2026-12-02,2027-03-17,current,申告なし,CC BY 4.0,same(指紋),,,,
 sankobus/sankobus,61ed4149-667b-44fd-bf59-3bf7cb18ebfa,2026-12-14T09:17:44+09:00,watch,2026-12-14T04:05:52.513288+09:00,2026-12-04,2027-03-17,current,申告なし,CC BY 4.0,same(指紋),,,,
+shonaikotsu/SHONAIKOTSU,283a5ce4-5759-4e98-8fb0-ac313c8020b0,2026-12-14T21:17:43+09:00,watch,2026-12-14T16:22:44.743145+09:00,2026-12-01,2027-03-31,current,時刻表,CC BY 4.0,A,2026-12-01,-13,data/revisions/shonaikotsu__SHONAIKOTSU/2026-12-01__283a5ce4.json,
+hachikanbus/hachimanbus,b2e8664b-8fda-4c2f-b0fd-3611adb051ff,2026-12-14T21:17:43+09:00,watch,2026-12-14T15:20:59.865447+09:00,2026-12-14,2027-03-31,current,その他,CC BY 4.0,B,,,,
+tokicity/communitybus,da8487d2-357b-47c4-bc28-07e200868a8b,2026-12-14T21:17:43+09:00,watch,2026-12-14T16:16:12.830438+09:00,2026-12-14,2027-12-31,current,期間,CC BY 4.0,B,,,,

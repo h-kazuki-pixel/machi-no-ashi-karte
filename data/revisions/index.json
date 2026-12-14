@@ -4675,5 +4675,202 @@
    "old_days": 34,
    "new_days": 28
   }
+ },
+ {
+  "feed": "shonaikotsu/SHONAIKOTSU",
+  "feed_name": "庄内交通",
+  "operator": "庄内交通",
+  "change_date": "2026-12-01",
+  "published_at": "2026-12-14T16:22:44.743145+09:00",
+  "first_seen_at": "2026-12-14T21:17:43+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/shonaikotsu__SHONAIKOTSU/2026-12-01__283a5ce4.json",
+  "old_uid": "26556798-431b-4e73-bea6-e4120849ff79",
+  "new_uid": "283a5ce4-5759-4e98-8fb0-ac313c8020b0",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/shonaikotsu__SHONAIKOTSU/2026-12-01__283a5ce4.json",
+   "n": 200,
+   "counts": {
+    "same": 188,
+    "will_be_able": 9,
+    "tiny": 1,
+    "big": 2
+   },
+   "shares": {
+    "same": 0.94,
+    "will_be_able": 0.045,
+    "tiny": 0.005,
+    "big": 0.01
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "エスモールバスターミナル",
+      "to": "山王町",
+      "day": "fri",
+      "date": "2026-11-20",
+      "cond": "15:40までに着く",
+      "before": {
+       "dep": "15:30",
+       "arr": "15:36",
+       "route": "鶴岡⇒羽黒山頂"
+      },
+      "after": {
+       "dep": "15:30",
+       "arr": "15:36",
+       "route": "鶴岡⇒いでは文化記念館前"
+      },
+      "notes": []
+     },
+     {
+      "from": "三ツ橋",
+      "to": "西黒瀬",
+      "day": "sat",
+      "date": "2026-12-26",
+      "cond": "10:03までに着く",
+      "before": {
+       "dep": "9:57",
+       "arr": "9:59",
+       "route": "鶴岡⇒いでは文化記念館前"
+      },
+      "after": {
+       "dep": "9:57",
+       "arr": "9:59",
+       "route": "鶴岡⇒いでは文化記念館前"
+      },
+      "notes": []
+     },
+     {
+      "from": "道形",
+      "to": "エスモールバスターミナル",
+      "day": "sat",
+      "date": "2026-11-14",
+      "cond": "15:11よりあとに乗る",
+      "before": {
+       "dep": "15:18",
+       "arr": "15:24",
+       "route": "三川⇒鶴岡"
+      },
+      "after": {
+       "dep": "15:18",
+       "arr": "15:24",
+       "route": "三川⇒鶴岡"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "エスモールバスターミナル",
+      "to": "鶴岡中央工業団地",
+      "day": "fri",
+      "date": "2026-12-25",
+      "cond": "5:52よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "5:54",
+       "arr": "6:00",
+       "route": "鶴岡⇒庄内空港"
+      },
+      "notes": []
+     },
+     {
+      "from": "中央工業団地東口",
+      "to": "鶴岡中央工業団地",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "7:26よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "7:27",
+       "arr": "7:27",
+       "route": "鶴岡⇒庄内空港"
+      },
+      "notes": []
+     },
+     {
+      "from": "二中前",
+      "to": "こころの医療センター",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "15:51よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "15:56",
+       "arr": "15:58",
+       "route": "湯田川公園前⇒こころの医療センター"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "tiny": [
+     {
+      "from": "鶴岡駅前",
+      "to": "エスモールバスターミナル",
+      "day": "sat",
+      "date": "2026-12-26",
+      "cond": "17:26よりあとに乗る",
+      "before": {
+       "dep": "17:27",
+       "arr": "17:30",
+       "route": "鶴岡市内循環 Aコース（左回り）"
+      },
+      "after": {
+       "dep": "17:26",
+       "arr": "17:29",
+       "route": "庄内空港→鶴岡　（時刻不定）"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "いでは文化記念館前",
+      "to": "休暇村庄内羽黒",
+      "day": "wed",
+      "date": "2026-11-25",
+      "cond": "12:33までに着く",
+      "before": {
+       "dep": "12:22",
+       "arr": "12:32",
+       "route": "鶴岡⇒羽黒山頂"
+      },
+      "after": {
+       "dep": "11:22",
+       "arr": "11:29",
+       "route": "鶴岡⇒羽黒山頂"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "桜小路",
+      "to": "羽黒山頂",
+      "day": "sun",
+      "date": "2026-11-15",
+      "cond": "8:25よりあとに乗る",
+      "before": {
+       "dep": "8:26",
+       "arr": "8:47",
+       "route": "鶴岡⇒羽黒山頂"
+      },
+      "after": {
+       "dep": "11:16",
+       "arr": "11:37",
+       "route": "鶴岡⇒羽黒山頂"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 25
+  }
  }
 ]
