@@ -50,6 +50,14 @@
    "text": "河北町「河北町営バス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "kamigoritown/ainorigo",
+   "operator": "上郡町",
+   "feed_name": "愛のり号",
+   "license": "CC BY 2.1 JP",
+   "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+   "text": "上郡町「愛のり号」GTFSデータ（CC BY 2.1 JP）"
+  },
+  {
    "feed": "katoricity/katori-junkan",
    "operator": "香取市",
    "feed_name": "香取市循環バス",

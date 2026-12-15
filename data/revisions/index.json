@@ -4957,5 +4957,403 @@
    "old_days": 28,
    "new_days": 34
   }
+ },
+ {
+  "feed": "kamigoritown/ainorigo",
+  "feed_name": "愛のり号",
+  "operator": "上郡町",
+  "change_date": "2027-01-04",
+  "published_at": "2026-12-15T15:52:52.417812+09:00",
+  "first_seen_at": "2026-12-15T21:17:35+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 2.1 JP",
+  "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+  "path": "data/revisions/kamigoritown__ainorigo/2027-01-04__31e5f293.json",
+  "old_uid": "6667de79-bc61-49bb-8ae4-c6404aa39753",
+  "new_uid": "31e5f293-fc3d-4ecf-bc36-ed51bbbeced1",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/kamigoritown__ainorigo/2027-01-04__31e5f293.json",
+   "n": 200,
+   "counts": {
+    "cannot": 34,
+    "better": 29,
+    "same": 2,
+    "small": 14,
+    "will_be_able": 66,
+    "big": 41,
+    "tiny": 14
+   },
+   "shares": {
+    "cannot": 0.17,
+    "better": 0.145,
+    "same": 0.01,
+    "small": 0.07,
+    "will_be_able": 0.33,
+    "big": 0.205,
+    "tiny": 0.07
+   },
+   "examples": {
+    "cannot": [
+     {
+      "from": "国道上郡橋",
+      "to": "栄町",
+      "day": "fri",
+      "date": "2026-12-25",
+      "cond": "9:05までに着く",
+      "before": {
+       "dep": "9:02",
+       "arr": "9:03",
+       "route": "愛のり号 まちなか周回線 イオンタウン方面"
+      },
+      "after": null,
+      "notes": [
+       "route_ends"
+      ]
+     },
+     {
+      "from": "山野里交差点",
+      "to": "市町",
+      "day": "fri",
+      "date": "2026-12-04",
+      "cond": "9:53よりあとに乗る",
+      "before": {
+       "dep": "9:54",
+       "arr": "9:59",
+       "route": "愛のり号 まちなか周回線 役場方面"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "route_ends"
+      ]
+     },
+     {
+      "from": "東町",
+      "to": "国道上郡橋",
+      "day": "mon",
+      "date": "2026-12-28",
+      "cond": "15:08よりあとに乗る",
+      "before": {
+       "dep": "15:12",
+       "arr": "15:12",
+       "route": "愛のり号 まちなか周回線 イオンタウン方面"
+      },
+      "after": null,
+      "notes": [
+       "route_ends"
+      ]
+     }
+    ],
+    "better": [
+     {
+      "from": "上郡ネオポリス",
+      "to": "高田台１丁目",
+      "day": "fri",
+      "date": "2027-01-22",
+      "cond": "20:10までに着く",
+      "before": {
+       "dep": "19:15",
+       "arr": "19:17",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "after": {
+       "dep": "20:07",
+       "arr": "20:09",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "notes": []
+     },
+     {
+      "from": "コープこうべ前",
+      "to": "才原",
+      "day": "tue",
+      "date": "2027-01-26",
+      "cond": "11:00よりあとに乗る",
+      "before": {
+       "dep": "12:12",
+       "arr": "12:17",
+       "route": "愛のり号 岩木線"
+      },
+      "after": {
+       "dep": "11:03",
+       "arr": "11:11",
+       "route": "愛のり号 岩木線"
+      },
+      "notes": []
+     },
+     {
+      "from": "井上区公民館前",
+      "to": "石戸",
+      "day": "wed",
+      "date": "2027-01-20",
+      "cond": "15:51までに着く",
+      "before": {
+       "dep": "14:13",
+       "arr": "14:24",
+       "route": "愛のり号 岩木線"
+      },
+      "after": {
+       "dep": "15:36",
+       "arr": "15:47",
+       "route": "愛のり号 岩木線"
+      },
+      "notes": []
+     }
+    ],
+    "same": [
+     {
+      "from": "高田台５丁目",
+      "to": "JA兵庫西上郡支店",
+      "day": "fri",
+      "date": "2027-01-29",
+      "cond": "7:29よりあとに乗る",
+      "before": {
+       "dep": "7:33",
+       "arr": "7:42",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "after": {
+       "dep": "7:33",
+       "arr": "7:42",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "notes": []
+     },
+     {
+      "from": "ハイツあゆみ前",
+      "to": "高田台２丁目",
+      "day": "mon",
+      "date": "2027-02-01",
+      "cond": "7:36までに着く",
+      "before": {
+       "dep": "7:23",
+       "arr": "7:26",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "after": {
+       "dep": "7:23",
+       "arr": "7:26",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "notes": []
+     }
+    ],
+    "small": [
+     {
+      "from": "与井",
+      "to": "宮ヶ丘",
+      "day": "wed",
+      "date": "2026-12-16",
+      "cond": "6:40までに着く",
+      "before": {
+       "dep": "6:31",
+       "arr": "6:34",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "after": {
+       "dep": "6:21",
+       "arr": "6:24",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "notes": []
+     },
+     {
+      "from": "神明寺",
+      "to": "高田台３丁目",
+      "day": "mon",
+      "date": "2026-12-28",
+      "cond": "12:03よりあとに乗る",
+      "before": {
+       "dep": "12:07",
+       "arr": "12:16",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "after": {
+       "dep": "12:12",
+       "arr": "12:21",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "notes": []
+     },
+     {
+      "from": "船坂公民館前",
+      "to": "安室ヶ丘住宅前",
+      "day": "fri",
+      "date": "2026-12-11",
+      "cond": "7:25までに着く",
+      "before": {
+       "dep": "7:12",
+       "arr": "7:15",
+       "route": "愛のり号 船坂・梨ヶ原線"
+      },
+      "after": {
+       "dep": "7:01",
+       "arr": "7:04",
+       "route": "愛のり号 船坂・梨ヶ原線"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "町立認定こども園",
+      "to": "戸谷宮前",
+      "day": "thu",
+      "date": "2027-02-04",
+      "cond": "10:10までに着く",
+      "before": null,
+      "after": {
+       "dep": "9:49",
+       "arr": "10:08",
+       "route": "愛のり号 鞍居・光都線"
+      },
+      "notes": []
+     },
+     {
+      "from": "町立認定こども園",
+      "to": "宮ヶ丘",
+      "day": "wed",
+      "date": "2027-02-03",
+      "cond": "11:23よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "11:33",
+       "arr": "11:41",
+       "route": "愛のり号 岩木線"
+      },
+      "notes": []
+     },
+     {
+      "from": "ピュアランド",
+      "to": "上郡駅",
+      "day": "wed",
+      "date": "2027-02-03",
+      "cond": "17:37までに着く",
+      "before": null,
+      "after": {
+       "dep": "17:23",
+       "arr": "17:30",
+       "route": "愛のり号 工業団地線"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "高田台３丁目",
+      "to": "宮ヶ丘",
+      "day": "fri",
+      "date": "2026-12-04",
+      "cond": "19:27までに着く",
+      "before": {
+       "dep": "19:16",
+       "arr": "19:21",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "after": {
+       "dep": "18:13",
+       "arr": "18:18",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "notes": []
+     },
+     {
+      "from": "宮ヶ丘",
+      "to": "岡田整形外科",
+      "day": "tue",
+      "date": "2026-12-01",
+      "cond": "15:16までに着く",
+      "before": {
+       "dep": "15:07",
+       "arr": "15:10",
+       "route": "愛のり号 まちなか周回線 イオンタウン方面"
+      },
+      "after": {
+       "dep": "14:42",
+       "arr": "15:00",
+       "route": "愛のり号 高田・高田台線"
+      },
+      "notes": []
+     },
+     {
+      "from": "郷土資料館前",
+      "to": "栄町",
+      "day": "thu",
+      "date": "2026-12-17",
+      "cond": "13:48よりあとに乗る",
+      "before": {
+       "dep": "13:59",
+       "arr": "14:01",
+       "route": "愛のり号 まちなか周回線 役場方面"
+      },
+      "after": {
+       "dep": "15:15",
+       "arr": "15:17",
+       "route": "愛のり号 鞍居・光都線"
+      },
+      "notes": []
+     }
+    ],
+    "tiny": [
+     {
+      "from": "高嶺の郷",
+      "to": "山野里交差点",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "7:14までに着く",
+      "before": {
+       "dep": "7:04",
+       "arr": "7:05",
+       "route": "愛のり号 岩木線"
+      },
+      "after": {
+       "dep": "7:07",
+       "arr": "7:08",
+       "route": "愛のり号 岩木線"
+      },
+      "notes": []
+     },
+     {
+      "from": "コープこうべ前",
+      "to": "山野里交差点",
+      "day": "wed",
+      "date": "2027-01-13",
+      "cond": "6:57よりあとに乗る",
+      "before": {
+       "dep": "7:03",
+       "arr": "7:05",
+       "route": "愛のり号 岩木線"
+      },
+      "after": {
+       "dep": "7:07",
+       "arr": "7:08",
+       "route": "愛のり号 岩木線"
+      },
+      "notes": []
+     },
+     {
+      "from": "国道本町",
+      "to": "細野口",
+      "day": "tue",
+      "date": "2026-12-08",
+      "cond": "16:20よりあとに乗る",
+      "before": {
+       "dep": "16:23",
+       "arr": "16:28",
+       "route": "愛のり号 赤松線"
+      },
+      "after": {
+       "dep": "16:25",
+       "arr": "16:30",
+       "route": "愛のり号 赤松線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 25,
+   "new_days": 29
+  }
  }
 ]

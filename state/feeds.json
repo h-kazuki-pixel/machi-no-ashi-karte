@@ -1869,10 +1869,10 @@
   "feed_pref_id": 13,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2025-12-17",
-  "last_published_at": "2025-12-17",
-  "latest_feed_start_date": "2025-12-29",
-  "latest_feed_end_date": "2026-12-31",
+  "last_updated_at": "2026-12-15",
+  "last_published_at": "2026-12-15",
+  "latest_feed_start_date": "2026-12-29",
+  "latest_feed_end_date": "2027-12-31",
   "feed_is_discontinued": false
  },
  "kozushimavillage/kozushimavillagebus": {
@@ -5705,10 +5705,10 @@
   "feed_pref_id": 28,
   "feed_license": "CC BY 2.1 JP",
   "feed_license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
-  "last_updated_at": "2026-10-31",
-  "last_published_at": "2026-10-31",
-  "latest_feed_start_date": "2026-11-01",
-  "latest_feed_end_date": "2027-10-31",
+  "last_updated_at": "2026-12-15",
+  "last_published_at": "2026-12-15",
+  "latest_feed_start_date": "2027-01-01",
+  "latest_feed_end_date": "2028-04-30",
   "feed_is_discontinued": false
  },
  "kasaicity/kasaineppihappybus": {

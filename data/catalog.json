@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-15T15:17:57+09:00",
+ "built_at": "2026-12-15T21:18:08+09:00",
  "prefs": [
   {
    "code": 1,
@@ -3820,13 +3820,26 @@
      "to": "2027-10-31",
      "published_at": "2026-10-31T16:56:25.746052+09:00",
      "path": "data/timetables/kamigoritown__ainorigo/6667de79-bc61-49bb-8ae4-c6404aa39753.json"
+    },
+    {
+     "uid": "31e5f293-fc3d-4ecf-bc36-ed51bbbeced1",
+     "from": "2027-01-01",
+     "to": "2028-04-30",
+     "published_at": "2026-12-15T15:52:52.417812+09:00",
+     "path": "data/timetables/kamigoritown__ainorigo/31e5f293-fc3d-4ecf-bc36-ed51bbbeced1.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-04",
+     "path": "data/revisions/kamigoritown__ainorigo/2027-01-04__31e5f293.json",
+     "published_at": "2026-12-15T15:52:52.417812+09:00"
+    }
+   ],
    "lead": {
     "n": 0,
     "late": 0,
-    "censored": 0
+    "censored": 1
    }
   },
   {
@@ -4369,6 +4382,13 @@
      "to": "2026-12-31",
      "published_at": "2025-12-17T10:26:43.773098+09:00",
      "path": "data/timetables/katsushikacity__sakura/1f3a5571-ce79-492a-9751-5c2031d96cde.json"
+    },
+    {
+     "uid": "e3fe15cc-9991-4103-b05e-9bc0f1cab5ef",
+     "from": "2026-12-29",
+     "to": "2027-12-31",
+     "published_at": "2026-12-15T15:52:44.092063+09:00",
+     "path": "data/timetables/katsushikacity__sakura/e3fe15cc-9991-4103-b05e-9bc0f1cab5ef.json"
     }
    ],
    "revisions": [],
