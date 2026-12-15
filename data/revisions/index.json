@@ -4872,5 +4872,90 @@
    "old_days": 33,
    "new_days": 25
   }
+ },
+ {
+  "feed": "kumamoto-toshibus/kumamoto-toshibus",
+  "feed_name": "熊本都市バス",
+  "operator": "熊本都市バス",
+  "change_date": "2027-01-12",
+  "published_at": "2026-12-15T04:05:51.325594+09:00",
+  "first_seen_at": "2026-12-15T09:17:46+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/kumamoto-toshibus__kumamoto-toshibus/2027-01-12__441544b6.json",
+  "old_uid": "37495c16-d2bf-4a07-92f4-8fe88bf634f2",
+  "new_uid": "441544b6-0f79-4f62-82b4-d480ee04b712",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/kumamoto-toshibus__kumamoto-toshibus/2027-01-12__441544b6.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "市役所前（熊本）",
+      "to": "水前寺鳥居前",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "8:39までに着く",
+      "before": {
+       "dep": "8:05",
+       "arr": "8:33",
+       "route": "F3-2：桜町バスターミナル→子飼→北水前寺→画図橋"
+      },
+      "after": {
+       "dep": "8:05",
+       "arr": "8:33",
+       "route": "F3-2：桜町バスターミナル→子飼→北水前寺→画図橋"
+      },
+      "notes": []
+     },
+     {
+      "from": "警察学校前",
+      "to": "市役所前（熊本）",
+      "day": "tue",
+      "date": "2027-02-02",
+      "cond": "17:09までに着く",
+      "before": {
+       "dep": "16:53",
+       "arr": "17:05",
+       "route": "G1-4：長嶺小学校→日赤病院→大江四丁目→桜町バスターミナル"
+      },
+      "after": {
+       "dep": "16:53",
+       "arr": "17:05",
+       "route": "G1-4：長嶺小学校→日赤病院→大江四丁目→桜町バスターミナル"
+      },
+      "notes": []
+     },
+     {
+      "from": "県立体育館北口",
+      "to": "新堀橋",
+      "day": "sat",
+      "date": "2026-12-19",
+      "cond": "9:56よりあとに乗る",
+      "before": {
+       "dep": "9:56",
+       "arr": "9:58",
+       "route": "K1-2：上熊本駅→壺井橋→市役所→県庁→画図橋"
+      },
+      "after": {
+       "dep": "9:56",
+       "arr": "9:58",
+       "route": "K1-2：上熊本駅→壺井橋→市役所→県庁→画図橋"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 28,
+   "new_days": 34
+  }
  }
 ]

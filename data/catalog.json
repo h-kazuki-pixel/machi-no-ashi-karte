@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-15T03:29:48+09:00",
+ "built_at": "2026-12-15T09:19:51+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5481,11 +5481,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "b15a26b3-762a-4006-86b9-6eb56ed123aa",
-     "from": "2026-10-14",
+     "uid": "7f4ae560-4146-4a0a-a6a2-e5c19ef6078f",
+     "from": "2026-12-01",
      "to": "2027-02-28",
-     "published_at": "2026-10-22T10:42:15.731887+09:00",
-     "path": "data/timetables/kochi-tsunotown__GTFS-Tsunotown_Bus/b15a26b3-762a-4006-86b9-6eb56ed123aa.json"
+     "published_at": "2026-12-15T04:05:48.088355+09:00",
+     "path": "data/timetables/kochi-tsunotown__GTFS-Tsunotown_Bus/7f4ae560-4146-4a0a-a6a2-e5c19ef6078f.json"
     }
    ],
    "revisions": [],
@@ -5508,11 +5508,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "5330c227-4daa-47c1-911a-a021f5c9581b",
-     "from": "2026-02-01",
+     "uid": "e91eb171-9fcb-402d-8353-1a3c3b33b876",
+     "from": "2026-12-01",
      "to": "2027-04-01",
-     "published_at": "2026-02-09T08:58:32.889872+09:00",
-     "path": "data/timetables/kochi_pref__GTFS-Kochipref_Ferry/5330c227-4daa-47c1-911a-a021f5c9581b.json"
+     "published_at": "2026-12-15T04:05:46.576135+09:00",
+     "path": "data/timetables/kochi_pref__GTFS-Kochipref_Ferry/e91eb171-9fcb-402d-8353-1a3c3b33b876.json"
     }
    ],
    "revisions": [],
@@ -5887,21 +5887,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "934c5b18-ff47-4313-a448-0a89284f597e",
-     "from": "2026-12-01",
-     "to": "2027-01-11",
-     "published_at": "2026-12-11T04:05:48.908396+09:00",
-     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/934c5b18-ff47-4313-a448-0a89284f597e.json"
-    },
-    {
-     "uid": "1529e9ec-5409-4086-bb75-46f3c66e9a7d",
+     "uid": "441544b6-0f79-4f62-82b4-d480ee04b712",
      "from": "2026-12-01",
      "to": "2027-04-07",
-     "published_at": "2026-12-04T04:05:49.259406+09:00",
-     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/1529e9ec-5409-4086-bb75-46f3c66e9a7d.json"
+     "published_at": "2026-12-15T04:05:51.325594+09:00",
+     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/441544b6-0f79-4f62-82b4-d480ee04b712.json"
+    },
+    {
+     "uid": "37495c16-d2bf-4a07-92f4-8fe88bf634f2",
+     "from": "2026-12-01",
+     "to": "2027-04-15",
+     "published_at": "2026-12-14T04:05:51.183758+09:00",
+     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/37495c16-d2bf-4a07-92f4-8fe88bf634f2.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-12",
+     "path": "data/revisions/kumamoto-toshibus__kumamoto-toshibus/2027-01-12__441544b6.json",
+     "published_at": "2026-12-15T04:05:51.325594+09:00"
+    }
+   ],
    "daily": true
   },
   {
@@ -7819,11 +7825,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "240cf3d3-adb0-4506-ba4a-8a345c8c3d6c",
-     "from": "2026-10-01",
+     "uid": "c27a72a7-71bd-4647-a49f-5a5d4e8972b0",
+     "from": "2026-12-01",
      "to": "2027-10-01",
-     "published_at": "2026-08-17T08:44:57.497992+09:00",
-     "path": "data/timetables/motoyamatown__GTFS-Motoyamatown_Bus/240cf3d3-adb0-4506-ba4a-8a345c8c3d6c.json"
+     "published_at": "2026-12-15T04:05:38.514583+09:00",
+     "path": "data/timetables/motoyamatown__GTFS-Motoyamatown_Bus/c27a72a7-71bd-4647-a49f-5a5d4e8972b0.json"
     }
    ],
    "revisions": [],
@@ -8042,11 +8048,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "f25dd86a-e50e-435a-80a2-27df148bd125",
-     "from": "2026-10-01",
+     "uid": "a5f75476-5748-4c2a-94bb-50e09a7c112f",
+     "from": "2026-12-01",
      "to": "2027-09-30",
-     "published_at": "2026-09-17T09:30:44.367736+09:00",
-     "path": "data/timetables/murotocity__GTFS-Murotocity_Bus/f25dd86a-e50e-435a-80a2-27df148bd125.json"
+     "published_at": "2026-12-15T04:05:38.393514+09:00",
+     "path": "data/timetables/murotocity__GTFS-Murotocity_Bus/a5f75476-5748-4c2a-94bb-50e09a7c112f.json"
     }
    ],
    "revisions": [],
@@ -13918,11 +13924,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "11e5a048-e690-49fc-9d6e-b141d2c4ba0f",
-     "from": "2026-10-01",
-     "to": "2027-09-30",
-     "published_at": "2026-08-18T11:35:58.360456+09:00",
-     "path": "data/timetables/tosashimizucity__GTFS-Tosashimizucity_Bus/11e5a048-e690-49fc-9d6e-b141d2c4ba0f.json"
+     "uid": "b5f3483f-14eb-44a4-a488-4e5bec7c0837",
+     "from": "2026-12-01",
+     "to": "2027-10-01",
+     "published_at": "2026-12-15T04:05:44.966711+09:00",
+     "path": "data/timetables/tosashimizucity__GTFS-Tosashimizucity_Bus/b5f3483f-14eb-44a4-a488-4e5bec7c0837.json"
     }
    ],
    "revisions": [],
@@ -15620,11 +15626,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "8f3ff1aa-41b8-456c-9c29-0161c8f43c55",
-     "from": "2026-09-01",
+     "uid": "c128d198-3ac0-47f9-8b41-c986f38e2fb3",
+     "from": "2026-12-01",
      "to": "2027-10-02",
-     "published_at": "2026-09-30T13:42:15.548624+09:00",
-     "path": "data/timetables/yasudatown__GTFS-Yasudatown_Bus/8f3ff1aa-41b8-456c-9c29-0161c8f43c55.json"
+     "published_at": "2026-12-15T04:05:44.895718+09:00",
+     "path": "data/timetables/yasudatown__GTFS-Yasudatown_Bus/c128d198-3ac0-47f9-8b41-c986f38e2fb3.json"
     }
    ],
    "revisions": [],

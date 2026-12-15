@@ -82,6 +82,14 @@
    "text": "熊本バス「熊本バス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "kumamoto-toshibus/kumamoto-toshibus",
+   "operator": "熊本都市バス",
+   "feed_name": "熊本都市バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "熊本都市バス「熊本都市バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "kumamotodentetsu/kumamotodentetsu-bus",
    "operator": "熊本電鉄",
    "feed_name": "熊本電鉄バス",
