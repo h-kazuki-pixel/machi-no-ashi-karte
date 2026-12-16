@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-16T09:19:13+09:00",
+ "built_at": "2026-12-16T15:18:19+09:00",
  "prefs": [
   {
    "code": 1,
@@ -145,7 +145,7 @@
   {
    "code": 32,
    "name": "島根県",
-   "feeds": 1
+   "feeds": 10
   },
   {
    "code": 33,
@@ -6589,6 +6589,222 @@
    }
   },
   {
+   "feed": "matsuecity/Furue-Community-Bus",
+   "name": "古江コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "d649d980-8d37-416e-977a-5ef61d4b947b",
+     "from": "2026-04-01",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T11:56:13.996962+09:00",
+     "path": "data/timetables/matsuecity__Furue-Community-Bus/d649d980-8d37-416e-977a-5ef61d4b947b.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
+   "feed": "matsuecity/Higashiizumo-Community-Bus",
+   "name": "東出雲コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "01b9d6ce-b9a0-442f-a5e2-dc65d7c81b85",
+     "from": "2026-04-23",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T11:59:09.533312+09:00",
+     "path": "data/timetables/matsuecity__Higashiizumo-Community-Bus/01b9d6ce-b9a0-442f-a5e2-dc65d7c81b85.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
+   "feed": "matsuecity/Honjo-Mochida-Community-Bus",
+   "name": "本庄・持田コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "9b1b7906-4843-45df-aa0a-fa41d3532665",
+     "from": "2026-03-27",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T12:18:05.887773+09:00",
+     "path": "data/timetables/matsuecity__Honjo-Mochida-Community-Bus/9b1b7906-4843-45df-aa0a-fa41d3532665.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
+   "feed": "matsuecity/Kashima-Community-Bus",
+   "name": "鹿島コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "b28f993b-6035-4c24-98b2-5942f032c653",
+     "from": "2026-04-01",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T13:37:54.122370+09:00",
+     "path": "data/timetables/matsuecity__Kashima-Community-Bus/b28f993b-6035-4c24-98b2-5942f032c653.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
+   "feed": "matsuecity/Mihonoseki-Community-Bus",
+   "name": "美保関コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "29b8fd7f-9f04-4e06-b02d-999ba0b47ca1",
+     "from": "2026-12-15",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T13:04:41.419852+09:00",
+     "path": "data/timetables/matsuecity__Mihonoseki-Community-Bus/29b8fd7f-9f04-4e06-b02d-999ba0b47ca1.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
+   "feed": "matsuecity/Mitsu-Community-Bus",
+   "name": "御津コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "e2523ff2-17c4-48c3-8a5a-cb54b316fe3a",
+     "from": "2026-04-24",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T13:41:10.083067+09:00",
+     "path": "data/timetables/matsuecity__Mitsu-Community-Bus/e2523ff2-17c4-48c3-8a5a-cb54b316fe3a.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
+   "feed": "matsuecity/Shimane-Community-Bus",
+   "name": "島根コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "5949013c-ecbc-40e2-8bc0-61e8df47b192",
+     "from": "2026-12-15",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T13:40:09.202470+09:00",
+     "path": "data/timetables/matsuecity__Shimane-Community-Bus/5949013c-ecbc-40e2-8bc0-61e8df47b192.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
+   "feed": "matsuecity/Tamayu-Community-Bus",
+   "name": "玉湯コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "7b979552-14c3-4a41-9366-7f42ce004343",
+     "from": "2026-03-27",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T13:36:03.228590+09:00",
+     "path": "data/timetables/matsuecity__Tamayu-Community-Bus/7b979552-14c3-4a41-9366-7f42ce004343.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
+   "feed": "matsuecity/Yakumo-Community-Bus",
+   "name": "八雲コミュニティバス",
+   "operator": "松江市",
+   "pref": 32,
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "752f8429-bd65-4103-8b0a-9bdff9fc3c2d",
+     "from": "2026-04-01",
+     "to": "2027-04-30",
+     "published_at": "2026-12-16T13:39:19.189941+09:00",
+     "path": "data/timetables/matsuecity__Yakumo-Community-Bus/752f8429-bd65-4103-8b0a-9bdff9fc3c2d.json"
+    }
+   ],
+   "revisions": [],
+   "lead": {
+    "n": 0,
+    "late": 0,
+    "censored": 0
+   }
+  },
+  {
    "feed": "matsumotocity/guruttomatsumotobus1",
    "name": "松本駅・バスターミナル発着バス",
    "operator": "松本市",
@@ -9414,11 +9630,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "fadc98a1-9dd1-4136-883d-0d2315b0dd45",
-     "from": "2026-06-30",
-     "to": "2027-06-29",
-     "published_at": "2026-06-30T18:03:06.291982+09:00",
-     "path": "data/timetables/niimicity__niimishieibus/fadc98a1-9dd1-4136-883d-0d2315b0dd45.json"
+     "uid": "c129d14d-a844-4057-95f3-e3ad3cb19610",
+     "from": "2026-12-16",
+     "to": "2027-12-15",
+     "published_at": "2026-12-16T10:53:29.260098+09:00",
+     "path": "data/timetables/niimicity__niimishieibus/c129d14d-a844-4057-95f3-e3ad3cb19610.json"
     }
    ],
    "revisions": [],
