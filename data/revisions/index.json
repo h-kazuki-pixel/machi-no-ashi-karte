@@ -5355,5 +5355,138 @@
    "old_days": 25,
    "new_days": 29
   }
+ },
+ {
+  "feed": "keneibus/nagasaki-kenei-bus",
+  "feed_name": "長崎県営バス",
+  "operator": "長崎県営バス",
+  "change_date": "2027-01-05",
+  "published_at": "2026-12-16T09:08:45.814966+09:00",
+  "first_seen_at": "2026-12-16T09:17:35+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/keneibus__nagasaki-kenei-bus/2027-01-05__a852e8fa.json",
+  "old_uid": "777232ab-37e2-43fe-b1b4-4097dc10c255",
+  "new_uid": "a852e8fa-879d-492f-989b-5d1ce3aab1b6",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/keneibus__nagasaki-kenei-bus/2027-01-05__a852e8fa.json",
+   "n": 200,
+   "counts": {
+    "same": 198,
+    "small": 1,
+    "better": 1
+   },
+   "shares": {
+    "same": 0.99,
+    "small": 0.005,
+    "better": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "山川町",
+      "to": "出島",
+      "day": "mon",
+      "date": "2027-01-04",
+      "cond": "10:26までに着く",
+      "before": {
+       "dep": "9:52",
+       "arr": "10:21",
+       "route": "諫早高速シャトルバス"
+      },
+      "after": {
+       "dep": "9:52",
+       "arr": "10:21",
+       "route": "諫早高速シャトルバス"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "長崎駅前",
+      "to": "卸本町入口",
+      "day": "mon",
+      "date": "2027-01-25",
+      "cond": "15:15までに着く",
+      "before": {
+       "dep": "14:00",
+       "arr": "15:15",
+       "route": "長崎～佐世保線"
+      },
+      "after": {
+       "dep": "14:00",
+       "arr": "15:15",
+       "route": "長崎～佐世保線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "かき道橋",
+      "to": "八郎橋",
+      "day": "thu",
+      "date": "2026-12-03",
+      "cond": "18:21よりあとに乗る",
+      "before": {
+       "dep": "18:29",
+       "arr": "18:38",
+       "route": "彩が丘線"
+      },
+      "after": {
+       "dep": "18:29",
+       "arr": "18:38",
+       "route": "彩が丘線"
+      },
+      "notes": []
+     }
+    ],
+    "small": [
+     {
+      "from": "長崎空港",
+      "to": "新地中華街",
+      "day": "wed",
+      "date": "2026-12-16",
+      "cond": "9:22よりあとに乗る",
+      "before": {
+       "dep": "9:30",
+       "arr": "10:05",
+       "route": "長崎空港リムジンバス"
+      },
+      "after": {
+       "dep": "9:35",
+       "arr": "10:10",
+       "route": "長崎空港リムジンバス"
+      },
+      "notes": []
+     }
+    ],
+    "better": [
+     {
+      "from": "バイパス多良見",
+      "to": "宝町",
+      "day": "sat",
+      "date": "2026-12-26",
+      "cond": "10:24までに着く",
+      "before": {
+       "dep": "9:56",
+       "arr": "10:18",
+       "route": "長崎空港リムジンバス"
+      },
+      "after": {
+       "dep": "10:01",
+       "arr": "10:23",
+       "route": "長崎空港リムジンバス"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 29,
+   "new_days": 26
+  }
  }
 ]
