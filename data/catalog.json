@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-16T15:18:19+09:00",
+ "built_at": "2026-12-16T21:18:15+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1831,11 +1831,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "5dcb41b5-848e-4850-bf97-b429da0c60aa",
-     "from": "2026-10-01",
+     "uid": "b7e5fe72-c765-411a-8357-056a15390427",
+     "from": "2026-12-04",
      "to": "2027-03-31",
-     "published_at": "2026-09-15T17:20:50.379127+09:00",
-     "path": "data/timetables/hanamakicity__hanamaki/5dcb41b5-848e-4850-bf97-b429da0c60aa.json"
+     "published_at": "2026-12-16T16:10:23.258110+09:00",
+     "path": "data/timetables/hanamakicity__hanamaki/b7e5fe72-c765-411a-8357-056a15390427.json"
     }
    ],
    "revisions": [],
@@ -4847,11 +4847,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "f0742771-8230-48fe-8e32-1c825ea16d05",
-     "from": "2026-08-06",
+     "uid": "7a638ccb-6c95-498b-803b-10a61313b94d",
+     "from": "2026-12-15",
      "to": "2027-03-31",
-     "published_at": "2026-08-12T23:15:38.264002+09:00",
-     "path": "data/timetables/kitakyushucity__edamitsu/f0742771-8230-48fe-8e32-1c825ea16d05.json"
+     "published_at": "2026-12-16T16:12:21.323520+09:00",
+     "path": "data/timetables/kitakyushucity__edamitsu/7a638ccb-6c95-498b-803b-10a61313b94d.json"
     }
    ],
    "revisions": [],
