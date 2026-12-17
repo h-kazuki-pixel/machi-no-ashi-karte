@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-17T15:18:06+09:00",
+ "built_at": "2026-12-17T21:18:06+09:00",
  "prefs": [
   {
    "code": 1,
@@ -2162,15 +2162,22 @@
    "pref": 25,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": false,
-   "timetables": [],
+   "usable": true,
+   "timetables": [
+    {
+     "uid": "93171677-c908-44c2-b14f-5c0b6a892f10",
+     "from": "2026-12-08",
+     "to": "2027-09-30",
+     "published_at": "2026-12-17T17:03:26.230170+09:00",
+     "path": "data/timetables/higashiomicity__higasiohmisicommunitybus/93171677-c908-44c2-b14f-5c0b6a892f10.json"
+    }
+   ],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 1
-   },
-   "note": "このバスの、いま使える時刻表のデータがありません"
+   }
   },
   {
    "feed": "higashiuratown/communitybus",

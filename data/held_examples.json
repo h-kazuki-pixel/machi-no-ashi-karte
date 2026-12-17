@@ -1,1 +1,63 @@
-{}
+{
+ "93171677-c908-44c2-b14f-5c0b6a892f10": {
+  "feed_name": "東近江市ちょこっとバス",
+  "change_date": "2026-12-08",
+  "shares": {
+   "no_compare": 1
+  },
+  "examples": {
+   "no_compare": [
+    {
+     "from": "東本町・敬愛病院前",
+     "to": "つちだ内科医院前",
+     "day": "wed",
+     "date": "2026-12-09",
+     "cond": "9:16までに着く",
+     "before": null,
+     "after": {
+      "dep": "9:02",
+      "arr": "9:06",
+      "route": "ちょこっとバス 6 市街地循環線"
+     },
+     "notes": [
+      "too_few_dates"
+     ]
+    },
+    {
+     "from": "湖東記念病院",
+     "to": "下里",
+     "day": "wed",
+     "date": "2026-12-16",
+     "cond": "19:12までに着く",
+     "before": null,
+     "after": {
+      "dep": "19:05",
+      "arr": "19:06",
+      "route": "ちょこっとバス 3 湖東線"
+     },
+     "notes": [
+      "too_few_dates"
+     ]
+    },
+    {
+     "from": "中里",
+     "to": "南花沢",
+     "day": "fri",
+     "date": "2026-12-11",
+     "cond": "19:05よりあとに乗る",
+     "before": null,
+     "after": {
+      "dep": "19:08",
+      "arr": "19:11",
+      "route": "ちょこっとバス 3 湖東線"
+     },
+     "notes": [
+      "too_few_dates"
+     ]
+    }
+   ]
+  },
+  "memo": "",
+  "all_routes_stop": false
+ }
+}
