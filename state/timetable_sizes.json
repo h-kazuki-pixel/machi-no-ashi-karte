@@ -31715,19 +31715,6 @@
   "2028-05-31",
   "2026-11-08"
  ],
- "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/f4aac2a2-a3b6-46a0-bd63-0dcbe889b9a4.json": [
-  683061,
-  1634,
-  568,
-  [
-   [
-    "2026-12-02",
-    "2027-03-12"
-   ]
-  ],
-  "2028-06-01",
-  "2026-11-09"
- ],
  "data/timetables/matsumotocity__guruttomatsumotobus3/a9f2031b-2845-4cad-88e4-ee31107579dc.json": [
   347668,
   948,
@@ -34990,5 +34977,18 @@
   ],
   "2028-06-08",
   "2026-11-16"
+ ],
+ "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/100f88a2-e4bd-4183-a9ed-27ff615f2958.json": [
+  683061,
+  1634,
+  568,
+  [
+   [
+    "2026-12-02",
+    "2027-03-20"
+   ]
+  ],
+  "2028-06-09",
+  "2026-11-17"
  ]
 }
