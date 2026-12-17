@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-17T09:18:29+09:00",
+ "built_at": "2026-12-17T15:18:06+09:00",
  "prefs": [
   {
    "code": 1,
@@ -15822,11 +15822,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "0c9bf512-83fb-4c2c-bf73-e6181895de82",
-     "from": "2026-07-22",
-     "to": "2027-07-21",
-     "published_at": "2026-07-22T17:53:26.623339+09:00",
-     "path": "data/timetables/yaotsutown__yaobus/0c9bf512-83fb-4c2c-bf73-e6181895de82.json"
+     "uid": "161d18ae-abad-4eb4-85e1-21a3183447ac",
+     "from": "2026-12-17",
+     "to": "2027-12-16",
+     "published_at": "2026-12-17T14:36:05.466765+09:00",
+     "path": "data/timetables/yaotsutown__yaobus/161d18ae-abad-4eb4-85e1-21a3183447ac.json"
     }
    ],
    "revisions": [],
