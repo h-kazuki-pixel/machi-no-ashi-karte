@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-18T15:18:02+09:00",
+ "built_at": "2026-12-18T21:18:03+09:00",
  "prefs": [
   {
    "code": 1,
@@ -15924,11 +15924,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "36a337c6-acf6-4881-b26d-190cca14ac25",
-     "from": "2025-12-01",
-     "to": "2026-12-31",
-     "published_at": "2025-12-03T10:48:38.905625+09:00",
-     "path": "data/timetables/yokkaichicity__communitybus/36a337c6-acf6-4881-b26d-190cca14ac25.json"
+     "uid": "0b5e7d33-58ae-4585-9157-9808b3653f83",
+     "from": "2026-12-18",
+     "to": "2027-03-31",
+     "published_at": "2026-12-18T17:35:09.341822+09:00",
+     "path": "data/timetables/yokkaichicity__communitybus/0b5e7d33-58ae-4585-9157-9808b3653f83.json"
     }
    ],
    "revisions": [],
