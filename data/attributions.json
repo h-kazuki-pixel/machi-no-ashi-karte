@@ -170,6 +170,14 @@
    "text": "奥州市「奥州市コミュニティバス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "rinkan/hashimoto-rinkandenentoshi",
+   "operator": "南海りんかんバス株式会社",
+   "feed_name": "南海りんかんバス橋本・林間田園都市エリア",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "南海りんかんバス株式会社「南海りんかんバス橋本・林間田園都市エリア」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "sankobus/sankobus",
    "operator": "産交バス",
    "feed_name": "産交バス",

@@ -5677,5 +5677,334 @@
    "old_days": 28,
    "new_days": 26
   }
+ },
+ {
+  "feed": "rinkan/hashimoto-rinkandenentoshi",
+  "feed_name": "南海りんかんバス橋本・林間田園都市エリア",
+  "operator": "南海りんかんバス株式会社",
+  "change_date": "2027-01-12",
+  "published_at": "2026-12-18T23:32:27.873771+09:00",
+  "first_seen_at": "2026-12-19T03:17:47+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/rinkan__hashimoto-rinkandenentoshi/2027-01-12__69b86803.json",
+  "old_uid": "fb4d5fbb-6ec3-445a-a3de-b0cb9e901000",
+  "new_uid": "69b86803-e4f1-4f0b-a06a-013999abc469",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/rinkan__hashimoto-rinkandenentoshi/2027-01-12__69b86803.json",
+   "n": 200,
+   "counts": {
+    "same": 181,
+    "cannot": 9,
+    "tiny": 2,
+    "big": 1,
+    "will_be_able": 2,
+    "better": 3,
+    "small": 2
+   },
+   "shares": {
+    "same": 0.905,
+    "cannot": 0.045,
+    "tiny": 0.01,
+    "big": 0.005,
+    "will_be_able": 0.01,
+    "better": 0.015,
+    "small": 0.01
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "三石台",
+      "to": "小峰台西",
+      "day": "wed",
+      "date": "2027-01-06",
+      "cond": "16:00までに着く",
+      "before": {
+       "dep": "15:54",
+       "arr": "15:59",
+       "route": "31 林間田園都市線"
+      },
+      "after": {
+       "dep": "15:54",
+       "arr": "15:59",
+       "route": "31 林間田園都市線"
+      },
+      "notes": []
+     },
+     {
+      "from": "紀見ヶ丘南",
+      "to": "紀見ヶ丘中",
+      "day": "sat",
+      "date": "2027-02-13",
+      "cond": "8:20までに着く",
+      "before": {
+       "dep": "8:18",
+       "arr": "8:19",
+       "route": "21 紀見線"
+      },
+      "after": {
+       "dep": "8:18",
+       "arr": "8:19",
+       "route": "21 紀見線"
+      },
+      "notes": []
+     },
+     {
+      "from": "林間田園都市駅前",
+      "to": "橋本市民病院前",
+      "day": "tue",
+      "date": "2026-12-15",
+      "cond": "16:33よりあとに乗る",
+      "before": {
+       "dep": "16:42",
+       "arr": "16:57",
+       "route": "31 林間田園都市線"
+      },
+      "after": {
+       "dep": "16:42",
+       "arr": "16:57",
+       "route": "31 林間田園都市線"
+      },
+      "notes": []
+     }
+    ],
+    "cannot": [
+     {
+      "from": "車庫前",
+      "to": "林間田園都市駅前",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "11:52までに着く",
+      "before": {
+       "dep": "11:28",
+       "arr": "11:44",
+       "route": "14 紀見線"
+      },
+      "after": null,
+      "notes": [
+       "route_ends"
+      ]
+     },
+     {
+      "from": "車庫前",
+      "to": "林間田園都市駅前",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "8:19までに着く",
+      "before": {
+       "dep": "8:02",
+       "arr": "8:18",
+       "route": "14 紀見線"
+      },
+      "after": null,
+      "notes": [
+       "route_ends"
+      ]
+     },
+     {
+      "from": "林間田園都市駅前",
+      "to": "車庫前",
+      "day": "fri",
+      "date": "2026-12-18",
+      "cond": "16:49よりあとに乗る",
+      "before": {
+       "dep": "16:55",
+       "arr": "17:11",
+       "route": "14 紀見線"
+      },
+      "after": null,
+      "notes": [
+       "route_ends"
+      ]
+     }
+    ],
+    "tiny": [
+     {
+      "from": "初芝橋本高校前",
+      "to": "橋本市民病院前",
+      "day": "tue",
+      "date": "2026-12-15",
+      "cond": "17:35までに着く",
+      "before": {
+       "dep": "17:24",
+       "arr": "17:26",
+       "route": "55 紀見橋本病院線"
+      },
+      "after": {
+       "dep": "17:21",
+       "arr": "17:27",
+       "route": "31 林間田園都市線"
+      },
+      "notes": []
+     },
+     {
+      "from": "東家",
+      "to": "橋本市役所前",
+      "day": "wed",
+      "date": "2026-12-16",
+      "cond": "8:32よりあとに乗る",
+      "before": {
+       "dep": "8:37",
+       "arr": "8:38",
+       "route": "55 紀見橋本病院線"
+      },
+      "after": {
+       "dep": "8:41",
+       "arr": "8:42",
+       "route": "55 紀見橋本病院線"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "小峰台中",
+      "to": "橋本市民病院前",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "17:20よりあとに乗る",
+      "before": {
+       "dep": "17:22",
+       "arr": "17:26",
+       "route": "55 紀見橋本病院線"
+      },
+      "after": {
+       "dep": "17:30",
+       "arr": "17:49",
+       "route": "15 林間田園都市線"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "紀ノ光台南",
+      "to": "筒香スポーツアカデミー前",
+      "day": "wed",
+      "date": "2027-01-27",
+      "cond": "8:51よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "8:52",
+       "arr": "8:59",
+       "route": "11 林間田園都市線"
+      },
+      "notes": []
+     },
+     {
+      "from": "筒香スポーツアカデミー前",
+      "to": "城山台南",
+      "day": "sun",
+      "date": "2027-01-24",
+      "cond": "7:05よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "7:07",
+       "arr": "7:18",
+       "route": "11 林間田園都市線"
+      },
+      "notes": []
+     }
+    ],
+    "better": [
+     {
+      "from": "車庫前",
+      "to": "城山台北",
+      "day": "mon",
+      "date": "2027-01-25",
+      "cond": "15:41までに着く",
+      "before": {
+       "dep": "14:28",
+       "arr": "14:48",
+       "route": "55 紀見橋本病院線"
+      },
+      "after": {
+       "dep": "15:15",
+       "arr": "15:35",
+       "route": "55 紀見橋本病院線"
+      },
+      "notes": []
+     },
+     {
+      "from": "橋本駅前",
+      "to": "城山台北",
+      "day": "fri",
+      "date": "2027-02-12",
+      "cond": "17:08までに着く",
+      "before": {
+       "dep": "15:49",
+       "arr": "16:04",
+       "route": "55 紀見橋本病院線"
+      },
+      "after": {
+       "dep": "16:44",
+       "arr": "16:59",
+       "route": "55 紀見橋本病院線"
+      },
+      "notes": []
+     },
+     {
+      "from": "城山台センター",
+      "to": "橋本市民病院前",
+      "day": "mon",
+      "date": "2027-01-25",
+      "cond": "9:21までに着く",
+      "before": {
+       "dep": "9:01",
+       "arr": "9:12",
+       "route": "31 林間田園都市線"
+      },
+      "after": {
+       "dep": "9:11",
+       "arr": "9:18",
+       "route": "55 紀見橋本病院線"
+      },
+      "notes": []
+     }
+    ],
+    "small": [
+     {
+      "from": "小峰台中",
+      "to": "小峰台西",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "9:35までに着く",
+      "before": {
+       "dep": "9:33",
+       "arr": "9:34",
+       "route": "55 紀見橋本病院線"
+      },
+      "after": {
+       "dep": "9:25",
+       "arr": "9:26",
+       "route": "31 林間田園都市線"
+      },
+      "notes": []
+     },
+     {
+      "from": "城山台北",
+      "to": "橋本市役所前",
+      "day": "tue",
+      "date": "2027-01-05",
+      "cond": "16:40までに着く",
+      "before": {
+       "dep": "16:19",
+       "arr": "16:37",
+       "route": "55 紀見橋本病院線"
+      },
+      "after": {
+       "dep": "16:11",
+       "arr": "16:29",
+       "route": "55 紀見橋本病院線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 28,
+   "new_days": 34
+  }
  }
 ]

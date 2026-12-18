@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-18T21:18:03+09:00",
+ "built_at": "2026-12-19T03:30:26+09:00",
  "prefs": [
   {
    "code": 1,
@@ -10881,15 +10881,29 @@
      "to": "2027-03-31",
      "published_at": "2026-03-25T18:29:02.707563+09:00",
      "path": "data/timetables/rinkan__hashimoto-rinkandenentoshi/fb4d5fbb-6ec3-445a-a3de-b0cb9e901000.json"
+    },
+    {
+     "uid": "69b86803-e4f1-4f0b-a06a-013999abc469",
+     "from": "2027-01-12",
+     "to": "2027-03-31",
+     "published_at": "2026-12-18T23:32:27.873771+09:00",
+     "path": "data/timetables/rinkan__hashimoto-rinkandenentoshi/69b86803-e4f1-4f0b-a06a-013999abc469.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-12",
+     "path": "data/revisions/rinkan__hashimoto-rinkandenentoshi/2027-01-12__69b86803.json",
+     "published_at": "2026-12-18T23:32:27.873771+09:00"
+    }
+   ],
    "lead": {
-    "n": 1,
+    "n": 2,
     "late": 0,
     "censored": 0,
     "leads": [
-     3
+     3,
+     25
     ]
    }
   },
