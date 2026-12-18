@@ -130,6 +130,14 @@
    "text": "三重交通「志摩営業所」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "naritacity/narita-community-bus",
+   "operator": "成田市",
+   "feed_name": "成田市コミュニティバス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "成田市「成田市コミュニティバス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "nemurokotsu/nemurobus",
    "operator": "根室交通株式会社",
    "feed_name": "根室交通株式会社",

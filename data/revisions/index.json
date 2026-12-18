@@ -5488,5 +5488,194 @@
    "old_days": 29,
    "new_days": 26
   }
+ },
+ {
+  "feed": "naritacity/narita-community-bus",
+  "feed_name": "成田市コミュニティバス",
+  "operator": "成田市",
+  "change_date": "2027-01-05",
+  "published_at": "2026-12-18T14:46:32.198467+09:00",
+  "first_seen_at": "2026-12-18T15:17:37+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/naritacity__narita-community-bus/2027-01-05__ffecab25.json",
+  "old_uid": "1a9fa450-1b9e-4483-b698-dc94c4d26cf0",
+  "new_uid": "ffecab25-2822-463d-8f61-bf3efa8a8e1e",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/naritacity__narita-community-bus/2027-01-05__ffecab25.json",
+   "n": 200,
+   "counts": {
+    "same": 190,
+    "cannot": 6,
+    "will_be_able": 4
+   },
+   "shares": {
+    "same": 0.95,
+    "cannot": 0.03,
+    "will_be_able": 0.02
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "古内",
+      "to": "中郷公民館",
+      "day": "tue",
+      "date": "2026-12-15",
+      "cond": "17:16までに着く",
+      "before": {
+       "dep": "17:11",
+       "arr": "17:13",
+       "route": "水掛ルート"
+      },
+      "after": {
+       "dep": "17:11",
+       "arr": "17:13",
+       "route": "水掛ルート"
+      },
+      "notes": []
+     },
+     {
+      "from": "滑川新宿",
+      "to": "滑河駅前",
+      "day": "mon",
+      "date": "2027-02-01",
+      "cond": "11:32までに着く",
+      "before": {
+       "dep": "11:23",
+       "arr": "11:25",
+       "route": "水掛ルート"
+      },
+      "after": {
+       "dep": "11:23",
+       "arr": "11:25",
+       "route": "水掛ルート"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "滑川新宿",
+      "to": "下総支所下",
+      "day": "mon",
+      "date": "2026-12-07",
+      "cond": "16:15よりあとに乗る",
+      "before": {
+       "dep": "16:22",
+       "arr": "16:23",
+       "route": "水掛ルート"
+      },
+      "after": {
+       "dep": "16:22",
+       "arr": "16:23",
+       "route": "水掛ルート"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "cannot": [
+     {
+      "from": "公津の杜２丁目",
+      "to": "宗吾霊堂",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "11:31よりあとに乗る",
+      "before": {
+       "dep": "11:39",
+       "arr": "11:48",
+       "route": "北須賀ルート"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served"
+      ]
+     },
+     {
+      "from": "押畑坂下",
+      "to": "薬師堂",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "15:27までに着く",
+      "before": {
+       "dep": "15:16",
+       "arr": "15:21",
+       "route": "豊住ルート"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served"
+      ]
+     },
+     {
+      "from": "成田公民館",
+      "to": "成田市役所",
+      "day": "sun",
+      "date": "2026-12-06",
+      "cond": "17:35までに着く",
+      "before": {
+       "dep": "17:22",
+       "arr": "17:30",
+       "route": "水掛ルート"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served"
+      ]
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "小泉中央",
+      "to": "松原臨時バス停",
+      "day": "tue",
+      "date": "2027-01-26",
+      "cond": "18:29よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "18:32",
+       "arr": "18:49",
+       "route": "大室循環ルート"
+      },
+      "notes": []
+     },
+     {
+      "from": "赤荻十字路",
+      "to": "松原臨時バス停",
+      "day": "thu",
+      "date": "2027-01-14",
+      "cond": "19:38よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "19:44",
+       "arr": "20:26",
+       "route": "大室循環ルート"
+      },
+      "notes": []
+     },
+     {
+      "from": "赤荻十字路",
+      "to": "松原臨時バス停",
+      "day": "fri",
+      "date": "2027-01-08",
+      "cond": "9:29までに着く",
+      "before": null,
+      "after": {
+       "dep": "8:34",
+       "arr": "9:24",
+       "route": "大室循環ルート"
+      },
+      "notes": [
+       "split"
+      ]
+     }
+    ]
+   },
+   "old_days": 28,
+   "new_days": 26
+  }
  }
 ]

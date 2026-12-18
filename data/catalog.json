@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-18T09:18:59+09:00",
+ "built_at": "2026-12-18T15:18:02+09:00",
  "prefs": [
   {
    "code": 1,
@@ -9487,13 +9487,26 @@
      "to": "2026-12-30",
      "published_at": "2026-02-13T20:33:27.686431+09:00",
      "path": "data/timetables/naritacity__narita-community-bus/1a9fa450-1b9e-4483-b698-dc94c4d26cf0.json"
+    },
+    {
+     "uid": "ffecab25-2822-463d-8f61-bf3efa8a8e1e",
+     "from": "2026-12-31",
+     "to": "2027-12-30",
+     "published_at": "2026-12-18T14:46:32.198467+09:00",
+     "path": "data/timetables/naritacity__narita-community-bus/ffecab25-2822-463d-8f61-bf3efa8a8e1e.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-05",
+     "path": "data/revisions/naritacity__narita-community-bus/2027-01-05__ffecab25.json",
+     "published_at": "2026-12-18T14:46:32.198467+09:00"
+    }
+   ],
    "lead": {
     "n": 1,
     "late": 0,
-    "censored": 0,
+    "censored": 1,
     "leads": [
      47
     ]
