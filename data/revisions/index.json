@@ -6006,5 +6006,114 @@
    "old_days": 28,
    "new_days": 34
   }
+ },
+ {
+  "feed": "mie-kotsu/sancochusei",
+  "feed_name": "中勢営業所",
+  "operator": "三重交通",
+  "change_date": "2026-12-22",
+  "published_at": "2026-12-19T04:05:41.378147+09:00",
+  "first_seen_at": "2026-12-19T09:17:43+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/mie-kotsu__sancochusei/2026-12-22__cfe9ce2c.json",
+  "old_uid": "6ef57527-50b7-4af1-8b59-63bd7bc3cc35",
+  "new_uid": "cfe9ce2c-6b47-4ae9-a4db-2a72b7de6956",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/mie-kotsu__sancochusei/2026-12-22__cfe9ce2c.json",
+   "n": 200,
+   "counts": {
+    "same": 199,
+    "small": 1
+   },
+   "shares": {
+    "same": 0.995,
+    "small": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "新家",
+      "to": "栗葉小学校前",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "18:02までに着く",
+      "before": {
+       "dep": "17:47",
+       "arr": "17:58",
+       "route": "榊原線"
+      },
+      "after": {
+       "dep": "17:47",
+       "arr": "17:58",
+       "route": "榊原線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "上津部田",
+      "to": "三重河川国道事務所前",
+      "day": "tue",
+      "date": "2027-01-19",
+      "cond": "15:56までに着く",
+      "before": {
+       "dep": "15:41",
+       "arr": "15:49",
+       "route": "看護大学・夢が丘線"
+      },
+      "after": {
+       "dep": "15:41",
+       "arr": "15:49",
+       "route": "看護大学・夢が丘線"
+      },
+      "notes": []
+     },
+     {
+      "from": "野町東",
+      "to": "白子中学校",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "6:24よりあとに乗る",
+      "before": {
+       "dep": "6:28",
+       "arr": "6:34",
+       "route": "白子サーキット線"
+      },
+      "after": {
+       "dep": "6:28",
+       "arr": "6:34",
+       "route": "白子サーキット線"
+      },
+      "notes": []
+     }
+    ],
+    "small": [
+     {
+      "from": "大谷町",
+      "to": "津駅西口",
+      "day": "tue",
+      "date": "2026-12-08",
+      "cond": "9:30よりあとに乗る",
+      "before": {
+       "dep": "9:35",
+       "arr": "9:40",
+       "route": "看護大学・夢が丘線"
+      },
+      "after": {
+       "dep": "9:44",
+       "arr": "9:49",
+       "route": "津駅西団地循環線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 34,
+   "new_days": 27
+  }
  }
 ]

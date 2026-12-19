@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-19T04:00:42+09:00",
+ "built_at": "2026-12-19T09:19:03+09:00",
  "prefs": [
   {
    "code": 1,
@@ -7041,14 +7041,20 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "6ef57527-50b7-4af1-8b59-63bd7bc3cc35",
+     "uid": "cfe9ce2c-6b47-4ae9-a4db-2a72b7de6956",
      "from": "2026-10-07",
      "to": "2027-03-25",
-     "published_at": "2026-12-18T04:05:41.345675+09:00",
-     "path": "data/timetables/mie-kotsu__sancochusei/6ef57527-50b7-4af1-8b59-63bd7bc3cc35.json"
+     "published_at": "2026-12-19T04:05:41.378147+09:00",
+     "path": "data/timetables/mie-kotsu__sancochusei/cfe9ce2c-6b47-4ae9-a4db-2a72b7de6956.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-22",
+     "path": "data/revisions/mie-kotsu__sancochusei/2026-12-22__cfe9ce2c.json",
+     "published_at": "2026-12-19T04:05:41.378147+09:00"
+    }
+   ],
    "daily": true
   },
   {
@@ -7231,11 +7237,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "2b32192d-fa9a-4126-9882-15a472680b98",
-     "from": "2026-11-02",
+     "uid": "23ac2868-817e-458c-a039-dc045d707d31",
+     "from": "2026-11-03",
      "to": "2027-11-01",
-     "published_at": "2026-11-19T13:53:42.717633+09:00",
-     "path": "data/timetables/miharavillage__GTFS-Miharavill_Bus/2b32192d-fa9a-4126-9882-15a472680b98.json"
+     "published_at": "2026-12-19T04:05:38.979622+09:00",
+     "path": "data/timetables/miharavillage__GTFS-Miharavill_Bus/23ac2868-817e-458c-a039-dc045d707d31.json"
     }
    ],
    "revisions": [],
@@ -12018,11 +12024,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "e92cc8b0-beb5-4b99-b636-7c2b172ea01b",
-     "from": "2026-05-15",
+     "uid": "114938d4-c532-448f-b30d-f6089e5dd20a",
+     "from": "2026-12-01",
      "to": "2027-04-01",
-     "published_at": "2026-06-01T08:36:44.726564+09:00",
-     "path": "data/timetables/shimantocity__GTFS-Shimantocity_Bus/e92cc8b0-beb5-4b99-b636-7c2b172ea01b.json"
+     "published_at": "2026-12-19T04:05:48.191019+09:00",
+     "path": "data/timetables/shimantocity__GTFS-Shimantocity_Bus/114938d4-c532-448f-b30d-f6089e5dd20a.json"
     }
    ],
    "revisions": [],
@@ -12070,11 +12076,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "d62a9858-53bc-4de5-a9c6-d0f6a0940b09",
-     "from": "2026-11-01",
+     "uid": "b4529439-7728-438e-9e24-8b59204a7216",
+     "from": "2026-12-01",
      "to": "2027-04-01",
-     "published_at": "2026-12-07T10:46:10.784656+09:00",
-     "path": "data/timetables/shimantotown__GTFS-Shimantotown_Bus/d62a9858-53bc-4de5-a9c6-d0f6a0940b09.json"
+     "published_at": "2026-12-19T04:05:50.099535+09:00",
+     "path": "data/timetables/shimantotown__GTFS-Shimantotown_Bus/b4529439-7728-438e-9e24-8b59204a7216.json"
     }
    ],
    "revisions": [],
@@ -13459,11 +13465,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "d8fe51da-3764-4525-8339-b551c65fa297",
-     "from": "2026-09-01",
+     "uid": "126734ed-c13f-48a2-bb80-5fffd04d1404",
+     "from": "2026-12-01",
      "to": "2027-10-01",
-     "published_at": "2026-07-22T10:07:00.197054+09:00",
-     "path": "data/timetables/tanotown__GTFS-Tanotown_Bus/d8fe51da-3764-4525-8339-b551c65fa297.json"
+     "published_at": "2026-12-19T04:05:46.771878+09:00",
+     "path": "data/timetables/tanotown__GTFS-Tanotown_Bus/126734ed-c13f-48a2-bb80-5fffd04d1404.json"
     }
    ],
    "revisions": [],

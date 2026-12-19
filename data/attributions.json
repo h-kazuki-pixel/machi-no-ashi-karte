@@ -122,6 +122,14 @@
    "text": "明光バス株式会社「明光バス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "mie-kotsu/sancochusei",
+   "operator": "三重交通",
+   "feed_name": "中勢営業所",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "三重交通「中勢営業所」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "mie-kotsu/sancoshima",
    "operator": "三重交通",
    "feed_name": "志摩営業所",
