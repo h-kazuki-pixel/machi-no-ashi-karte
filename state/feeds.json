@@ -1981,10 +1981,10 @@
   "feed_pref_id": 14,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-04-27",
-  "last_published_at": "2026-04-27",
-  "latest_feed_start_date": "2026-05-02",
-  "latest_feed_end_date": "2027-03-31",
+  "last_updated_at": "2026-12-21",
+  "last_published_at": "2026-12-21",
+  "latest_feed_start_date": "2026-12-01",
+  "latest_feed_end_date": "2028-03-31",
   "feed_is_discontinued": false
  },
  "daishinto/Radiant-City": {
@@ -4389,10 +4389,10 @@
   "feed_pref_id": 23,
   "feed_license": "CC BY 2.1 JP",
   "feed_license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
-  "last_updated_at": "2025-12-24",
-  "last_published_at": "2025-12-24",
-  "latest_feed_start_date": "2025-12-23",
-  "latest_feed_end_date": "2026-12-31",
+  "last_updated_at": "2026-12-21",
+  "last_published_at": "2026-12-21",
+  "latest_feed_start_date": "2026-12-21",
+  "latest_feed_end_date": "2027-12-31",
   "feed_is_discontinued": false
  },
  "chitabus/chitabus": {
@@ -6237,10 +6237,10 @@
   "feed_pref_id": 30,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-09-14",
-  "last_published_at": "2026-09-14",
-  "latest_feed_start_date": "2026-09-19",
-  "latest_feed_end_date": "2027-03-31",
+  "last_updated_at": "2026-12-21",
+  "last_published_at": "2026-12-21",
+  "latest_feed_start_date": "2026-12-21",
+  "latest_feed_end_date": "2027-12-31",
   "feed_is_discontinued": false
  },
  "susamitown/Communitybus": {

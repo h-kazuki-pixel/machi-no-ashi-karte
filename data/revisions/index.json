@@ -6115,5 +6115,198 @@
    "old_days": 34,
    "new_days": 27
   }
+ },
+ {
+  "feed": "ryujinbus/ryujinbus",
+  "feed_name": "龍神自動車",
+  "operator": "龍神自動車株式会社",
+  "change_date": "2027-01-30",
+  "published_at": "2026-12-21T15:37:41.925081+09:00",
+  "first_seen_at": "2026-12-21T21:17:44+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/ryujinbus__ryujinbus/2027-01-30__049cc33e.json",
+  "old_uid": "5e2a4dbd-bf37-48f8-b50b-a61742967e7b",
+  "new_uid": "049cc33e-f9a3-4939-870b-8d0c98a5f112",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/ryujinbus__ryujinbus/2027-01-30__049cc33e.json",
+   "n": 200,
+   "counts": {
+    "same": 166,
+    "no_compare": 23,
+    "will_be_able": 11
+   },
+   "shares": {
+    "same": 0.83,
+    "no_compare": 0.115,
+    "will_be_able": 0.055
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "紀伊田辺駅",
+      "to": "南部学校前",
+      "day": "thu",
+      "date": "2027-01-14",
+      "cond": "15:48までに着く",
+      "before": {
+       "dep": "15:30",
+       "arr": "15:46",
+       "route": "みなべ線"
+      },
+      "after": {
+       "dep": "15:30",
+       "arr": "15:46",
+       "route": "みなべ線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "下向橋",
+      "to": "大居口",
+      "day": "sat",
+      "date": "2027-02-27",
+      "cond": "9:33までに着く",
+      "before": {
+       "dep": "9:32",
+       "arr": "9:33",
+       "route": "81 熊野本宮線"
+      },
+      "after": {
+       "dep": "9:32",
+       "arr": "9:33",
+       "route": "81 熊野本宮線"
+      },
+      "notes": []
+     },
+     {
+      "from": "片町",
+      "to": "橋詰",
+      "day": "tue",
+      "date": "2027-01-26",
+      "cond": "11:31よりあとに乗る",
+      "before": {
+       "dep": "11:34",
+       "arr": "11:34",
+       "route": "みなべ線"
+      },
+      "after": {
+       "dep": "11:34",
+       "arr": "11:34",
+       "route": "みなべ線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "no_compare": [
+     {
+      "from": "南新万",
+      "to": "喜久住",
+      "day": "mon",
+      "date": "2027-01-04",
+      "cond": "13:43までに着く",
+      "before": {
+       "dep": "13:36",
+       "arr": "13:37",
+       "route": "市内線 外回り"
+      },
+      "after": null,
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "紀伊田辺駅",
+      "to": "紀南病院",
+      "day": "mon",
+      "date": "2026-12-28",
+      "cond": "12:17までに着く",
+      "before": {
+       "dep": "12:00",
+       "arr": "12:12",
+       "route": "市内線 内回り"
+      },
+      "after": null,
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "堺口",
+      "to": "井原",
+      "day": "mon",
+      "date": "2027-01-04",
+      "cond": "13:30よりあとに乗る",
+      "before": {
+       "dep": "13:35",
+       "arr": "13:37",
+       "route": "みなべ線"
+      },
+      "after": null,
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "みなべ町役場前",
+      "to": "南部駅",
+      "day": "sun",
+      "date": "2027-02-07",
+      "cond": "13:48までに着く",
+      "before": null,
+      "after": {
+       "dep": "13:40",
+       "arr": "13:45",
+       "route": "みなべ梅林臨時バス"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     },
+     {
+      "from": "南部駅",
+      "to": "南部梅林（観梅臨時）",
+      "day": "sun",
+      "date": "2027-02-14",
+      "cond": "12:33よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "12:40",
+       "arr": "12:50",
+       "route": "みなべ梅林臨時バス"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     },
+     {
+      "from": "南部梅林（観梅臨時）",
+      "to": "南部駅",
+      "day": "sun",
+      "date": "2027-02-28",
+      "cond": "15:15までに着く",
+      "before": null,
+      "after": {
+       "dep": "15:00",
+       "arr": "15:10",
+       "route": "みなべ梅林臨時バス"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     }
+    ]
+   },
+   "old_days": 28,
+   "new_days": 13
+  }
  }
 ]

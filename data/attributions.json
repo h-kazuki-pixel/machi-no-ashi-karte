@@ -186,6 +186,14 @@
    "text": "南海りんかんバス株式会社「南海りんかんバス橋本・林間田園都市エリア」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "ryujinbus/ryujinbus",
+   "operator": "龍神自動車株式会社",
+   "feed_name": "龍神自動車",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "龍神自動車株式会社「龍神自動車」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "sankobus/sankobus",
    "operator": "産交バス",
    "feed_name": "産交バス",
