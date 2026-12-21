@@ -1,12 +1,12 @@
 {
- "last_checked_at": "2026-12-21T09:17:43+09:00",
+ "last_checked_at": "2026-12-21T15:17:44+09:00",
  "bootstrap": "調査(2026-11-23)の版の一覧から始めた",
- "last_run_started_at": "2026-12-21T09:17:43+09:00",
- "last_run_finished_at": "2026-12-21T09:18:39+09:00",
+ "last_run_started_at": "2026-12-21T15:17:44+09:00",
+ "last_run_finished_at": "2026-12-21T15:18:14+09:00",
  "last_run_mode": "normal",
  "last_run_errors": [],
  "feeds_total": 624,
- "versions_seen": 10473,
+ "versions_seen": 10476,
  "revisions": 43,
  "last_etag_check_at": "2026-12-21T03:17:47+09:00",
  "last_etag_check": {

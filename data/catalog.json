@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-21T09:18:40+09:00",
+ "built_at": "2026-12-21T15:18:14+09:00",
  "prefs": [
   {
    "code": 1,
@@ -7713,11 +7713,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "765b147c-bdae-4030-abd4-ce07cdabf188",
-     "from": "2026-10-01",
-     "to": "2027-09-30",
-     "published_at": "2026-09-25T21:37:13.520159+09:00",
-     "path": "data/timetables/minokamocity__communitybus/765b147c-bdae-4030-abd4-ce07cdabf188.json"
+     "uid": "0a7ec95a-7761-488a-ab81-2c7016f5d8cc",
+     "from": "2026-12-21",
+     "to": "2027-12-20",
+     "published_at": "2026-12-21T14:22:44.486445+09:00",
+     "path": "data/timetables/minokamocity__communitybus/0a7ec95a-7761-488a-ab81-2c7016f5d8cc.json"
     }
    ],
    "revisions": [],
@@ -8722,17 +8722,17 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "8e1203f4-67de-465f-a0fe-6522914d8b4a",
-     "from": "2025-10-01",
-     "to": "2027-01-10",
-     "published_at": "2026-01-13T08:56:12.862578+09:00",
-     "path": "data/timetables/nagareyamacity__nagareyamagreenbus/8e1203f4-67de-465f-a0fe-6522914d8b4a.json"
+     "uid": "427f93ff-0ef6-437b-8f99-234a5e5305fd",
+     "from": "2026-03-13",
+     "to": "2027-09-30",
+     "published_at": "2026-12-21T13:54:10.515275+09:00",
+     "path": "data/timetables/nagareyamacity__nagareyamagreenbus/427f93ff-0ef6-437b-8f99-234a5e5305fd.json"
     }
    ],
    "revisions": [],
    "lead": {
     "n": 0,
-    "late": 2,
+    "late": 3,
     "censored": 0
    }
   },
@@ -8746,11 +8746,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "9187cba7-73a1-404f-9960-5242e63c4cd7",
-     "from": "2026-04-01",
+     "uid": "ae1775ae-e93c-42a1-8259-99aa3fd3eeea",
+     "from": "2026-12-21",
      "to": "2027-03-31",
-     "published_at": "2026-03-24T15:22:52.554912+09:00",
-     "path": "data/timetables/nagisotown__communitybus/9187cba7-73a1-404f-9960-5242e63c4cd7.json"
+     "published_at": "2026-12-21T11:23:05.629454+09:00",
+     "path": "data/timetables/nagisotown__communitybus/ae1775ae-e93c-42a1-8259-99aa3fd3eeea.json"
     }
    ],
    "revisions": [],
