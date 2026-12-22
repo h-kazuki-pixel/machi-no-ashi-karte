@@ -6774,5 +6774,217 @@
    "old_days": 34,
    "new_days": 28
   }
+ },
+ {
+  "feed": "tohtetsu/tohtetsu_tajimi",
+  "feed_name": "東濃鉄道（東鉄バス）多治見営業所管内",
+  "operator": "東濃鉄道",
+  "change_date": "2026-12-01",
+  "published_at": "2026-12-22T17:56:16.691404+09:00",
+  "first_seen_at": "2026-12-22T21:17:46+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/tohtetsu__tohtetsu_tajimi/2026-12-01__a4863e46.json",
+  "old_uid": "c4d1ed37-8e25-4acb-855d-2b1e6e7b554a",
+  "new_uid": "a4863e46-084c-4865-a357-89e50f569b88",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/tohtetsu__tohtetsu_tajimi/2026-12-01__a4863e46.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "多治見駅前",
+      "to": "陶都大橋",
+      "day": "wed",
+      "date": "2026-10-28",
+      "cond": "9:58までに着く",
+      "before": {
+       "dep": "9:50",
+       "arr": "9:52",
+       "route": "笠原線"
+      },
+      "after": {
+       "dep": "9:50",
+       "arr": "9:52",
+       "route": "笠原線"
+      },
+      "notes": []
+     },
+     {
+      "from": "津路町",
+      "to": "テラスゲート土岐",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "17:33までに着く",
+      "before": {
+       "dep": "17:19",
+       "arr": "17:26",
+       "route": "土岐西部丘陵線"
+      },
+      "after": {
+       "dep": "17:19",
+       "arr": "17:26",
+       "route": "土岐西部丘陵線"
+      },
+      "notes": []
+     },
+     {
+      "from": "稲津公民館前",
+      "to": "小里",
+      "day": "sat",
+      "date": "2026-11-07",
+      "cond": "7:58よりあとに乗る",
+      "before": {
+       "dep": "8:00",
+       "arr": "8:00",
+       "route": "明智線"
+      },
+      "after": {
+       "dep": "8:00",
+       "arr": "8:00",
+       "route": "明智線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 33,
+   "new_days": 29
+  }
+ },
+ {
+  "feed": "tohtetsu/tohtetsu_kani",
+  "feed_name": "東濃鉄道（東鉄バス）可児営業所管内",
+  "operator": "東濃鉄道",
+  "change_date": "2027-01-12",
+  "published_at": "2026-12-22T17:56:20.874265+09:00",
+  "first_seen_at": "2026-12-22T21:17:46+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/tohtetsu__tohtetsu_kani/2027-01-12__397c6b48.json",
+  "old_uid": "700b5e9c-e6c5-4ce5-aa0f-8bda8770327f",
+  "new_uid": "397c6b48-8fc3-4609-896a-b1d573ada2b2",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/tohtetsu__tohtetsu_kani/2027-01-12__397c6b48.json",
+   "n": 200,
+   "counts": {
+    "same": 198,
+    "will_be_able": 2
+   },
+   "shares": {
+    "same": 0.99,
+    "will_be_able": 0.01
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "皐ヶ丘４丁目",
+      "to": "桜ヶ丘４丁目",
+      "day": "wed",
+      "date": "2027-01-06",
+      "cond": "11:35までに着く",
+      "before": {
+       "dep": "11:29",
+       "arr": "11:31",
+       "route": "桜ヶ丘ハイツ線"
+      },
+      "after": {
+       "dep": "11:29",
+       "arr": "11:31",
+       "route": "桜ヶ丘ハイツ線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "長坂２丁目",
+      "to": "長坂３丁目",
+      "day": "wed",
+      "date": "2027-01-20",
+      "cond": "10:47までに着く",
+      "before": {
+       "dep": "10:46",
+       "arr": "10:47",
+       "route": "帷子線（長坂）"
+      },
+      "after": {
+       "dep": "10:46",
+       "arr": "10:47",
+       "route": "帷子線（長坂）"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "愛岐ヶ丘３丁目",
+      "to": "南帷子小学校",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "16:06よりあとに乗る",
+      "before": {
+       "dep": "16:13",
+       "arr": "16:15",
+       "route": "帷子線（光陽台）"
+      },
+      "after": {
+       "dep": "16:13",
+       "arr": "16:15",
+       "route": "帷子線（光陽台）"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "図書館前",
+      "to": "可茂特別支援学校前",
+      "day": "wed",
+      "date": "2026-12-09",
+      "cond": "8:34までに着く",
+      "before": null,
+      "after": {
+       "dep": "8:16",
+       "arr": "8:25",
+       "route": "八百津線（可児駅前系統）"
+      },
+      "notes": [
+       "split",
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "可児川合",
+      "to": "可茂特別支援学校前",
+      "day": "thu",
+      "date": "2027-01-28",
+      "cond": "8:30までに着く",
+      "before": null,
+      "after": {
+       "dep": "8:22",
+       "arr": "8:25",
+       "route": "八百津線（可児駅前系統）"
+      },
+      "notes": [
+       "split",
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 24,
+   "new_days": 33
+  }
  }
 ]

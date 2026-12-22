@@ -242,6 +242,22 @@
    "text": "立山町「立山町営バス」GTFSデータ（CC0 1.0）"
   },
   {
+   "feed": "tohtetsu/tohtetsu_kani",
+   "operator": "東濃鉄道",
+   "feed_name": "東濃鉄道（東鉄バス）可児営業所管内",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "東濃鉄道「東濃鉄道（東鉄バス）可児営業所管内」GTFSデータ（CC BY 4.0）"
+  },
+  {
+   "feed": "tohtetsu/tohtetsu_tajimi",
+   "operator": "東濃鉄道",
+   "feed_name": "東濃鉄道（東鉄バス）多治見営業所管内",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "東濃鉄道「東濃鉄道（東鉄バス）多治見営業所管内」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "tokonamecity/Gruun",
    "operator": "常滑市",
    "feed_name": "コミュニティバスグルーン",

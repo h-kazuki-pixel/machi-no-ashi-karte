@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-22T15:18:15+09:00",
+ "built_at": "2026-12-22T21:18:19+09:00",
  "prefs": [
   {
    "code": 1,
@@ -13751,18 +13751,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "700b5e9c-e6c5-4ce5-aa0f-8bda8770327f",
-     "from": "2026-12-01",
+     "uid": "397c6b48-8fc3-4609-896a-b1d573ada2b2",
+     "from": "2026-12-11",
      "to": "2027-03-31",
-     "published_at": "2026-11-20T20:04:57.520806+09:00",
-     "path": "data/timetables/tohtetsu__tohtetsu_kani/700b5e9c-e6c5-4ce5-aa0f-8bda8770327f.json"
+     "published_at": "2026-12-22T17:56:20.874265+09:00",
+     "path": "data/timetables/tohtetsu__tohtetsu_kani/397c6b48-8fc3-4609-896a-b1d573ada2b2.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-12",
+     "path": "data/revisions/tohtetsu__tohtetsu_kani/2027-01-12__397c6b48.json",
+     "published_at": "2026-12-22T17:56:20.874265+09:00"
+    }
+   ],
    "lead": {
-    "n": 0,
+    "n": 1,
     "late": 0,
-    "censored": 0
+    "censored": 0,
+    "leads": [
+     21
+    ]
    }
   },
   {
@@ -13775,20 +13784,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "c4d1ed37-8e25-4acb-855d-2b1e6e7b554a",
-     "from": "2026-10-01",
+     "uid": "a4863e46-084c-4865-a357-89e50f569b88",
+     "from": "2026-12-01",
      "to": "2027-03-31",
-     "published_at": "2026-09-14T18:45:15.093222+09:00",
-     "path": "data/timetables/tohtetsu__tohtetsu_tajimi/c4d1ed37-8e25-4acb-855d-2b1e6e7b554a.json"
+     "published_at": "2026-12-22T17:56:16.691404+09:00",
+     "path": "data/timetables/tohtetsu__tohtetsu_tajimi/a4863e46-084c-4865-a357-89e50f569b88.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-01",
+     "path": "data/revisions/tohtetsu__tohtetsu_tajimi/2026-12-01__a4863e46.json",
+     "published_at": "2026-12-22T17:56:16.691404+09:00"
+    }
+   ],
    "lead": {
-    "n": 1,
+    "n": 2,
     "late": 0,
     "censored": 0,
     "leads": [
-     17
+     17,
+     -21
     ]
    }
   },

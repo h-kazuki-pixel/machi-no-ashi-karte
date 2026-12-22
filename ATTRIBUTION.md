@@ -32,6 +32,8 @@
 - 神姫観光「LIMON GOLDEN ROUTE」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 庄内交通「庄内交通」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 立山町「立山町営バス」GTFSデータ（CC0 1.0） — https://creativecommons.org/publicdomain/zero/1.0/deed.ja
+- 東濃鉄道「東濃鉄道（東鉄バス）可児営業所管内」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
+- 東濃鉄道「東濃鉄道（東鉄バス）多治見営業所管内」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - 常滑市「コミュニティバスグルーン」GTFSデータ（CC0 1.0） — https://creativecommons.org/publicdomain/zero/1.0/deed.ja
 - とさでん交通株式会社「空港連絡バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
 - とさでん交通株式会社「路線バス」GTFSデータ（CC BY 4.0） — https://creativecommons.org/licenses/by/4.0/deed.ja
