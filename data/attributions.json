@@ -178,6 +178,14 @@
    "text": "奥州市「奥州市コミュニティバス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "owanitown/owanitown-sunekarabus",
+   "operator": "大鰐町",
+   "feed_name": "大鰐町スネカラバス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "大鰐町「大鰐町スネカラバス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "rinkan/hashimoto-rinkandenentoshi",
    "operator": "南海りんかんバス株式会社",
    "feed_name": "南海りんかんバス橋本・林間田園都市エリア",

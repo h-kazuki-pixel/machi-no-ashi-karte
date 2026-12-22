@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-22T09:20:04+09:00",
+ "built_at": "2026-12-22T15:18:15+09:00",
  "prefs": [
   {
    "code": 1,
@@ -4488,6 +4488,13 @@
      "to": "2027-01-31",
      "published_at": "2026-12-16T09:08:45.814966+09:00",
      "path": "data/timetables/keneibus__nagasaki-kenei-bus/a852e8fa-879d-492f-989b-5d1ce3aab1b6.json"
+    },
+    {
+     "uid": "bc6bb83f-6462-45b8-92b3-ca57e14d1baf",
+     "from": "2027-01-09",
+     "to": "2027-01-31",
+     "published_at": "2026-12-22T11:19:53.830711+09:00",
+     "path": "data/timetables/keneibus__nagasaki-kenei-bus/bc6bb83f-6462-45b8-92b3-ca57e14d1baf.json"
     }
    ],
    "revisions": [
@@ -8043,11 +8050,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "8153a73f-2b88-4f6e-8c9d-a43bf6fbd731",
-     "from": "2026-03-17",
+     "uid": "e0b8f8c8-31a9-4d73-8d66-bf89fd218de8",
+     "from": "2026-11-25",
      "to": "2027-03-31",
-     "published_at": "2026-03-17T17:05:32.262396+09:00",
-     "path": "data/timetables/motomiyacity__motomiyashibus/8153a73f-2b88-4f6e-8c9d-a43bf6fbd731.json"
+     "published_at": "2026-12-22T11:27:23.409067+09:00",
+     "path": "data/timetables/motomiyacity__motomiyashibus/e0b8f8c8-31a9-4d73-8d66-bf89fd218de8.json"
     }
    ],
    "revisions": [],
@@ -10760,18 +10767,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "22859b3b-c148-43e0-9783-b1931434d960",
-     "from": "2025-11-20",
-     "to": "2026-12-31",
-     "published_at": "2026-03-18T11:05:40.937836+09:00",
-     "path": "data/timetables/owanitown__owanitown-sunekarabus/22859b3b-c148-43e0-9783-b1931434d960.json"
+     "uid": "bdaa6b35-622e-4ebe-8b28-d4f870727bc0",
+     "from": "2026-12-22",
+     "to": "2027-12-31",
+     "published_at": "2026-12-22T13:49:22.731069+09:00",
+     "path": "data/timetables/owanitown__owanitown-sunekarabus/bdaa6b35-622e-4ebe-8b28-d4f870727bc0.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-22",
+     "path": "data/revisions/owanitown__owanitown-sunekarabus/2026-12-22__bdaa6b35.json",
+     "published_at": "2026-12-22T13:49:22.731069+09:00"
+    }
+   ],
    "lead": {
-    "n": 0,
+    "n": 1,
     "late": 0,
-    "censored": 0
+    "censored": 0,
+    "leads": [
+     0
+    ]
    }
   },
   {

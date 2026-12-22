@@ -10491,3 +10491,6 @@ kuma-bus/kuma-bus,ce5c902f-9993-48df-9ec0-a87bd4a0fffd,2026-12-22T09:17:44+09:00
 kumamoto-toshibus/kumamoto-toshibus,f418d7e6-09c9-4450-8030-a172c63917ad,2026-12-22T09:17:44+09:00,watch,2026-12-22T04:05:50.304256+09:00,2026-12-01,2027-04-07,current,申告なし,CC BY 4.0,same(指紋),,,,
 kumamotodentetsu/kumamotodentetsu-bus,4a64712e-6c64-41c7-96ae-35aec788ffb5,2026-12-22T09:17:44+09:00,watch,2026-12-22T04:05:47.479553+09:00,2026-12-02,2027-04-01,current,申告なし,CC BY 4.0,A,2027-01-09,18,data/revisions/kumamotodentetsu__kumamotodentetsu-bus/2027-01-09__4a64712e.json,
 sankobus/sankobus,13792bc5-8e1c-48f8-9373-0fbf8787487f,2026-12-22T09:17:44+09:00,watch,2026-12-22T04:05:52.732903+09:00,2026-12-04,2027-03-25,current,申告なし,CC BY 4.0,same(指紋),,,,
+owanitown/owanitown-sunekarabus,bdaa6b35-622e-4ebe-8b28-d4f870727bc0,2026-12-22T15:17:42+09:00,watch,2026-12-22T13:49:22.731069+09:00,2026-12-22,2027-12-31,current,時刻表+停留所,CC BY 4.0,A,2026-12-22,0,data/revisions/owanitown__owanitown-sunekarabus/2026-12-22__bdaa6b35.json,
+motomiyacity/motomiyashibus,e0b8f8c8-31a9-4d73-8d66-bf89fd218de8,2026-12-22T15:17:42+09:00,watch,2026-12-22T11:27:23.409067+09:00,2026-11-25,2027-03-31,current,その他,CC BY 4.0,B,,,,
+keneibus/nagasaki-kenei-bus,bc6bb83f-6462-45b8-92b3-ca57e14d1baf,2026-12-22T15:17:42+09:00,watch,2026-12-22T11:19:53.830711+09:00,2027-01-09,2027-01-31,next_2,停留所,CC BY 4.0,C,,,,
