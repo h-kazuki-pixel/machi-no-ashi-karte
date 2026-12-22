@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-22T03:30:29+09:00",
+ "built_at": "2026-12-22T09:20:04+09:00",
  "prefs": [
   {
    "code": 1,
@@ -2665,11 +2665,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "66cedbd5-cd82-4e88-abfb-e904da8ace44",
+     "uid": "432db21a-ff1f-404a-bf2b-1359b09d02ff",
      "from": "2026-04-01",
      "to": "2027-03-31",
-     "published_at": "2026-12-07T15:50:48.768872+09:00",
-     "path": "data/timetables/ichinosekicity__Ichinosekibus/66cedbd5-cd82-4e88-abfb-e904da8ace44.json"
+     "published_at": "2026-12-22T09:17:39.413321+09:00",
+     "path": "data/timetables/ichinosekicity__Ichinosekibus/432db21a-ff1f-404a-bf2b-1359b09d02ff.json"
     }
    ],
    "revisions": [],
@@ -5992,11 +5992,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "100f88a2-e4bd-4183-a9ed-27ff615f2958",
+     "uid": "4a64712e-6c64-41c7-96ae-35aec788ffb5",
      "from": "2026-12-02",
-     "to": "2027-03-20",
-     "published_at": "2026-12-17T04:05:44.928033+09:00",
-     "path": "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/100f88a2-e4bd-4183-a9ed-27ff615f2958.json"
+     "to": "2027-04-01",
+     "published_at": "2026-12-22T04:05:47.479553+09:00",
+     "path": "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/4a64712e-6c64-41c7-96ae-35aec788ffb5.json"
     }
    ],
    "revisions": [
@@ -6004,6 +6004,11 @@
      "change_date": "2026-12-02",
      "path": "data/revisions/kumamotodentetsu__kumamotodentetsu-bus/2026-12-02__c50be81e.json",
      "published_at": "2026-12-02T04:05:44.267896+09:00"
+    },
+    {
+     "change_date": "2027-01-09",
+     "path": "data/revisions/kumamotodentetsu__kumamotodentetsu-bus/2027-01-09__4a64712e.json",
+     "published_at": "2026-12-22T04:05:47.479553+09:00"
     }
    ],
    "daily": true

@@ -29907,19 +29907,6 @@
   "2028-05-30",
   "2026-11-07"
  ],
- "data/timetables/ichinosekicity__Ichinosekibus/66cedbd5-cd82-4e88-abfb-e904da8ace44.json": [
-  105851,
-  223,
-  518,
-  [
-   [
-    "2026-11-07",
-    "2027-03-31"
-   ]
-  ],
-  "2028-05-30",
-  "2026-11-07"
- ],
  "data/timetables/kochi-suzakicity__GTFS-Susakicity_Bus/75e4717f-11a2-4d55-8bf7-fbf977cf5813.json": [
   6975,
   14,
@@ -33781,19 +33768,6 @@
   "2028-06-08",
   "2026-11-16"
  ],
- "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/100f88a2-e4bd-4183-a9ed-27ff615f2958.json": [
-  683061,
-  1634,
-  568,
-  [
-   [
-    "2026-12-02",
-    "2027-03-20"
-   ]
-  ],
-  "2028-06-09",
-  "2026-11-17"
- ],
  "data/timetables/yaotsutown__yaobus/161d18ae-abad-4eb4-85e1-21a3183447ac.json": [
   35584,
   134,
@@ -35198,5 +35172,31 @@
   ],
   "2028-06-13",
   "2026-11-21"
+ ],
+ "data/timetables/ichinosekicity__Ichinosekibus/432db21a-ff1f-404a-bf2b-1359b09d02ff.json": [
+  105851,
+  223,
+  518,
+  [
+   [
+    "2026-11-22",
+    "2027-03-31"
+   ]
+  ],
+  "2028-06-14",
+  "2026-11-22"
+ ],
+ "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/4a64712e-6c64-41c7-96ae-35aec788ffb5.json": [
+  1419986,
+  3490,
+  568,
+  [
+   [
+    "2026-12-02",
+    "2027-04-01"
+   ]
+  ],
+  "2028-06-14",
+  "2026-11-22"
  ]
 }

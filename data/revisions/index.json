@@ -6308,5 +6308,90 @@
    "old_days": 28,
    "new_days": 13
   }
+ },
+ {
+  "feed": "kumamotodentetsu/kumamotodentetsu-bus",
+  "feed_name": "熊本電鉄バス",
+  "operator": "熊本電鉄",
+  "change_date": "2027-01-09",
+  "published_at": "2026-12-22T04:05:47.479553+09:00",
+  "first_seen_at": "2026-12-22T09:17:44+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/kumamotodentetsu__kumamotodentetsu-bus/2027-01-09__4a64712e.json",
+  "old_uid": "8a7bc7f4-de43-4d3d-b2a8-697b31ca09d8",
+  "new_uid": "4a64712e-6c64-41c7-96ae-35aec788ffb5",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/kumamotodentetsu__kumamotodentetsu-bus/2027-01-09__4a64712e.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "石倉",
+      "to": "武蔵ヶ丘四丁目",
+      "day": "mon",
+      "date": "2026-12-28",
+      "cond": "17:59までに着く",
+      "before": {
+       "dep": "17:42",
+       "arr": "17:53",
+       "route": "C7-3：熊本駅前→桜町バスターミナル→水道町→三軒町→清水ヶ丘→麻生田小→楠団地→武蔵ヶ丘車庫前"
+      },
+      "after": {
+       "dep": "17:42",
+       "arr": "17:53",
+       "route": "C7-3：熊本駅前→桜町バスターミナル→水道町→三軒町→清水ヶ丘→麻生田小→楠団地→武蔵ヶ丘車庫前"
+      },
+      "notes": []
+     },
+     {
+      "from": "武蔵塚駅前",
+      "to": "武蔵ヶ丘高速バス停前",
+      "day": "fri",
+      "date": "2027-02-05",
+      "cond": "18:23までに着く",
+      "before": {
+       "dep": "18:07",
+       "arr": "18:15",
+       "route": "南ルート　老人憩の家→黒石団地→すずかけ台→武蔵塚駅→武蔵ヶ丘高速バス停"
+      },
+      "after": {
+       "dep": "18:07",
+       "arr": "18:15",
+       "route": "南ルート　老人憩の家→黒石団地→すずかけ台→武蔵塚駅→武蔵ヶ丘高速バス停"
+      },
+      "notes": []
+     },
+     {
+      "from": "水道町",
+      "to": "市役所前（熊本）",
+      "day": "fri",
+      "date": "2026-12-11",
+      "cond": "22:45よりあとに乗る",
+      "before": {
+       "dep": "22:47",
+       "arr": "22:51",
+       "route": "C9-5：下群→楠団地→清水ヶ丘→三軒町→水道町→桜町バスターミナル"
+      },
+      "after": {
+       "dep": "22:47",
+       "arr": "22:51",
+       "route": "C9-5：下群→楠団地→清水ヶ丘→三軒町→水道町→桜町バスターミナル"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 29,
+   "new_days": 33
+  }
  }
 ]
