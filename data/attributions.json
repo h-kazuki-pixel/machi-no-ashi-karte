@@ -138,6 +138,14 @@
    "text": "三重交通「志摩営業所」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "nakadomaritown/nakadomari-communitybus",
+   "operator": "中泊町",
+   "feed_name": "中泊町コミュニティバス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "中泊町「中泊町コミュニティバス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "naritacity/narita-community-bus",
    "operator": "成田市",
    "feed_name": "成田市コミュニティバス",

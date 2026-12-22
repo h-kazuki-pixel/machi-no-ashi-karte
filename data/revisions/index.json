@@ -6986,5 +6986,590 @@
    "old_days": 24,
    "new_days": 33
   }
+ },
+ {
+  "feed": "nakadomaritown/nakadomari-communitybus",
+  "feed_name": "中泊町コミュニティバス",
+  "operator": "中泊町",
+  "change_date": "2026-12-22",
+  "published_at": "2026-12-22T23:41:35.888987+09:00",
+  "first_seen_at": "2026-12-23T03:17:46+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/nakadomaritown__nakadomari-communitybus/2026-12-22__3e391eb8.json",
+  "old_uid": "481ad98a-f1df-4dea-8e77-119032dfc478",
+  "new_uid": "3e391eb8-1c57-441a-8886-5efea475b514",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/nakadomaritown__nakadomari-communitybus/2026-12-22__3e391eb8.json",
+   "n": 200,
+   "counts": {
+    "small": 32,
+    "same": 81,
+    "better": 35,
+    "cannot": 28,
+    "tiny": 10,
+    "will_be_able": 6,
+    "big": 8
+   },
+   "shares": {
+    "small": 0.16,
+    "same": 0.405,
+    "better": 0.175,
+    "cannot": 0.14,
+    "tiny": 0.05,
+    "will_be_able": 0.03,
+    "big": 0.04
+   },
+   "examples": {
+    "small": [
+     {
+      "from": "富野",
+      "to": "中泊町役場",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "15:36までに着く",
+      "before": {
+       "dep": "13:57",
+       "arr": "14:22",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "13:54",
+       "arr": "14:16",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "八幡団地前",
+      "to": "中里小学校前",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "15:46までに着く",
+      "before": {
+       "dep": "15:32",
+       "arr": "15:45",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "15:26",
+       "arr": "15:38",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "さわやか団地前",
+      "to": "湯らぱーく前",
+      "day": "wed",
+      "date": "2026-12-16",
+      "cond": "14:39までに着く",
+      "before": {
+       "dep": "14:24",
+       "arr": "14:34",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "14:18",
+       "arr": "14:28",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     }
+    ],
+    "same": [
+     {
+      "from": "大沢内東口",
+      "to": "ピュア前",
+      "day": "mon",
+      "date": "2027-01-25",
+      "cond": "15:27までに着く",
+      "before": {
+       "dep": "15:11",
+       "arr": "15:20",
+       "route": "中泊町地域拠点連絡バス"
+      },
+      "after": {
+       "dep": "15:11",
+       "arr": "15:20",
+       "route": "中泊町地域拠点連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "深郷田",
+      "to": "浜町",
+      "day": "thu",
+      "date": "2026-11-19",
+      "cond": "16:07よりあとに乗る",
+      "before": {
+       "dep": "16:07",
+       "arr": "17:19",
+       "route": "中泊町地域拠点連絡バス"
+      },
+      "after": {
+       "dep": "16:07",
+       "arr": "17:19",
+       "route": "中泊町地域拠点連絡バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "尾別",
+      "to": "上薄市",
+      "day": "tue",
+      "date": "2026-12-22",
+      "cond": "16:23よりあとに乗る",
+      "before": {
+       "dep": "16:25",
+       "arr": "16:30",
+       "route": "中泊町地域拠点連絡バス"
+      },
+      "after": {
+       "dep": "16:25",
+       "arr": "16:30",
+       "route": "中泊町地域拠点連絡バス"
+      },
+      "notes": []
+     }
+    ],
+    "better": [
+     {
+      "from": "中里小学校前",
+      "to": "若宮",
+      "day": "fri",
+      "date": "2027-01-08",
+      "cond": "14:31よりあとに乗る",
+      "before": {
+       "dep": "14:41",
+       "arr": "15:19",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "14:35",
+       "arr": "15:13",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "さわやか団地前",
+      "to": "中里小学校前",
+      "day": "thu",
+      "date": "2026-11-19",
+      "cond": "14:41よりあとに乗る",
+      "before": {
+       "dep": "15:38",
+       "arr": "15:45",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "15:31",
+       "arr": "15:38",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "竹田",
+      "to": "宮野沢",
+      "day": "thu",
+      "date": "2027-01-14",
+      "cond": "15:05よりあとに乗る",
+      "before": {
+       "dep": "15:14",
+       "arr": "15:43",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "15:08",
+       "arr": "15:36",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     }
+    ],
+    "cannot": [
+     {
+      "from": "長泥上",
+      "to": "さわやか団地前",
+      "day": "sun",
+      "date": "2026-12-13",
+      "cond": "8:00までに着く",
+      "before": {
+       "dep": "7:21",
+       "arr": "7:59",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "stop_not_served",
+       "route_ends"
+      ]
+     },
+     {
+      "from": "中里小学校前",
+      "to": "八幡団地前",
+      "day": "sat",
+      "date": "2026-12-05",
+      "cond": "14:40よりあとに乗る",
+      "before": {
+       "dep": "14:41",
+       "arr": "14:54",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "stop_not_served",
+       "route_ends"
+      ]
+     },
+     {
+      "from": "長泥下",
+      "to": "若宮",
+      "day": "sun",
+      "date": "2026-12-20",
+      "cond": "11:15よりあとに乗る",
+      "before": {
+       "dep": "11:21",
+       "arr": "11:34",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "stop_not_served",
+       "route_ends"
+      ]
+     }
+    ],
+    "tiny": [
+     {
+      "from": "上芦野",
+      "to": "鶴寿荘前",
+      "day": "thu",
+      "date": "2027-01-14",
+      "cond": "7:26よりあとに乗る",
+      "before": {
+       "dep": "7:30",
+       "arr": "7:48",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "7:28",
+       "arr": "7:44",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "田茂木",
+      "to": "富野",
+      "day": "mon",
+      "date": "2027-01-04",
+      "cond": "7:19よりあとに乗る",
+      "before": {
+       "dep": "7:25",
+       "arr": "7:32",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "7:24",
+       "arr": "7:30",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "富野",
+      "to": "福浦",
+      "day": "tue",
+      "date": "2026-12-15",
+      "cond": "7:23よりあとに乗る",
+      "before": {
+       "dep": "7:32",
+       "arr": "7:49",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "7:30",
+       "arr": "7:45",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "福浦",
+      "to": "湯らぱーく前",
+      "day": "wed",
+      "date": "2027-01-20",
+      "cond": "8:05までに着く",
+      "before": null,
+      "after": {
+       "dep": "7:45",
+       "arr": "8:04",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "さわやか団地前",
+      "to": "宮野沢",
+      "day": "tue",
+      "date": "2027-01-12",
+      "cond": "8:00までに着く",
+      "before": null,
+      "after": {
+       "dep": "7:54",
+       "arr": "7:59",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "さわやか団地前",
+      "to": "宮野沢",
+      "day": "mon",
+      "date": "2026-12-28",
+      "cond": "7:59までに着く",
+      "before": null,
+      "after": {
+       "dep": "7:54",
+       "arr": "7:59",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "中里小学校前",
+      "to": "湯らぱーく前",
+      "day": "wed",
+      "date": "2026-12-09",
+      "cond": "11:56よりあとに乗る",
+      "before": {
+       "dep": "12:00",
+       "arr": "12:03",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "14:25",
+       "arr": "14:28",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "中里小学校前",
+      "to": "体育センター前",
+      "day": "thu",
+      "date": "2026-12-03",
+      "cond": "12:00よりあとに乗る",
+      "before": {
+       "dep": "12:00",
+       "arr": "12:05",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "14:25",
+       "arr": "14:30",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "田茂木北口",
+      "to": "中里小学校前",
+      "day": "wed",
+      "date": "2026-11-25",
+      "cond": "10:03よりあとに乗る",
+      "before": {
+       "dep": "10:03",
+       "arr": "10:46",
+       "route": "武田・中里地区循環バス"
+      },
+      "after": {
+       "dep": "13:47",
+       "arr": "14:25",
+       "route": "武田・中里地区循環バス"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 34,
+   "new_days": 20
+  }
+ },
+ {
+  "feed": "meikobus/meikobus",
+  "feed_name": "明光バス",
+  "operator": "明光バス株式会社",
+  "change_date": "2027-01-08",
+  "published_at": "2026-12-22T23:39:08.390715+09:00",
+  "first_seen_at": "2026-12-23T03:17:46+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/meikobus__meikobus/2027-01-08__1cf19465.json",
+  "old_uid": "8af5b399-00e9-4e8d-b2a6-c2d061393485",
+  "new_uid": "1cf19465-f406-4d10-975f-c7b65363550d",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/meikobus__meikobus/2027-01-08__1cf19465.json",
+   "n": 200,
+   "counts": {
+    "same": 191,
+    "no_compare": 8,
+    "small": 1
+   },
+   "shares": {
+    "same": 0.955,
+    "no_compare": 0.04,
+    "small": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "袋",
+      "to": "椿温泉",
+      "day": "sat",
+      "date": "2026-12-12",
+      "cond": "17:00までに着く",
+      "before": {
+       "dep": "16:48",
+       "arr": "16:57",
+       "route": "63 白浜日置線"
+      },
+      "after": {
+       "dep": "16:48",
+       "arr": "16:57",
+       "route": "63 白浜日置線"
+      },
+      "notes": []
+     },
+     {
+      "from": "白浜バスセンター",
+      "to": "藤島",
+      "day": "fri",
+      "date": "2027-01-15",
+      "cond": "9:33までに着く",
+      "before": {
+       "dep": "9:24",
+       "arr": "9:31",
+       "route": "11 白浜田辺線"
+      },
+      "after": {
+       "dep": "9:24",
+       "arr": "9:31",
+       "route": "11 白浜田辺線"
+      },
+      "notes": []
+     },
+     {
+      "from": "アドベンチャーワールド",
+      "to": "白浜駅",
+      "day": "mon",
+      "date": "2027-01-04",
+      "cond": "12:00よりあとに乗る",
+      "before": {
+       "dep": "12:00",
+       "arr": "12:11",
+       "route": "101 白浜町内循環線"
+      },
+      "after": {
+       "dep": "12:00",
+       "arr": "12:11",
+       "route": "101 白浜町内循環線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "no_compare": [
+     {
+      "from": "とれとれ市場前",
+      "to": "白浜駅",
+      "day": "tue",
+      "date": "2027-01-12",
+      "cond": "8:28までに着く",
+      "before": null,
+      "after": {
+       "dep": "8:17",
+       "arr": "8:22",
+       "route": "11 白浜田辺線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "とれとれ市場前",
+      "to": "旭ヶ丘",
+      "day": "tue",
+      "date": "2027-02-09",
+      "cond": "11:45までに着く",
+      "before": null,
+      "after": {
+       "dep": "11:28",
+       "arr": "11:35",
+       "route": "12 白浜田辺線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "藤島",
+      "to": "のんびれっじ",
+      "day": "tue",
+      "date": "2027-01-12",
+      "cond": "13:51よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "13:51",
+       "arr": "14:07",
+       "route": "12 白浜田辺線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "small": [
+     {
+      "from": "南紀白浜空港",
+      "to": "とれとれ市場前",
+      "day": "wed",
+      "date": "2026-12-09",
+      "cond": "17:42よりあとに乗る",
+      "before": {
+       "dep": "17:50",
+       "arr": "18:13",
+       "route": "熊野白浜リゾート空港連絡バス"
+      },
+      "after": {
+       "dep": "18:04",
+       "arr": "18:27",
+       "route": "11 白浜田辺線"
+      },
+      "notes": [
+       "split",
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 22,
+   "new_days": 23
+  }
  }
 ]

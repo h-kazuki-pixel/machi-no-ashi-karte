@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-22T21:18:19+09:00",
+ "built_at": "2026-12-23T03:30:53+09:00",
  "prefs": [
   {
    "code": 1,
@@ -6996,11 +6996,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "8af5b399-00e9-4e8d-b2a6-c2d061393485.r69aefafd",
-     "from": "2026-12-01",
+     "uid": "1cf19465-f406-4d10-975f-c7b65363550d",
+     "from": "2026-12-22",
      "to": "2027-12-31",
-     "published_at": "2026-11-15T22:48:45.069826+09:00",
-     "path": "data/timetables/meikobus__meikobus/8af5b399-00e9-4e8d-b2a6-c2d061393485.r69aefafd.json"
+     "published_at": "2026-12-22T23:39:08.390715+09:00",
+     "path": "data/timetables/meikobus__meikobus/1cf19465-f406-4d10-975f-c7b65363550d.json"
     }
    ],
    "revisions": [
@@ -7008,13 +7008,18 @@
      "change_date": "2026-12-05",
      "path": "data/revisions/meikobus__meikobus/2026-12-05__8af5b399.json",
      "published_at": "2026-11-15T22:48:45.069826+09:00"
+    },
+    {
+     "change_date": "2027-01-08",
+     "path": "data/revisions/meikobus__meikobus/2027-01-08__1cf19465.json",
+     "published_at": "2026-12-22T23:39:08.390715+09:00"
     }
    ],
    "lead": {
-    "n": 10,
+    "n": 11,
     "late": 0,
     "censored": 10,
-    "median": 15,
+    "median": 17,
     "earliest": 32,
     "latest": -21
    }
@@ -8813,18 +8818,27 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "481ad98a-f1df-4dea-8e77-119032dfc478",
-     "from": "2026-01-08",
-     "to": "2026-12-31",
-     "published_at": "2026-03-26T23:20:16.224416+09:00",
-     "path": "data/timetables/nakadomaritown__nakadomari-communitybus/481ad98a-f1df-4dea-8e77-119032dfc478.json"
+     "uid": "3e391eb8-1c57-441a-8886-5efea475b514",
+     "from": "2026-12-22",
+     "to": "2027-03-31",
+     "published_at": "2026-12-22T23:41:35.888987+09:00",
+     "path": "data/timetables/nakadomaritown__nakadomari-communitybus/3e391eb8-1c57-441a-8886-5efea475b514.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2026-12-22",
+     "path": "data/revisions/nakadomaritown__nakadomari-communitybus/2026-12-22__3e391eb8.json",
+     "published_at": "2026-12-22T23:41:35.888987+09:00"
+    }
+   ],
    "lead": {
-    "n": 0,
+    "n": 1,
     "late": 0,
-    "censored": 0
+    "censored": 0,
+    "leads": [
+     0
+    ]
    }
   },
   {
@@ -16162,7 +16176,6 @@
   }
  ],
  "holidays": {
-  "2026-09-23": "秋分の日",
   "2026-10-12": "スポーツの日",
   "2026-11-03": "文化の日",
   "2026-11-23": "勤労感謝の日",
