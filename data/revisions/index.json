@@ -7571,5 +7571,149 @@
    "old_days": 22,
    "new_days": 23
   }
+ },
+ {
+  "feed": "mie-kotsu/sancoshima",
+  "feed_name": "志摩営業所",
+  "operator": "三重交通",
+  "change_date": "2027-01-05",
+  "published_at": "2026-12-23T04:05:38.302927+09:00",
+  "first_seen_at": "2026-12-23T09:17:49+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/mie-kotsu__sancoshima/2027-01-05__5827acb7.json",
+  "old_uid": "bc58b274-21b0-4a35-baaa-5993ce0b79ed",
+  "new_uid": "5827acb7-95ae-4b8a-9bff-505e241eed65",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/mie-kotsu__sancoshima/2027-01-05__5827acb7.json",
+   "n": 200,
+   "counts": {
+    "same": 197,
+    "cannot": 2,
+    "no_route": 1
+   },
+   "shares": {
+    "same": 0.985,
+    "cannot": 0.01,
+    "no_route": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "神津佐農協前",
+      "to": "夏草",
+      "day": "sat",
+      "date": "2026-12-26",
+      "cond": "11:55までに着く",
+      "before": {
+       "dep": "11:40",
+       "arr": "11:47",
+       "route": "五ヶ所線"
+      },
+      "after": {
+       "dep": "11:40",
+       "arr": "11:47",
+       "route": "五ヶ所線"
+      },
+      "notes": []
+     },
+     {
+      "from": "鵜方駅前",
+      "to": "ホテル志摩スペイン村",
+      "day": "tue",
+      "date": "2027-01-12",
+      "cond": "16:40までに着く",
+      "before": {
+       "dep": "16:30",
+       "arr": "16:39",
+       "route": "志摩スペイン村線"
+      },
+      "after": {
+       "dep": "16:30",
+       "arr": "16:39",
+       "route": "志摩スペイン村線"
+      },
+      "notes": []
+     },
+     {
+      "from": "前田古市口",
+      "to": "伊勢市駅前",
+      "day": "sun",
+      "date": "2026-12-13",
+      "cond": "15:21よりあとに乗る",
+      "before": {
+       "dep": "15:31",
+       "arr": "15:42",
+       "route": "宿浦線"
+      },
+      "after": {
+       "dep": "15:31",
+       "arr": "15:42",
+       "route": "宿浦線"
+      },
+      "notes": []
+     }
+    ],
+    "cannot": [
+     {
+      "from": "志摩観光ホテルザクラシック",
+      "to": "志摩観光ホテルベイスイート",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "16:50までに着く",
+      "before": {
+       "dep": "16:47",
+       "arr": "16:50",
+       "route": "パールシャトル線"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "stop_not_served",
+       "route_ends",
+       "split"
+      ]
+     },
+     {
+      "from": "川辺",
+      "to": "内宮前",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "10:02までに着く",
+      "before": {
+       "dep": "9:21",
+       "arr": "9:54",
+       "route": "パールシャトル線"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "route_ends",
+       "split"
+      ]
+     }
+    ],
+    "no_route": [
+     {
+      "from": "志摩観光ホテルザクラシック",
+      "to": "内宮前",
+      "day": "sun",
+      "date": "2026-12-20",
+      "cond": "10:00までに着く",
+      "before": null,
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "stop_not_served",
+       "split"
+      ]
+     }
+    ]
+   },
+   "old_days": 28,
+   "new_days": 34
+  }
  }
 ]

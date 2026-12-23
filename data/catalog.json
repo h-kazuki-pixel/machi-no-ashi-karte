@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-23T03:30:53+09:00",
+ "built_at": "2026-12-23T09:19:50+09:00",
  "prefs": [
   {
    "code": 1,
@@ -327,11 +327,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "a9e5fbfb-bc63-4e0f-8909-f6be159eb9f5",
-     "from": "2026-10-01",
-     "to": "2027-03-31",
-     "published_at": "2026-09-04T11:13:20.552933+09:00",
-     "path": "data/timetables/akicity__GTFS-Akicity_Bus/a9e5fbfb-bc63-4e0f-8909-f6be159eb9f5.json"
+     "uid": "fc1c9cff-52f3-47fa-87ab-266a7117871b",
+     "from": "2026-12-01",
+     "to": "2027-09-30",
+     "published_at": "2026-12-23T04:05:37.370820+09:00",
+     "path": "data/timetables/akicity__GTFS-Akicity_Bus/fc1c9cff-52f3-47fa-87ab-266a7117871b.json"
     }
    ],
    "revisions": [],
@@ -2090,11 +2090,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "95c8a10f-b13f-4549-a700-ae3a439e4e57",
-     "from": "2026-10-01",
+     "uid": "b73be762-9bcb-4b74-8bf6-4513bed61345",
+     "from": "2026-12-01",
      "to": "2027-03-31",
-     "published_at": "2026-10-19T14:09:15.234864+09:00",
-     "path": "data/timetables/hidakavillage__GTFS-Hidakavill_Bus/95c8a10f-b13f-4549-a700-ae3a439e4e57.json"
+     "published_at": "2026-12-23T04:05:52.316283+09:00",
+     "path": "data/timetables/hidakavillage__GTFS-Hidakavill_Bus/b73be762-9bcb-4b74-8bf6-4513bed61345.json"
     }
    ],
    "revisions": [],
@@ -3767,11 +3767,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "48f9f5e3-d868-4843-8869-9a049e8f390c",
-     "from": "2026-10-01",
+     "uid": "b99a362a-6a08-4f33-88be-ebf9835f856b",
+     "from": "2026-12-01",
      "to": "2027-10-01",
-     "published_at": "2026-09-01T12:52:39.601058+09:00",
-     "path": "data/timetables/kamicity__GTFS-Kamicity_Bus/48f9f5e3-d868-4843-8869-9a049e8f390c.json"
+     "published_at": "2026-12-23T04:05:49.794383+09:00",
+     "path": "data/timetables/kamicity__GTFS-Kamicity_Bus/b99a362a-6a08-4f33-88be-ebf9835f856b.json"
     }
    ],
    "revisions": [],
@@ -3794,11 +3794,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "740b3c08-06e6-4421-9c14-3ded6e053d1a",
-     "from": "2026-10-01",
+     "uid": "81427661-7bb3-467d-bb48-69d649c9db78",
+     "from": "2026-12-01",
      "to": "2027-10-01",
-     "published_at": "2026-08-10T16:45:17.787995+09:00",
-     "path": "data/timetables/kamicity__GTFS-Kamicity_Demandbus/740b3c08-06e6-4421-9c14-3ded6e053d1a.json"
+     "published_at": "2026-12-23T04:05:51.061394+09:00",
+     "path": "data/timetables/kamicity__GTFS-Kamicity_Demandbus/81427661-7bb3-467d-bb48-69d649c9db78.json"
     }
    ],
    "revisions": [],
@@ -5267,11 +5267,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "61890faf-344d-4364-b32e-ec5ed0df875d",
-     "from": "2026-11-01",
+     "uid": "064dbcf9-df74-488f-a136-c4b09d529a38",
+     "from": "2026-12-01",
      "to": "2027-10-01",
-     "published_at": "2026-11-20T14:08:58.791110+09:00",
-     "path": "data/timetables/kochi-konancity__GTFS-Konancity_Bus/61890faf-344d-4364-b32e-ec5ed0df875d.json"
+     "published_at": "2026-12-23T04:05:50.824164+09:00",
+     "path": "data/timetables/kochi-konancity__GTFS-Konancity_Bus/064dbcf9-df74-488f-a136-c4b09d529a38.json"
     }
    ],
    "revisions": [],
@@ -5939,11 +5939,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "441544b6-0f79-4f62-82b4-d480ee04b712",
+     "uid": "7b6ffbdf-0697-4977-ae70-3224e9b8e6e6",
      "from": "2026-12-01",
      "to": "2027-04-07",
-     "published_at": "2026-12-15T04:05:51.325594+09:00",
-     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/441544b6-0f79-4f62-82b4-d480ee04b712.json"
+     "published_at": "2026-12-23T04:05:51.427317+09:00",
+     "path": "data/timetables/kumamoto-toshibus__kumamoto-toshibus/7b6ffbdf-0697-4977-ae70-3224e9b8e6e6.json"
     },
     {
      "uid": "37495c16-d2bf-4a07-92f4-8fe88bf634f2",
@@ -7104,11 +7104,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "aeb12fdd-ca68-42c0-8eb2-8ac7c3e18319",
+     "uid": "554617f6-1527-4e9d-af20-08c2773db092",
      "from": "2026-04-01",
-     "to": "2027-03-20",
-     "published_at": "2026-12-18T04:05:47.090692+09:00",
-     "path": "data/timetables/mie-kotsu__sancoinanki/aeb12fdd-ca68-42c0-8eb2-8ac7c3e18319.json"
+     "to": "2027-03-25",
+     "published_at": "2026-12-23T04:05:52.268985+09:00",
+     "path": "data/timetables/mie-kotsu__sancoinanki/554617f6-1527-4e9d-af20-08c2773db092.json"
     }
    ],
    "revisions": [],
@@ -7184,11 +7184,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "7cb317df-f5bc-407d-afa3-905343cd64d2",
+     "uid": "5827acb7-95ae-4b8a-9bff-505e241eed65",
      "from": "2026-12-14",
-     "to": "2027-03-20",
-     "published_at": "2026-12-18T04:05:39.549150+09:00",
-     "path": "data/timetables/mie-kotsu__sancoshima/7cb317df-f5bc-407d-afa3-905343cd64d2.json"
+     "to": "2027-04-04",
+     "published_at": "2026-12-23T04:05:38.302927+09:00",
+     "path": "data/timetables/mie-kotsu__sancoshima/5827acb7-95ae-4b8a-9bff-505e241eed65.json"
     }
    ],
    "revisions": [
@@ -7196,6 +7196,11 @@
      "change_date": "2026-12-14",
      "path": "data/revisions/mie-kotsu__sancoshima/2026-12-14__22b1ec5d.json",
      "published_at": "2026-12-12T04:05:44.649270+09:00"
+    },
+    {
+     "change_date": "2027-01-05",
+     "path": "data/revisions/mie-kotsu__sancoshima/2027-01-05__5827acb7.json",
+     "published_at": "2026-12-23T04:05:38.302927+09:00"
     }
    ],
    "daily": true
@@ -10066,11 +10071,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "23030538-119c-4034-9fd4-0b795a5c5a0c",
-     "from": "2026-12-01",
+     "uid": "7aa1d694-fd92-4c99-8c54-b389fa0b437b",
+     "from": "2026-12-21",
      "to": "2027-03-25",
-     "published_at": "2026-11-30T09:02:03.714893+09:00",
-     "path": "data/timetables/niyodogawatown__GTFS-Niyodogawatown_Townsbus/23030538-119c-4034-9fd4-0b795a5c5a0c.json"
+     "published_at": "2026-12-23T04:05:51.062336+09:00",
+     "path": "data/timetables/niyodogawatown__GTFS-Niyodogawatown_Townsbus/7aa1d694-fd92-4c99-8c54-b389fa0b437b.json"
     }
    ],
    "revisions": [],
@@ -12921,11 +12926,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "b8f159d6-0771-4022-8837-f3c0058867d9",
-     "from": "2026-08-01",
-     "to": "2027-08-10",
-     "published_at": "2026-07-27T09:19:44.146604+09:00",
-     "path": "data/timetables/sukumocity__GTFS-Sukumocity_Ferry/b8f159d6-0771-4022-8837-f3c0058867d9.json"
+     "uid": "16133f3a-14b6-4dca-9cab-db5cd6cb5203",
+     "from": "2026-08-10",
+     "to": "2027-08-11",
+     "published_at": "2026-12-23T04:05:47.566126+09:00",
+     "path": "data/timetables/sukumocity__GTFS-Sukumocity_Ferry/16133f3a-14b6-4dca-9cab-db5cd6cb5203.json"
     }
    ],
    "revisions": [],
@@ -12948,11 +12953,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "cf580063-c4a9-408f-b8b6-b3084bb9929b",
-     "from": "2026-10-01",
+     "uid": "36698dc6-2755-4580-b538-12b7b44d5c28",
+     "from": "2026-12-01",
      "to": "2027-04-10",
-     "published_at": "2026-10-08T16:10:22.788563+09:00",
-     "path": "data/timetables/sukumocity__GTFS-Sukumocity_Hanabus/cf580063-c4a9-408f-b8b6-b3084bb9929b.json"
+     "published_at": "2026-12-23T04:05:47.387595+09:00",
+     "path": "data/timetables/sukumocity__GTFS-Sukumocity_Hanabus/36698dc6-2755-4580-b538-12b7b44d5c28.json"
     }
    ],
    "revisions": [],
@@ -12975,11 +12980,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "ba08004b-aa70-4250-9d8d-f9f8e2bafba7",
-     "from": "2026-04-01",
+     "uid": "1330ae53-6103-4f71-a94a-dcfb6817afbb",
+     "from": "2026-12-01",
      "to": "2027-04-30",
-     "published_at": "2026-03-28T20:23:06.663211+09:00",
-     "path": "data/timetables/sukumocity__GTFS-Sukumocity_Yururinbus/ba08004b-aa70-4250-9d8d-f9f8e2bafba7.json"
+     "published_at": "2026-12-23T04:05:48.639787+09:00",
+     "path": "data/timetables/sukumocity__GTFS-Sukumocity_Yururinbus/1330ae53-6103-4f71-a94a-dcfb6817afbb.json"
     }
    ],
    "revisions": [],
