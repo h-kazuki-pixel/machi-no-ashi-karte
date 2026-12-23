@@ -7715,5 +7715,292 @@
    "old_days": 28,
    "new_days": 34
   }
+ },
+ {
+  "feed": "ohkuravillage/OhkuraVillage",
+  "feed_name": "大蔵村営バス",
+  "operator": "大蔵村",
+  "change_date": "2027-01-04",
+  "published_at": "2026-12-23T12:01:28.567117+09:00",
+  "first_seen_at": "2026-12-23T15:17:56+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/ohkuravillage__OhkuraVillage/2027-01-04__d6fccff4.json",
+  "old_uid": "0d429e46-0bd9-462f-a79b-6c3a5453eb45",
+  "new_uid": "d6fccff4-2378-43e2-9ab8-8c8c5659e20c",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/ohkuravillage__OhkuraVillage/2027-01-04__d6fccff4.json",
+   "n": 200,
+   "counts": {
+    "same": 59,
+    "tiny": 130,
+    "cannot": 1,
+    "will_be_able": 3,
+    "big": 6,
+    "better": 1
+   },
+   "shares": {
+    "same": 0.295,
+    "tiny": 0.65,
+    "cannot": 0.005,
+    "will_be_able": 0.015,
+    "big": 0.03,
+    "better": 0.005
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "福田寺前",
+      "to": "新庄苗圃前",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "10:41までに着く",
+      "before": {
+       "dep": "10:27",
+       "arr": "10:32",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "10:27",
+       "arr": "10:32",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     },
+     {
+      "from": "福宮",
+      "to": "新庄苗圃前",
+      "day": "sun",
+      "date": "2027-01-10",
+      "cond": "15:52よりあとに乗る",
+      "before": {
+       "dep": "16:00",
+       "arr": "16:02",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "16:00",
+       "arr": "16:02",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     },
+     {
+      "from": "中野",
+      "to": "保育所前",
+      "day": "thu",
+      "date": "2027-01-21",
+      "cond": "14:31よりあとに乗る",
+      "before": {
+       "dep": "14:34",
+       "arr": "14:45",
+       "route": "土合滝の沢線（循環線）"
+      },
+      "after": {
+       "dep": "14:34",
+       "arr": "14:45",
+       "route": "土合滝の沢線（循環線）"
+      },
+      "notes": []
+     }
+    ],
+    "tiny": [
+     {
+      "from": "温泉口",
+      "to": "本合海局前",
+      "day": "sun",
+      "date": "2027-01-17",
+      "cond": "8:40までに着く",
+      "before": {
+       "dep": "8:01",
+       "arr": "8:36",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "8:01",
+       "arr": "8:38",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     },
+     {
+      "from": "本合海局前",
+      "to": "比良入口",
+      "day": "sun",
+      "date": "2026-12-13",
+      "cond": "18:19よりあとに乗る",
+      "before": {
+       "dep": "18:24",
+       "arr": "18:33",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "18:24",
+       "arr": "18:35",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     },
+     {
+      "from": "長坂",
+      "to": "清水",
+      "day": "fri",
+      "date": "2026-12-25",
+      "cond": "9:06までに着く",
+      "before": {
+       "dep": "8:51",
+       "arr": "9:00",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "8:51",
+       "arr": "9:02",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     }
+    ],
+    "cannot": [
+     {
+      "from": "病院前",
+      "to": "上熊高",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "7:51までに着く",
+      "before": {
+       "dep": "7:33",
+       "arr": "7:51",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": null,
+      "notes": []
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "大蔵村役場",
+      "to": "本合海寺前",
+      "day": "wed",
+      "date": "2027-01-27",
+      "cond": "7:12よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "7:12",
+       "arr": "7:17",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     },
+     {
+      "from": "大蔵村役場",
+      "to": "第二停留所",
+      "day": "wed",
+      "date": "2027-02-03",
+      "cond": "9:41までに着く",
+      "before": null,
+      "after": {
+       "dep": "9:00",
+       "arr": "9:32",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     },
+     {
+      "from": "第一停留所",
+      "to": "大蔵村役場",
+      "day": "sun",
+      "date": "2027-01-10",
+      "cond": "15:54よりあとに乗る",
+      "before": null,
+      "after": {
+       "dep": "16:01",
+       "arr": "16:32",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "比良入口",
+      "to": "松本",
+      "day": "tue",
+      "date": "2026-12-15",
+      "cond": "14:47までに着く",
+      "before": {
+       "dep": "14:27",
+       "arr": "14:46",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "12:27",
+       "arr": "12:48",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     },
+     {
+      "from": "合海",
+      "to": "福田",
+      "day": "thu",
+      "date": "2026-12-17",
+      "cond": "10:35までに着く",
+      "before": {
+       "dep": "10:21",
+       "arr": "10:34",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "9:06",
+       "arr": "9:21",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     },
+     {
+      "from": "松枝",
+      "to": "温泉口",
+      "day": "thu",
+      "date": "2026-12-03",
+      "cond": "19:00までに着く",
+      "before": {
+       "dep": "18:13",
+       "arr": "18:59",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "15:53",
+       "arr": "16:41",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     }
+    ],
+    "better": [
+     {
+      "from": "上竹野",
+      "to": "升玉",
+      "day": "tue",
+      "date": "2027-01-26",
+      "cond": "11:56よりあとに乗る",
+      "before": {
+       "dep": "14:15",
+       "arr": "14:22",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "after": {
+       "dep": "11:57",
+       "arr": "12:04",
+       "route": "肘折ゆけむりライン 肘折温泉―新庄線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 29,
+   "new_days": 34
+  }
  }
 ]

@@ -170,6 +170,14 @@
    "text": "西尾市「名鉄東部交通バス」GTFSデータ（CC0 1.0）"
   },
   {
+   "feed": "ohkuravillage/OhkuraVillage",
+   "operator": "大蔵村",
+   "feed_name": "大蔵村営バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "大蔵村「大蔵村営バス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "omachicity/omachiraicholiner",
    "operator": "大町市",
    "feed_name": "特急バス「雷鳥ライナー」",

@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-23T09:19:50+09:00",
+ "built_at": "2026-12-23T15:18:30+09:00",
  "prefs": [
   {
    "code": 1,
@@ -10416,13 +10416,29 @@
      "to": "2028-01-01",
      "published_at": "2026-09-15T14:17:11.527825+09:00",
      "path": "data/timetables/ohkuravillage__OhkuraVillage/0d429e46-0bd9-462f-a79b-6c3a5453eb45.json"
+    },
+    {
+     "uid": "d6fccff4-2378-43e2-9ab8-8c8c5659e20c",
+     "from": "2027-01-04",
+     "to": "2028-01-03",
+     "published_at": "2026-12-23T12:01:28.567117+09:00",
+     "path": "data/timetables/ohkuravillage__OhkuraVillage/d6fccff4-2378-43e2-9ab8-8c8c5659e20c.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-04",
+     "path": "data/revisions/ohkuravillage__OhkuraVillage/2027-01-04__d6fccff4.json",
+     "published_at": "2026-12-23T12:01:28.567117+09:00"
+    }
+   ],
    "lead": {
-    "n": 0,
+    "n": 1,
     "late": 0,
-    "censored": 0
+    "censored": 0,
+    "leads": [
+     12
+    ]
    }
   },
   {
