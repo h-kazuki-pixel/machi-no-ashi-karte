@@ -8002,5 +8002,181 @@
    "old_days": 29,
    "new_days": 34
   }
+ },
+ {
+  "feed": "chitetsu/chitetsubus",
+  "feed_name": "富山地方鉄道バス",
+  "operator": "富山地方鉄道",
+  "change_date": "2026-12-26",
+  "published_at": "2026-12-23T18:02:28.436546+09:00",
+  "first_seen_at": "2026-12-23T21:17:44+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "path": "data/revisions/chitetsu__chitetsubus/2026-12-26__a17ba636.json",
+  "old_uid": "9bd95860-00c5-447c-bec9-c5a542006021",
+  "new_uid": "a17ba636-319b-43ed-9364-0368326c1029",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/chitetsu__chitetsubus/2026-12-26__a17ba636.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "浜黒崎キャンプ場",
+      "to": "日方江",
+      "day": "thu",
+      "date": "2026-11-26",
+      "cond": "7:38までに着く",
+      "before": {
+       "dep": "7:25",
+       "arr": "7:28",
+       "route": "富山港線フィーダーバス"
+      },
+      "after": {
+       "dep": "7:25",
+       "arr": "7:28",
+       "route": "富山港線フィーダーバス"
+      },
+      "notes": []
+     },
+     {
+      "from": "西富山",
+      "to": "富山球場前",
+      "day": "wed",
+      "date": "2027-01-13",
+      "cond": "11:46までに着く",
+      "before": {
+       "dep": "11:32",
+       "arr": "11:36",
+       "route": "富大附病院・朝日循環線"
+      },
+      "after": {
+       "dep": "11:32",
+       "arr": "11:36",
+       "route": "富大附病院・朝日循環線"
+      },
+      "notes": []
+     },
+     {
+      "from": "手崎",
+      "to": "赤井口",
+      "day": "tue",
+      "date": "2026-12-01",
+      "cond": "14:49よりあとに乗る",
+      "before": {
+       "dep": "14:57",
+       "arr": "15:06",
+       "route": "高岡・新湊線"
+      },
+      "after": {
+       "dep": "14:57",
+       "arr": "15:06",
+       "route": "高岡・新湊線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 34,
+   "new_days": 28
+  }
+ },
+ {
+  "feed": "naganocity/noriai",
+  "feed_name": "乗合タクシー（RT非対応）",
+  "operator": "長野市",
+  "change_date": "2027-01-04",
+  "published_at": "2026-12-23T19:16:14.782793+09:00",
+  "first_seen_at": "2026-12-23T21:17:44+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/naganocity__noriai/2027-01-04__631f6193.json",
+  "old_uid": "ea37c6fb-f2e7-48fb-a31b-3814c7a18f5c",
+  "new_uid": "631f6193-0243-4006-a4df-742f2edbd997",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/naganocity__noriai/2027-01-04__631f6193.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "御幣川",
+      "to": "庄ノ宮",
+      "day": "fri",
+      "date": "2026-12-11",
+      "cond": "8:59までに着く",
+      "before": {
+       "dep": "8:40",
+       "arr": "8:52",
+       "route": "乗合タクシー横田塩崎線"
+      },
+      "after": {
+       "dep": "8:40",
+       "arr": "8:52",
+       "route": "乗合タクシー横田塩崎線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "津野公会堂",
+      "to": "善導寺前",
+      "day": "tue",
+      "date": "2027-01-05",
+      "cond": "7:59までに着く",
+      "before": {
+       "dep": "7:52",
+       "arr": "7:57",
+       "route": "乗合タクシー長沼線"
+      },
+      "after": {
+       "dep": "7:52",
+       "arr": "7:57",
+       "route": "乗合タクシー長沼線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "東部保健センター",
+      "to": "柳原駅",
+      "day": "wed",
+      "date": "2026-12-02",
+      "cond": "18:04よりあとに乗る",
+      "before": {
+       "dep": "18:10",
+       "arr": "18:14",
+       "route": "乗合タクシー長沼線"
+      },
+      "after": {
+       "dep": "18:10",
+       "arr": "18:14",
+       "route": "乗合タクシー長沼線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 16,
+   "new_days": 24
+  }
  }
 ]

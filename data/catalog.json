@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-23T15:18:30+09:00",
+ "built_at": "2026-12-23T21:18:37+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1079,11 +1079,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "9bd95860-00c5-447c-bec9-c5a542006021",
-     "from": "2026-12-03",
-     "to": "2027-12-02",
-     "published_at": "2026-12-03T21:00:39.356954+09:00",
-     "path": "data/timetables/chitetsu__chitetsubus/9bd95860-00c5-447c-bec9-c5a542006021.json"
+     "uid": "a17ba636-319b-43ed-9364-0368326c1029",
+     "from": "2026-12-23",
+     "to": "2027-12-22",
+     "published_at": "2026-12-23T18:02:28.436546+09:00",
+     "path": "data/timetables/chitetsu__chitetsubus/a17ba636-319b-43ed-9364-0368326c1029.json"
     }
    ],
    "revisions": [
@@ -1091,13 +1091,18 @@
      "change_date": "2026-12-05",
      "path": "data/revisions/chitetsu__chitetsubus/2026-12-05__9bd95860.json",
      "published_at": "2026-12-03T21:00:39.356954+09:00"
+    },
+    {
+     "change_date": "2026-12-26",
+     "path": "data/revisions/chitetsu__chitetsubus/2026-12-26__a17ba636.json",
+     "published_at": "2026-12-23T18:02:28.436546+09:00"
     }
    ],
    "lead": {
-    "n": 10,
+    "n": 11,
     "late": 1,
     "censored": 0,
-    "median": -1,
+    "median": 0,
     "earliest": 11,
     "latest": -20
    }
@@ -8698,13 +8703,26 @@
      "to": "2027-03-31",
      "published_at": "2026-09-30T17:17:44.903544+09:00",
      "path": "data/timetables/naganocity__noriai/ea37c6fb-f2e7-48fb-a31b-3814c7a18f5c.json"
+    },
+    {
+     "uid": "631f6193-0243-4006-a4df-742f2edbd997",
+     "from": "2027-01-01",
+     "to": "2028-03-31",
+     "published_at": "2026-12-23T19:16:14.782793+09:00",
+     "path": "data/timetables/naganocity__noriai/631f6193-0243-4006-a4df-742f2edbd997.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-04",
+     "path": "data/revisions/naganocity__noriai/2027-01-04__631f6193.json",
+     "published_at": "2026-12-23T19:16:14.782793+09:00"
+    }
+   ],
    "lead": {
     "n": 0,
     "late": 0,
-    "censored": 0
+    "censored": 1
    }
   },
   {

@@ -2317,10 +2317,10 @@
   "feed_pref_id": 16,
   "feed_license": "CC0 1.0",
   "feed_license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
-  "last_updated_at": "2026-12-03",
-  "last_published_at": "2026-12-03",
-  "latest_feed_start_date": "2026-12-03",
-  "latest_feed_end_date": "2027-12-02",
+  "last_updated_at": "2026-12-23",
+  "last_published_at": "2026-12-23",
+  "latest_feed_start_date": "2026-12-23",
+  "latest_feed_end_date": "2027-12-22",
   "feed_is_discontinued": false
  },
  "imizucity/imizushi": {
@@ -3465,10 +3465,10 @@
   "feed_pref_id": 20,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-09-30",
-  "last_published_at": "2026-09-30",
-  "latest_feed_start_date": "2026-09-30",
-  "latest_feed_end_date": "2027-03-31",
+  "last_updated_at": "2026-12-23",
+  "last_published_at": "2026-12-23",
+  "latest_feed_start_date": "2027-01-01",
+  "latest_feed_end_date": "2028-03-31",
   "feed_is_discontinued": false
  },
  "nagisotown/communitybus": {
