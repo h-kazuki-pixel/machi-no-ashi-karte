@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-24T09:23:40+09:00",
+ "built_at": "2026-12-24T15:14:28+09:00",
  "prefs": [
   {
    "code": 1,
@@ -6145,6 +6145,13 @@
      "to": "2027-01-12",
      "published_at": "2026-01-21T16:20:41.230003+09:00",
      "path": "data/timetables/kunitachicity__aoyagikko/973bcd3a-3155-4f2b-83ac-e9f64c30d859.json"
+    },
+    {
+     "uid": "df8c8b0d-991e-4c49-8796-769264ee1f12",
+     "from": "2027-01-13",
+     "to": "2028-01-12",
+     "published_at": "2026-12-24T13:43:44.680477+09:00",
+     "path": "data/timetables/kunitachicity__aoyagikko/df8c8b0d-991e-4c49-8796-769264ee1f12.json"
     }
    ],
    "revisions": [],
@@ -13114,11 +13121,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "5d46fe55-7f62-4865-879a-ecaa26eb42ed",
-     "from": "2026-11-09",
+     "uid": "03dc3229-bbb9-4be4-abf6-0fbd5b70a569",
+     "from": "2026-12-22",
      "to": "2027-04-30",
-     "published_at": "2026-11-09T17:15:47.598449+09:00",
-     "path": "data/timetables/suzakicity__suzakashiminbus/5d46fe55-7f62-4865-879a-ecaa26eb42ed.json"
+     "published_at": "2026-12-24T11:59:19.107239+09:00",
+     "path": "data/timetables/suzakicity__suzakashiminbus/03dc3229-bbb9-4be4-abf6-0fbd5b70a569.json"
     }
    ],
    "revisions": [],
