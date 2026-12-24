@@ -8178,5 +8178,90 @@
    "old_days": 16,
    "new_days": 24
   }
+ },
+ {
+  "feed": "sankobus/sankobus",
+  "feed_name": "産交バス",
+  "operator": "産交バス",
+  "change_date": "2026-12-28",
+  "published_at": "2026-12-24T04:05:59.859879+09:00",
+  "first_seen_at": "2026-12-24T09:17:43+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/sankobus__sankobus/2026-12-28__b2f14a7b.json",
+  "old_uid": "7040003f-f03e-4b13-8656-7bf429dda496",
+  "new_uid": "b2f14a7b-f709-41d9-868a-93538a9c257a",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/sankobus__sankobus/2026-12-28__b2f14a7b.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "古江（栖本）",
+      "to": "下浦",
+      "day": "sun",
+      "date": "2026-12-20",
+      "cond": "12:35までに着く",
+      "before": {
+       "dep": "12:13",
+       "arr": "12:26",
+       "route": "松島→戦国ミュージアム～下柿塚→本渡バスセンター"
+      },
+      "after": {
+       "dep": "12:13",
+       "arr": "12:26",
+       "route": "松島→戦国ミュージアム～下柿塚→本渡バスセンター"
+      },
+      "notes": []
+     },
+     {
+      "from": "ナショナルパークインフォメーションセンター",
+      "to": "阿蘇山上ターミナル",
+      "day": "wed",
+      "date": "2027-01-06",
+      "cond": "12:35までに着く",
+      "before": {
+       "dep": "11:54",
+       "arr": "12:25",
+       "route": "8：阿蘇駅前→野営場前～草千里→阿蘇山上ターミナル"
+      },
+      "after": {
+       "dep": "11:54",
+       "arr": "12:25",
+       "route": "8：阿蘇駅前→野営場前～草千里→阿蘇山上ターミナル"
+      },
+      "notes": []
+     },
+     {
+      "from": "桜ヶ丘",
+      "to": "総合医療センター",
+      "day": "fri",
+      "date": "2026-12-11",
+      "cond": "12:47よりあとに乗る",
+      "before": {
+       "dep": "12:49",
+       "arr": "12:55",
+       "route": "湯の児→→水俣駅前"
+      },
+      "after": {
+       "dep": "12:49",
+       "arr": "12:55",
+       "route": "湯の児→→水俣駅前"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 31,
+   "new_days": 28
+  }
  }
 ]

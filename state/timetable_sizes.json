@@ -2786,19 +2786,6 @@
   "2028-05-17",
   "2026-10-25"
  ],
- "data/timetables/gifucity__communitybus/d9fffca3-3eb5-4889-9db9-88d5ef02d738.json": [
-  169353,
-  201,
-  1032,
-  [
-   [
-    "2026-10-25",
-    "2027-08-31"
-   ]
-  ],
-  "2028-05-17",
-  "2026-10-25"
- ],
  "data/timetables/goshogawaracity__goshogawara-communitybus/0e89ea00-d14e-4f71-b999-81f3893e4b3a.json": [
   17538,
   18,
@@ -32874,19 +32861,6 @@
   "2028-06-10",
   "2026-11-18"
  ],
- "data/timetables/sankobus__sankobus/5574d2bb-970b-4396-85b1-93be1d33a397.json": [
-  5624189,
-  12209,
-  4643,
-  [
-   [
-    "2026-12-04",
-    "2027-03-21"
-   ]
-  ],
-  "2028-06-10",
-  "2026-11-18"
- ],
  "data/timetables/naritacity__narita-community-bus/ffecab25-2822-463d-8f61-bf3efa8a8e1e.json": [
   160907,
   293,
@@ -35473,5 +35447,31 @@
   ],
   "2028-06-15",
   "2026-11-23"
+ ],
+ "data/timetables/gifucity__communitybus/1fa8a10f-356d-4f5c-b278-21deb893b24b.json": [
+  173270,
+  201,
+  1032,
+  [
+   [
+    "2026-12-23",
+    "2027-12-22"
+   ]
+  ],
+  "2028-06-16",
+  "2026-11-24"
+ ],
+ "data/timetables/sankobus__sankobus/b2f14a7b-f709-41d9-868a-93538a9c257a.json": [
+  12902205,
+  28368,
+  4643,
+  [
+   [
+    "2026-12-04",
+    "2027-04-03"
+   ]
+  ],
+  "2028-06-16",
+  "2026-11-24"
  ]
 }

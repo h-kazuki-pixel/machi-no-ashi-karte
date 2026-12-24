@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-24T03:30:50+09:00",
+ "built_at": "2026-12-24T09:23:40+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1574,11 +1574,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "d9fffca3-3eb5-4889-9db9-88d5ef02d738",
-     "from": "2026-09-01",
-     "to": "2027-08-31",
-     "published_at": "2026-08-28T12:27:29.647628+09:00",
-     "path": "data/timetables/gifucity__communitybus/d9fffca3-3eb5-4889-9db9-88d5ef02d738.json"
+     "uid": "1fa8a10f-356d-4f5c-b278-21deb893b24b",
+     "from": "2026-12-23",
+     "to": "2027-12-22",
+     "published_at": "2026-12-24T07:21:36.417744+09:00",
+     "path": "data/timetables/gifucity__communitybus/1fa8a10f-356d-4f5c-b278-21deb893b24b.json"
     }
    ],
    "revisions": [],
@@ -11633,11 +11633,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "5574d2bb-970b-4396-85b1-93be1d33a397",
+     "uid": "b2f14a7b-f709-41d9-868a-93538a9c257a",
      "from": "2026-12-04",
-     "to": "2027-03-21",
-     "published_at": "2026-12-18T04:05:52.028753+09:00",
-     "path": "data/timetables/sankobus__sankobus/5574d2bb-970b-4396-85b1-93be1d33a397.json"
+     "to": "2027-04-03",
+     "published_at": "2026-12-24T04:05:59.859879+09:00",
+     "path": "data/timetables/sankobus__sankobus/b2f14a7b-f709-41d9-868a-93538a9c257a.json"
     }
    ],
    "revisions": [
@@ -11645,6 +11645,11 @@
      "change_date": "2026-12-04",
      "path": "data/revisions/sankobus__sankobus/2026-12-04__d1a08286.json",
      "published_at": "2026-12-01T04:05:52.690008+09:00"
+    },
+    {
+     "change_date": "2026-12-28",
+     "path": "data/revisions/sankobus__sankobus/2026-12-28__b2f14a7b.json",
+     "published_at": "2026-12-24T04:05:59.859879+09:00"
     }
    ],
    "daily": true
