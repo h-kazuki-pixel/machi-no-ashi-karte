@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-24T15:18:06+09:00",
+ "built_at": "2026-12-24T21:18:24+09:00",
  "prefs": [
   {
    "code": 1,
@@ -9517,19 +9517,25 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "c53814cf-6ac6-4ac9-99e1-47aa4663fbe0",
-     "from": "2026-08-23",
+     "uid": "6a247b72-4dab-4d9b-b403-9d2cf7948363",
+     "from": "2026-12-22",
      "to": "2027-05-31",
-     "published_at": "2026-08-27T14:16:13.831386+09:00",
-     "path": "data/timetables/naoshimatown__naoshima/c53814cf-6ac6-4ac9-99e1-47aa4663fbe0.json"
+     "published_at": "2026-12-24T15:35:02.119364+09:00",
+     "path": "data/timetables/naoshimatown__naoshima/6a247b72-4dab-4d9b-b403-9d2cf7948363.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-13",
+     "path": "data/revisions/naoshimatown__naoshima/2027-01-13__6a247b72.json",
+     "published_at": "2026-12-24T15:35:02.119364+09:00"
+    }
+   ],
    "lead": {
-    "n": 4,
+    "n": 5,
     "late": 0,
     "censored": 2,
-    "median": -2,
+    "median": 0,
     "earliest": 61,
     "latest": -26
    }

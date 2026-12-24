@@ -154,6 +154,14 @@
    "text": "中泊町「中泊町コミュニティバス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "naoshimatown/naoshima",
+   "operator": "直島町",
+   "feed_name": "直島町",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "直島町「直島町」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "naritacity/narita-community-bus",
    "operator": "成田市",
    "feed_name": "成田市コミュニティバス",

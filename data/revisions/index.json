@@ -8263,5 +8263,90 @@
    "old_days": 31,
    "new_days": 28
   }
+ },
+ {
+  "feed": "naoshimatown/naoshima",
+  "feed_name": "直島町",
+  "operator": "直島町",
+  "change_date": "2027-01-13",
+  "published_at": "2026-12-24T15:35:02.119364+09:00",
+  "first_seen_at": "2026-12-24T21:18:00+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/naoshimatown__naoshima/2027-01-13__6a247b72.json",
+  "old_uid": "c53814cf-6ac6-4ac9-99e1-47aa4663fbe0",
+  "new_uid": "6a247b72-4dab-4d9b-b403-9d2cf7948363",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/naoshimatown__naoshima/2027-01-13__6a247b72.json",
+   "n": 200,
+   "counts": {
+    "same": 200
+   },
+   "shares": {
+    "same": 1
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "中学校前",
+      "to": "直島港",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "15:07までに着く",
+      "before": {
+       "dep": "14:53",
+       "arr": "14:57",
+       "route": "町営バス"
+      },
+      "after": {
+       "dep": "14:53",
+       "arr": "14:57",
+       "route": "町営バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "積浦",
+      "to": "つつじ荘",
+      "day": "sat",
+      "date": "2027-01-30",
+      "cond": "12:16までに着く",
+      "before": {
+       "dep": "12:10",
+       "arr": "12:14",
+       "route": "町営バス"
+      },
+      "after": {
+       "dep": "12:10",
+       "arr": "12:14",
+       "route": "町営バス"
+      },
+      "notes": []
+     },
+     {
+      "from": "役場前",
+      "to": "つつじ荘",
+      "day": "mon",
+      "date": "2026-12-21",
+      "cond": "18:09よりあとに乗る",
+      "before": {
+       "dep": "18:17",
+       "arr": "18:25",
+       "route": "町営バス"
+      },
+      "after": {
+       "dep": "18:17",
+       "arr": "18:25",
+       "route": "町営バス"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 28,
+   "new_days": 34
+  }
  }
 ]
