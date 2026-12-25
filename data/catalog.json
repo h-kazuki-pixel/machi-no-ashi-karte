@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-25T21:18:14+09:00",
+ "built_at": "2026-12-26T03:31:03+09:00",
  "prefs": [
   {
    "code": 1,
@@ -10983,11 +10983,11 @@
      "path": "data/timetables/rinkan__hashimoto-rinkandenentoshi/fb4d5fbb-6ec3-445a-a3de-b0cb9e901000.json"
     },
     {
-     "uid": "69b86803-e4f1-4f0b-a06a-013999abc469",
+     "uid": "69b86803-e4f1-4f0b-a06a-013999abc469.r070b522c",
      "from": "2027-01-12",
      "to": "2027-03-31",
      "published_at": "2026-12-18T23:32:27.873771+09:00",
-     "path": "data/timetables/rinkan__hashimoto-rinkandenentoshi/69b86803-e4f1-4f0b-a06a-013999abc469.json"
+     "path": "data/timetables/rinkan__hashimoto-rinkandenentoshi/69b86803-e4f1-4f0b-a06a-013999abc469.r070b522c.json"
     }
    ],
    "revisions": [

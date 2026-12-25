@@ -32531,19 +32531,6 @@
   "2028-06-10",
   "2026-11-18"
  ],
- "data/timetables/rinkan__hashimoto-rinkandenentoshi/69b86803-e4f1-4f0b-a06a-013999abc469.json": [
-  47364,
-  262,
-  80,
-  [
-   [
-    "2027-01-12",
-    "2027-03-31"
-   ]
-  ],
-  "2028-06-11",
-  "2026-11-19"
- ],
  "data/timetables/mie-kotsu__sancochusei/cfe9ce2c-6b47-4ae9-a4db-2a72b7de6956.json": [
   1229479,
   3718,
@@ -35672,5 +35659,18 @@
   ],
   "2028-06-17",
   "2026-11-25"
+ ],
+ "data/timetables/rinkan__hashimoto-rinkandenentoshi/69b86803-e4f1-4f0b-a06a-013999abc469.r070b522c.json": [
+  47893,
+  262,
+  79,
+  [
+   [
+    "2027-01-12",
+    "2027-03-31"
+   ]
+  ],
+  "2028-06-18",
+  "2026-11-26"
  ]
 }
