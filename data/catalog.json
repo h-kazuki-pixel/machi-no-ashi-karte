@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-25T15:18:09+09:00",
+ "built_at": "2026-12-25T21:18:14+09:00",
  "prefs": [
   {
    "code": 1,
@@ -4793,6 +4793,13 @@
      "to": "2027-10-08",
      "published_at": "2026-10-11T16:06:15.922249+09:00",
      "path": "data/timetables/kitaena__kitaena/561c66fc-267c-4d5e-9f3e-3a46de187147.json"
+    },
+    {
+     "uid": "ef27c7d5-496a-4864-aed2-cdd588c53651",
+     "from": "2026-12-22",
+     "to": "2027-03-31",
+     "published_at": "2026-12-25T19:40:01.826390+09:00",
+     "path": "data/timetables/kitaena__kitaena/ef27c7d5-496a-4864-aed2-cdd588c53651.json"
     }
    ],
    "revisions": [],
