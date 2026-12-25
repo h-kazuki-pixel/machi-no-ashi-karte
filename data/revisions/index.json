@@ -8348,5 +8348,288 @@
    "old_days": 28,
    "new_days": 34
   }
+ },
+ {
+  "feed": "towadakankodentetsu/toutetsu_airport_line",
+  "feed_name": "十和田観光電鉄（八戸～三沢空港線）",
+  "operator": "十和田観光電鉄株式会社",
+  "change_date": "2027-01-18",
+  "published_at": "2026-12-25T11:06:36.136783+09:00",
+  "first_seen_at": "2026-12-25T15:11:51+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/towadakankodentetsu__toutetsu_airport_line/2027-01-18__87536ec3.json",
+  "old_uid": "16c3c762-b864-4473-a276-0deb966a5fc2",
+  "new_uid": "87536ec3-b654-4c36-9ee4-5c629a5f33c0",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/towadakankodentetsu__toutetsu_airport_line/2027-01-18__87536ec3.json",
+   "n": 200,
+   "counts": {
+    "better": 14,
+    "same": 173,
+    "small": 9,
+    "big": 4
+   },
+   "shares": {
+    "better": 0.07,
+    "same": 0.865,
+    "small": 0.045,
+    "big": 0.02
+   },
+   "examples": {
+    "better": [
+     {
+      "from": "八戸八日町",
+      "to": "三沢空港前",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "10:40までに着く",
+      "before": {
+       "dep": "9:40",
+       "arr": "10:30",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "9:45",
+       "arr": "10:35",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "本八戸駅前",
+      "to": "三沢空港前",
+      "day": "sun",
+      "date": "2027-01-24",
+      "cond": "10:35までに着く",
+      "before": {
+       "dep": "9:35",
+       "arr": "10:30",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "9:40",
+       "arr": "10:35",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "本八戸駅前",
+      "to": "三沢駅",
+      "day": "fri",
+      "date": "2027-01-29",
+      "cond": "9:36よりあとに乗る",
+      "before": {
+       "dep": "11:10",
+       "arr": "11:49",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "9:40",
+       "arr": "10:19",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "same": [
+     {
+      "from": "三沢駅",
+      "to": "八戸八日町",
+      "day": "fri",
+      "date": "2027-01-29",
+      "cond": "10:27までに着く",
+      "before": {
+       "dep": "9:41",
+       "arr": "10:20",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "9:41",
+       "arr": "10:20",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "八戸八日町",
+      "to": "市役所前（三沢市）",
+      "day": "sat",
+      "date": "2026-12-26",
+      "cond": "15:07よりあとに乗る",
+      "before": {
+       "dep": "15:15",
+       "arr": "15:57",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "15:15",
+       "arr": "15:57",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "三沢駅",
+      "to": "本八戸駅前",
+      "day": "thu",
+      "date": "2027-01-28",
+      "cond": "13:06よりあとに乗る",
+      "before": {
+       "dep": "13:11",
+       "arr": "13:45",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "13:11",
+       "arr": "13:45",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "small": [
+     {
+      "from": "ハイテクパーク入口",
+      "to": "三沢空港前",
+      "day": "mon",
+      "date": "2027-01-25",
+      "cond": "9:55よりあとに乗る",
+      "before": {
+       "dep": "9:55",
+       "arr": "10:30",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "10:00",
+       "arr": "10:35",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "ハイテクパーク入口",
+      "to": "三沢空港前",
+      "day": "fri",
+      "date": "2026-12-18",
+      "cond": "9:45よりあとに乗る",
+      "before": {
+       "dep": "9:55",
+       "arr": "10:30",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "10:00",
+       "arr": "10:35",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "三沢駅",
+      "to": "市役所前（三沢市）",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "10:11よりあとに乗る",
+      "before": {
+       "dep": "10:14",
+       "arr": "10:22",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "10:19",
+       "arr": "10:27",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "big": [
+     {
+      "from": "三沢駅",
+      "to": "市役所前（三沢市）",
+      "day": "thu",
+      "date": "2026-12-17",
+      "cond": "10:25までに着く",
+      "before": {
+       "dep": "10:14",
+       "arr": "10:22",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "8:34",
+       "arr": "8:42",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "市役所前（三沢市）",
+      "to": "三沢空港前",
+      "day": "mon",
+      "date": "2026-12-14",
+      "cond": "10:30までに着く",
+      "before": {
+       "dep": "10:22",
+       "arr": "10:30",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "8:42",
+       "arr": "8:50",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "ハイテクパーク入口",
+      "to": "三沢駅",
+      "day": "thu",
+      "date": "2026-12-24",
+      "cond": "10:16までに着く",
+      "before": {
+       "dep": "9:55",
+       "arr": "10:14",
+       "route": "八戸～三沢空港線"
+      },
+      "after": {
+       "dep": "8:15",
+       "arr": "8:34",
+       "route": "八戸～三沢空港線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 16,
+   "new_days": 14
+  }
  }
 ]

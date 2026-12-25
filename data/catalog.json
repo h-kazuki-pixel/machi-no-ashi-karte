@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-25T09:19:15+09:00",
+ "built_at": "2026-12-25T15:12:28+09:00",
  "prefs": [
   {
    "code": 1,
@@ -14446,6 +14446,13 @@
      "to": "2027-01-04",
      "published_at": "2026-12-11T14:05:21.163647+09:00",
      "path": "data/timetables/towadakankodentetsu__toutetsu_airport_line/16c3c762-b864-4473-a276-0deb966a5fc2.json"
+    },
+    {
+     "uid": "87536ec3-b654-4c36-9ee4-5c629a5f33c0",
+     "from": "2027-01-05",
+     "to": "2027-01-31",
+     "published_at": "2026-12-25T11:06:36.136783+09:00",
+     "path": "data/timetables/towadakankodentetsu__toutetsu_airport_line/87536ec3-b654-4c36-9ee4-5c629a5f33c0.json"
     }
    ],
    "revisions": [
@@ -14453,12 +14460,17 @@
      "change_date": "2026-12-01",
      "path": "data/revisions/towadakankodentetsu__toutetsu_airport_line/2026-12-01__8ba49830.json",
      "published_at": "2026-11-17T11:56:23.369927+09:00"
+    },
+    {
+     "change_date": "2027-01-18",
+     "path": "data/revisions/towadakankodentetsu__toutetsu_airport_line/2027-01-18__87536ec3.json",
+     "published_at": "2026-12-25T11:06:36.136783+09:00"
     }
    ],
    "lead": {
     "n": 7,
     "late": 0,
-    "censored": 0,
+    "censored": 1,
     "median": 14,
     "earliest": 22,
     "latest": 6
