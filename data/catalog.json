@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-25T03:30:45+09:00",
+ "built_at": "2026-12-25T09:19:15+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1496,11 +1496,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "8fa0bebd-6840-4239-a829-f4cecb5b32df",
-     "from": "2026-03-01",
+     "uid": "317f7d9f-c384-4555-80f4-ddcf94fb151a",
+     "from": "2026-12-01",
      "to": "2027-04-01",
-     "published_at": "2026-02-20T10:57:53.273922+09:00",
-     "path": "data/timetables/geiseivillage__GTFS-Geiseivill_Bus/8fa0bebd-6840-4239-a829-f4cecb5b32df.json"
+     "published_at": "2026-12-25T04:05:50.814533+09:00",
+     "path": "data/timetables/geiseivillage__GTFS-Geiseivill_Bus/317f7d9f-c384-4555-80f4-ddcf94fb151a.json"
     }
    ],
    "revisions": [],
@@ -2868,11 +2868,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "c334ac07-9625-4500-a4b0-2de86fc55792",
-     "from": "2026-12-01",
+     "uid": "6e01090e-7b50-406d-b36d-24aa661a8c3e",
+     "from": "2026-12-24",
      "to": "2027-12-31",
-     "published_at": "2026-12-07T08:31:39.500172+09:00",
-     "path": "data/timetables/inotown__GTFS-Inotown_HongawaArea/c334ac07-9625-4500-a4b0-2de86fc55792.json"
+     "published_at": "2026-12-25T04:05:55.865799+09:00",
+     "path": "data/timetables/inotown__GTFS-Inotown_HongawaArea/6e01090e-7b50-406d-b36d-24aa661a8c3e.json"
     }
    ],
    "revisions": [],
@@ -2892,11 +2892,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "cd86820d-e756-49c5-8f6a-aecd60ee2d63",
-     "from": "2026-12-01",
+     "uid": "e3e14d09-d11f-41e9-8cd7-8581066787f0",
+     "from": "2026-12-24",
      "to": "2027-12-31",
-     "published_at": "2026-12-07T08:31:32.581216+09:00",
-     "path": "data/timetables/inotown__GTFS-Inotown_Loopbus/cd86820d-e756-49c5-8f6a-aecd60ee2d63.json"
+     "published_at": "2026-12-25T04:05:53.853670+09:00",
+     "path": "data/timetables/inotown__GTFS-Inotown_Loopbus/e3e14d09-d11f-41e9-8cd7-8581066787f0.json"
     }
    ],
    "revisions": [],
@@ -4815,11 +4815,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "f1b40119-ff93-47be-9c6c-6861c3514f78",
-     "from": "2026-11-01",
+     "uid": "c11c0610-0476-4afd-8680-c078612a7f56",
+     "from": "2026-12-01",
      "to": "2027-09-30",
-     "published_at": "2026-10-23T16:19:20.191454+09:00",
-     "path": "data/timetables/kitagawavillage__GTFS-Kitagawavill_Bus/f1b40119-ff93-47be-9c6c-6861c3514f78.json"
+     "published_at": "2026-12-25T04:05:50.697245+09:00",
+     "path": "data/timetables/kitagawavillage__GTFS-Kitagawavill_Bus/c11c0610-0476-4afd-8680-c078612a7f56.json"
     }
    ],
    "revisions": [],
@@ -5511,11 +5511,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "fec97f61-4204-429d-b9f3-69b814212005",
-     "from": "2026-10-01",
+     "uid": "d0dc1b89-9805-4eca-b9e9-28ba54b5e7e5",
+     "from": "2026-12-01",
      "to": "2027-09-30",
-     "published_at": "2026-08-31T16:14:37.081362+09:00",
-     "path": "data/timetables/kochi-tobu-kotsu__GTFS-Tobutraffic_Localbus/fec97f61-4204-429d-b9f3-69b814212005.json"
+     "published_at": "2026-12-25T04:05:56.908419+09:00",
+     "path": "data/timetables/kochi-tobu-kotsu__GTFS-Tobutraffic_Localbus/d0dc1b89-9805-4eca-b9e9-28ba54b5e7e5.json"
     }
    ],
    "revisions": [],
@@ -7096,11 +7096,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "de8045ed-92c5-4682-9d58-e11cf2ce7758",
+     "uid": "174afbe0-dcdc-46ef-9389-adbc02421825",
      "from": "2026-10-01",
-     "to": "2027-03-20",
-     "published_at": "2026-12-18T04:05:41.021864+09:00",
-     "path": "data/timetables/mie-kotsu__sancoiga/de8045ed-92c5-4682-9d58-e11cf2ce7758.json"
+     "to": "2027-03-27",
+     "published_at": "2026-12-25T04:05:45.133873+09:00",
+     "path": "data/timetables/mie-kotsu__sancoiga/174afbe0-dcdc-46ef-9389-adbc02421825.json"
     }
    ],
    "revisions": [],
@@ -7136,11 +7136,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "13575373-c3e3-45b1-b106-eba8f5917a56",
+     "uid": "d736e5ca-c785-42fe-8c60-7aa7e93eb5b0",
      "from": "2026-10-01",
-     "to": "2027-03-20",
-     "published_at": "2026-12-18T04:05:41.722689+09:00",
-     "path": "data/timetables/mie-kotsu__sancoise/13575373-c3e3-45b1-b106-eba8f5917a56.json"
+     "to": "2027-03-27",
+     "published_at": "2026-12-25T04:05:45.187167+09:00",
+     "path": "data/timetables/mie-kotsu__sancoise/d736e5ca-c785-42fe-8c60-7aa7e93eb5b0.json"
     }
    ],
    "revisions": [],
@@ -7176,11 +7176,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "74ebf7dc-6b46-45a7-8aa0-068e9c6dd915",
+     "uid": "478e1d44-cf3b-43bc-92d6-d94a960ff0a7",
      "from": "2026-10-01",
-     "to": "2027-03-20",
-     "published_at": "2026-12-18T04:05:40.147391+09:00",
-     "path": "data/timetables/mie-kotsu__sancomatsusaka/74ebf7dc-6b46-45a7-8aa0-068e9c6dd915.json"
+     "to": "2027-03-27",
+     "published_at": "2026-12-25T04:05:45.173358+09:00",
+     "path": "data/timetables/mie-kotsu__sancomatsusaka/478e1d44-cf3b-43bc-92d6-d94a960ff0a7.json"
     }
    ],
    "revisions": [],
@@ -7227,11 +7227,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "daf987fa-6646-4236-a7fc-a3956b24f344",
+     "uid": "b3d1a481-f670-4bf7-a2e2-5eb9f6dedf99",
      "from": "2026-09-08",
-     "to": "2027-03-20",
-     "published_at": "2026-12-18T04:05:41.419271+09:00",
-     "path": "data/timetables/mie-kotsu__sancoyokkaichi/daf987fa-6646-4236-a7fc-a3956b24f344.json"
+     "to": "2027-03-27",
+     "published_at": "2026-12-25T04:05:45.118355+09:00",
+     "path": "data/timetables/mie-kotsu__sancoyokkaichi/b3d1a481-f670-4bf7-a2e2-5eb9f6dedf99.json"
     }
    ],
    "revisions": [],
@@ -10809,11 +10809,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "2a63b087-72e2-4fd3-96dd-ecc8c09757e0",
-     "from": "2026-02-20",
+     "uid": "e8afa2b9-5a71-4b77-8e7a-cb81ea6df96c",
+     "from": "2026-12-01",
      "to": "2027-04-01",
-     "published_at": "2026-02-20T09:41:23.843664+09:00",
-     "path": "data/timetables/otsukitown__GTFS-Otsukitown_Bus/2a63b087-72e2-4fd3-96dd-ecc8c09757e0.json"
+     "published_at": "2026-12-25T04:05:50.849336+09:00",
+     "path": "data/timetables/otsukitown__GTFS-Otsukitown_Bus/e8afa2b9-5a71-4b77-8e7a-cb81ea6df96c.json"
     }
    ],
    "revisions": [],
