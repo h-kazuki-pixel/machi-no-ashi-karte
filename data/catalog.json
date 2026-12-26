@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-26T09:18:50+09:00",
+ "built_at": "2026-12-26T15:18:19+09:00",
  "prefs": [
   {
    "code": 1,
@@ -13475,11 +13475,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "44f88d5c-5d53-406f-baea-6ff3f63dc925",
+     "uid": "04c5f434-5e87-470d-bcb2-207c45ea6cb2",
      "from": "2026-10-01",
      "to": "2027-03-31",
-     "published_at": "2026-10-30T11:38:09.036089+09:00",
-     "path": "data/timetables/takeyakoutu__takeyakotsu/44f88d5c-5d53-406f-baea-6ff3f63dc925.json"
+     "published_at": "2026-12-26T09:44:47.359050+09:00",
+     "path": "data/timetables/takeyakoutu__takeyakotsu/04c5f434-5e87-470d-bcb2-207c45ea6cb2.json"
     }
    ],
    "revisions": [],
