@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-27T03:30:40+09:00",
+ "built_at": "2026-12-27T07:42:05+09:00",
  "prefs": [
   {
    "code": 1,
@@ -13485,7 +13485,7 @@
    "revisions": [],
    "lead": {
     "n": 7,
-    "late": 1,
+    "late": 2,
     "censored": 1,
     "median": 0,
     "earliest": 17,
