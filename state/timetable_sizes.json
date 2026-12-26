@@ -28170,19 +28170,6 @@
   "2028-05-23",
   "2026-10-31"
  ],
- "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/317db5c4-cc3b-41d2-a9f4-8300c9032ec3.json": [
-  11085,
-  44,
-  27,
-  [
-   [
-    "2026-12-01",
-    "2027-01-15"
-   ]
-  ],
-  "2028-05-24",
-  "2026-11-01"
- ],
  "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Regularbus/a64425d4-67dc-449a-ade6-576717fa6785.json": [
   426277,
   718,
@@ -32531,19 +32518,6 @@
   "2028-06-10",
   "2026-11-18"
  ],
- "data/timetables/mie-kotsu__sancochusei/cfe9ce2c-6b47-4ae9-a4db-2a72b7de6956.json": [
-  1229479,
-  3718,
-  923,
-  [
-   [
-    "2026-11-19",
-    "2027-03-25"
-   ]
-  ],
-  "2028-06-11",
-  "2026-11-19"
- ],
  "data/timetables/miharavillage__GTFS-Miharavill_Bus/23ac2868-817e-458c-a039-dc045d707d31.json": [
   9181,
   45,
@@ -35506,32 +35480,6 @@
   "2028-06-17",
   "2026-11-25"
  ],
- "data/timetables/mie-kotsu__sancoise/d736e5ca-c785-42fe-8c60-7aa7e93eb5b0.json": [
-  244577,
-  774,
-  445,
-  [
-   [
-    "2026-11-25",
-    "2027-03-27"
-   ]
-  ],
-  "2028-06-17",
-  "2026-11-25"
- ],
- "data/timetables/mie-kotsu__sancomatsusaka/478e1d44-cf3b-43bc-92d6-d94a960ff0a7.json": [
-  143238,
-  356,
-  370,
-  [
-   [
-    "2026-11-25",
-    "2027-03-27"
-   ]
-  ],
-  "2028-06-17",
-  "2026-11-25"
- ],
  "data/timetables/mie-kotsu__sancoyokkaichi/b3d1a481-f670-4bf7-a2e2-5eb9f6dedf99.json": [
   460008,
   1374,
@@ -35667,6 +35615,58 @@
   [
    [
     "2027-01-12",
+    "2027-03-31"
+   ]
+  ],
+  "2028-06-18",
+  "2026-11-26"
+ ],
+ "data/timetables/mie-kotsu__sancochusei/5585e563-efee-4590-8b87-52739a1e7de2.json": [
+  637152,
+  1855,
+  922,
+  [
+   [
+    "2026-12-22",
+    "2027-03-28"
+   ]
+  ],
+  "2028-06-18",
+  "2026-11-26"
+ ],
+ "data/timetables/mie-kotsu__sancoise/98bc78e8-94ae-43d1-96f6-eeaa313ba946.json": [
+  244642,
+  774,
+  445,
+  [
+   [
+    "2026-11-26",
+    "2027-03-28"
+   ]
+  ],
+  "2028-06-18",
+  "2026-11-26"
+ ],
+ "data/timetables/mie-kotsu__sancomatsusaka/e5f2306d-148f-447f-8522-420063f0e417.json": [
+  143303,
+  356,
+  370,
+  [
+   [
+    "2026-11-26",
+    "2027-03-28"
+   ]
+  ],
+  "2028-06-18",
+  "2026-11-26"
+ ],
+ "data/timetables/tosaden-kotsu__GTFS-Tosadentraffic_Airportbus/1d5c3c32-9e93-4a95-8180-b156b0326c84.json": [
+  11085,
+  44,
+  27,
+  [
+   [
+    "2026-12-26",
     "2027-03-31"
    ]
   ],
