@@ -274,6 +274,14 @@
    "text": "庄内町「庄内町営バス」GTFSデータ（CC BY 4.0）"
   },
   {
+   "feed": "tajimicity/kikyobus",
+   "operator": "多治見市",
+   "feed_name": "ききょうバス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "多治見市「ききょうバス」GTFSデータ（CC BY 4.0）"
+  },
+  {
    "feed": "tateyamatown/tateyama",
    "operator": "立山町",
    "feed_name": "立山町営バス",
@@ -384,6 +392,14 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "text": "羽後交通株式会社「羽後交通（田沢湖地区）」GTFSデータ（CC BY 4.0）"
+  },
+  {
+   "feed": "yamanashi-hokutocity/hokuto-bus",
+   "operator": "北杜市",
+   "feed_name": "北杜市民バス",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+   "text": "北杜市「北杜市民バス」GTFSデータ（CC BY 4.0）"
   },
   {
    "feed": "yanaizutown/yanaizutown-bus",

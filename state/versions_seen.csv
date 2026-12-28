@@ -10600,3 +10600,8 @@ kumamotodentetsu/kumamotodentetsu-bus,50f94498-3a97-446d-a9b2-8148bc4ce1ed,2026-
 sankobus/sankobus,54bd6964-307a-4e57-8854-9120abf00078,2026-12-28T09:17:54+09:00,watch,2026-12-28T04:06:03.099746+09:00,2026-12-04,2027-04-03,current,申告なし,CC BY 4.0,same(指紋),,,,
 nagai-unyu/Nagaibus,5a6f479e-1c88-469f-b09e-e9e785cba9be,2026-12-28T15:17:58+09:00,watch,2026-12-28T13:13:18.878230+09:00,2026-12-28,2027-12-27,current,時刻表,CC BY 4.0,C,,,,
 minamishinshu/Minamishinshu-Shinnan-1,79ba0514-587a-4837-be10-a584c98b2d9c,2026-12-28T15:17:58+09:00,watch,2026-12-28T14:37:40.804939+09:00,2026-12-25,2027-03-31,current,時刻表,CC BY 4.0,B,,,,
+towadacity/towadacity_communitybus,de681cc8-ad6f-4192-b18f-e3010e41e819,2026-12-28T21:17:59+09:00,watch,2026-12-28T18:47:31.642536+09:00,2026-12-28,2027-03-31,current,期間,CC BY 4.0,C,,,,
+takeyakoutu/takeyakotsu,3f9612d4-5b4a-48a7-a64c-de78854d5503,2026-12-28T21:17:59+09:00,watch,2026-12-28T17:18:39.731544+09:00,2026-10-01,2027-03-31,current,臨時ダイヤ,CC BY 4.0,A,2026-10-01,-88,作らない（30日より前の改正）,
+yamanashi-hokutocity/hokuto-bus,ea2364f1-e3e6-4441-9674-1657b7f07623,2026-12-28T21:17:59+09:00,watch,2026-12-28T17:24:29.757648+09:00,2027-01-04,2027-03-31,next_1,時刻表,CC BY 4.0,A,2027-01-04,7,data/revisions/yamanashi-hokutocity__hokuto-bus/2027-01-04__ea2364f1.json,
+minamishinshu/Minamishinshu-takagi-1,9da23625-aab1-4ed4-837d-f6dd333f04d0,2026-12-28T21:17:59+09:00,watch,2026-12-28T15:36:00.239787+09:00,2026-12-25,2027-01-29,current,時刻表,CC BY 4.0,B,,,,
+tajimicity/kikyobus,9239d98f-f305-42fc-b1fc-b35ca87d4f0c,2026-12-28T21:17:59+09:00,watch,2026-12-28T17:30:07.153357+09:00,2026-12-14,2027-09-30,current,路線,CC BY 4.0,A,2026-12-14,-14,data/revisions/tajimicity__kikyobus/2026-12-14__9239d98f.json,

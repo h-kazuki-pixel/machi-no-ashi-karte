@@ -8905,5 +8905,275 @@
    "old_days": 25,
    "new_days": 34
   }
+ },
+ {
+  "feed": "yamanashi-hokutocity/hokuto-bus",
+  "feed_name": "北杜市民バス",
+  "operator": "北杜市",
+  "change_date": "2027-01-04",
+  "published_at": "2026-12-28T17:24:29.757648+09:00",
+  "first_seen_at": "2026-12-28T21:17:59+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/yamanashi-hokutocity__hokuto-bus/2027-01-04__ea2364f1.json",
+  "old_uid": "f32be0ba-8dd9-4ada-a6aa-732c07a5e9f8",
+  "new_uid": "ea2364f1-e3e6-4441-9674-1657b7f07623",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/yamanashi-hokutocity__hokuto-bus/2027-01-04__ea2364f1.json",
+   "n": 200,
+   "counts": {
+    "same": 198,
+    "small": 2
+   },
+   "shares": {
+    "same": 0.99,
+    "small": 0.01
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "関屋橋",
+      "to": "若神子中",
+      "day": "tue",
+      "date": "2026-12-08",
+      "cond": "13:18までに着く",
+      "before": {
+       "dep": "12:54",
+       "arr": "13:08",
+       "route": "津金百観音線・若神子新町境之澤線"
+      },
+      "after": {
+       "dep": "12:54",
+       "arr": "13:08",
+       "route": "津金百観音線・若神子新町境之澤線"
+      },
+      "notes": []
+     },
+     {
+      "from": "八巻上",
+      "to": "和田下",
+      "day": "wed",
+      "date": "2027-02-03",
+      "cond": "15:30までに着く",
+      "before": {
+       "dep": "14:53",
+       "arr": "15:21",
+       "route": "黒森江草線"
+      },
+      "after": {
+       "dep": "14:53",
+       "arr": "15:21",
+       "route": "黒森江草線"
+      },
+      "notes": []
+     },
+     {
+      "from": "高根東小学校前",
+      "to": "長坂駅",
+      "day": "mon",
+      "date": "2026-11-30",
+      "cond": "17:54よりあとに乗る",
+      "before": {
+       "dep": "17:59",
+       "arr": "18:13",
+       "route": "南循環線（通学・通勤便）"
+      },
+      "after": {
+       "dep": "17:59",
+       "arr": "18:13",
+       "route": "南循環線（通学・通勤便）"
+      },
+      "notes": []
+     }
+    ],
+    "small": [
+     {
+      "from": "須玉郵便局前",
+      "to": "牧原上",
+      "day": "sat",
+      "date": "2026-12-05",
+      "cond": "15:22よりあとに乗る",
+      "before": {
+       "dep": "15:25",
+       "arr": "15:49",
+       "route": "西循環線"
+      },
+      "after": {
+       "dep": "15:25",
+       "arr": "16:00",
+       "route": "西循環線"
+      },
+      "notes": []
+     },
+     {
+      "from": "新町入口",
+      "to": "武川中学校入口",
+      "day": "tue",
+      "date": "2027-01-26",
+      "cond": "15:33よりあとに乗る",
+      "before": {
+       "dep": "15:36",
+       "arr": "15:50",
+       "route": "西循環線"
+      },
+      "after": {
+       "dep": "15:36",
+       "arr": "16:01",
+       "route": "西循環線"
+      },
+      "notes": []
+     }
+    ]
+   },
+   "old_days": 29,
+   "new_days": 34
+  }
+ },
+ {
+  "feed": "tajimicity/kikyobus",
+  "feed_name": "ききょうバス",
+  "operator": "多治見市",
+  "change_date": "2026-12-14",
+  "published_at": "2026-12-28T17:30:07.153357+09:00",
+  "first_seen_at": "2026-12-28T21:17:59+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/tajimicity__kikyobus/2026-12-14__9239d98f.json",
+  "old_uid": "2f4b53b8-08e6-4a62-b03e-949ef16fa7e6",
+  "new_uid": "9239d98f-f305-42fc-b1fc-b35ca87d4f0c",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/tajimicity__kikyobus/2026-12-14__9239d98f.json",
+   "n": 200,
+   "counts": {
+    "same": 193,
+    "will_be_able": 7
+   },
+   "shares": {
+    "same": 0.965,
+    "will_be_able": 0.035
+   },
+   "examples": {
+    "same": [
+     {
+      "from": "金岡町４丁目",
+      "to": "バロー多治見店",
+      "day": "tue",
+      "date": "2026-11-10",
+      "cond": "8:40までに着く",
+      "before": {
+       "dep": "8:28",
+       "arr": "8:30",
+       "route": "ききょうバス　宝町ルート"
+      },
+      "after": {
+       "dep": "8:28",
+       "arr": "8:30",
+       "route": "ききょうバス　宝町ルート"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "精華小学校西・文化会館前",
+      "to": "池田",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "14:41よりあとに乗る",
+      "before": {
+       "dep": "14:51",
+       "arr": "15:11",
+       "route": "ききょうバス　宝町ルート"
+      },
+      "after": {
+       "dep": "14:51",
+       "arr": "15:11",
+       "route": "ききょうバス　宝町ルート"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "ピアゴ多治見店",
+      "to": "金岡町４丁目",
+      "day": "fri",
+      "date": "2026-12-25",
+      "cond": "13:21よりあとに乗る",
+      "before": {
+       "dep": "13:27",
+       "arr": "13:30",
+       "route": "ききょうバス　宝町ルート"
+      },
+      "after": {
+       "dep": "13:27",
+       "arr": "13:30",
+       "route": "ききょうバス　宝町ルート"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ],
+    "will_be_able": [
+     {
+      "from": "多治見駅前",
+      "to": "東海自然歩道口",
+      "day": "fri",
+      "date": "2026-12-25",
+      "cond": "17:44までに着く",
+      "before": null,
+      "after": {
+       "dep": "17:20",
+       "arr": "17:40",
+       "route": "諏訪線"
+      },
+      "notes": [
+       "route_starts",
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "三の倉猪場",
+      "to": "諏訪２",
+      "day": "sat",
+      "date": "2027-01-16",
+      "cond": "11:58までに着く",
+      "before": null,
+      "after": {
+       "dep": "11:51",
+       "arr": "11:57",
+       "route": "諏訪線"
+      },
+      "notes": [
+       "route_starts"
+      ]
+     },
+     {
+      "from": "富士見町",
+      "to": "JAとうと本店",
+      "day": "fri",
+      "date": "2027-01-15",
+      "cond": "9:28までに着く",
+      "before": null,
+      "after": {
+       "dep": "9:06",
+       "arr": "9:27",
+       "route": "諏訪線"
+      },
+      "notes": [
+       "route_starts",
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 34,
+   "new_days": 22
+  }
  }
 ]
