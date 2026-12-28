@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-28T09:19:01+09:00",
+ "built_at": "2026-12-28T15:18:26+09:00",
  "prefs": [
   {
    "code": 1,
@@ -7490,11 +7490,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "51140588-5d83-446c-b0e3-0b4baa88d230",
-     "from": "2026-04-01",
+     "uid": "79ba0514-587a-4837-be10-a584c98b2d9c",
+     "from": "2026-12-25",
      "to": "2027-03-31",
-     "published_at": "2026-03-23T14:50:34.065200+09:00",
-     "path": "data/timetables/minamishinshu__Minamishinshu-Shinnan-1/51140588-5d83-446c-b0e3-0b4baa88d230.json"
+     "published_at": "2026-12-28T14:37:40.804939+09:00",
+     "path": "data/timetables/minamishinshu__Minamishinshu-Shinnan-1/79ba0514-587a-4837-be10-a584c98b2d9c.json"
     }
    ],
    "revisions": [],
@@ -8540,11 +8540,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "63b5bea3-9b56-4992-8ec0-0206eefeb46b",
-     "from": "2026-10-01",
-     "to": "2027-09-30",
-     "published_at": "2026-09-24T16:36:58.591870+09:00",
-     "path": "data/timetables/nagai-unyu__Nagaibus/63b5bea3-9b56-4992-8ec0-0206eefeb46b.json"
+     "uid": "5a6f479e-1c88-469f-b09e-e9e785cba9be",
+     "from": "2026-12-28",
+     "to": "2027-12-27",
+     "published_at": "2026-12-28T13:13:18.878230+09:00",
+     "path": "data/timetables/nagai-unyu__Nagaibus/5a6f479e-1c88-469f-b09e-e9e785cba9be.json"
     }
    ],
    "revisions": [],

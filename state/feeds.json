@@ -1365,10 +1365,10 @@
   "feed_pref_id": 10,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-09-24",
-  "last_published_at": "2026-09-24",
-  "latest_feed_start_date": "2026-10-01",
-  "latest_feed_end_date": "2027-09-30",
+  "last_updated_at": "2026-12-28",
+  "last_published_at": "2026-12-28",
+  "latest_feed_start_date": "2026-12-28",
+  "latest_feed_end_date": "2027-12-27",
   "feed_is_discontinued": false
  },
  "nagai-unyu/tamarin": {
@@ -3311,9 +3311,9 @@
   "feed_pref_id": 20,
   "feed_license": "CC BY 4.0",
   "feed_license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-  "last_updated_at": "2026-03-23",
-  "last_published_at": "2026-03-23",
-  "latest_feed_start_date": "2026-04-01",
+  "last_updated_at": "2026-12-28",
+  "last_published_at": "2026-12-28",
+  "latest_feed_start_date": "2026-12-25",
   "latest_feed_end_date": "2027-03-31",
   "feed_is_discontinued": false
  },
