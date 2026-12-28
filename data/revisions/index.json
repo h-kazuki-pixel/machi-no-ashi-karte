@@ -8716,5 +8716,194 @@
    "old_days": 29,
    "new_days": 34
   }
+ },
+ {
+  "feed": "shonaitown/ShonaiTown",
+  "feed_name": "庄内町営バス",
+  "operator": "庄内町",
+  "change_date": "2027-01-06",
+  "published_at": "2026-12-28T09:14:36.008247+09:00",
+  "first_seen_at": "2026-12-28T09:17:54+09:00",
+  "first_seen_basis": "見る仕組みが見つけた日時",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "path": "data/revisions/shonaitown__ShonaiTown/2027-01-06__83e39044.json",
+  "old_uid": "214b8a12-6c62-45bf-96ed-8bc92934f518",
+  "new_uid": "83e39044-9822-41a8-afa2-aeee1f5493e2",
+  "change_date_known": true,
+  "check": {
+   "revision": "data/revisions/shonaitown__ShonaiTown/2027-01-06__83e39044.json",
+   "n": 200,
+   "counts": {
+    "cannot": 9,
+    "same": 189,
+    "big": 2
+   },
+   "shares": {
+    "cannot": 0.045,
+    "same": 0.945,
+    "big": 0.01
+   },
+   "examples": {
+    "cannot": [
+     {
+      "from": "平岡",
+      "to": "旧きらやか銀行",
+      "day": "thu",
+      "date": "2026-12-17",
+      "cond": "12:17までに着く",
+      "before": {
+       "dep": "11:48",
+       "arr": "12:11",
+       "route": "循環路線４コース"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "route_ends",
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "町農協",
+      "to": "吉方",
+      "day": "sat",
+      "date": "2026-12-19",
+      "cond": "16:04よりあとに乗る",
+      "before": {
+       "dep": "16:06",
+       "arr": "16:23",
+       "route": "循環路線３コース"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "route_ends"
+      ]
+     },
+     {
+      "from": "生三",
+      "to": "高田麦",
+      "day": "fri",
+      "date": "2026-12-25",
+      "cond": "11:56までに着く",
+      "before": {
+       "dep": "11:44",
+       "arr": "11:54",
+       "route": "循環路線２コース"
+      },
+      "after": null,
+      "notes": [
+       "stop_not_served",
+       "stop_not_served",
+       "route_ends",
+       "too_few_dates"
+      ]
+     }
+    ],
+    "same": [
+     {
+      "from": "旧狩川銀行前",
+      "to": "古関",
+      "day": "sun",
+      "date": "2027-01-17",
+      "cond": "8:07までに着く",
+      "before": {
+       "dep": "7:56",
+       "arr": "8:04",
+       "route": "幹線路線（立谷沢余目線）"
+      },
+      "after": {
+       "dep": "7:56",
+       "arr": "8:04",
+       "route": "幹線路線（立谷沢余目線）"
+      },
+      "notes": []
+     },
+     {
+      "from": "町農協",
+      "to": "庄内町役場",
+      "day": "fri",
+      "date": "2027-02-05",
+      "cond": "15:08よりあとに乗る",
+      "before": {
+       "dep": "15:09",
+       "arr": "15:10",
+       "route": "中心市街地循環線"
+      },
+      "after": {
+       "dep": "15:09",
+       "arr": "15:10",
+       "route": "中心市街地循環線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "下瀬場",
+      "to": "清川駅前",
+      "day": "wed",
+      "date": "2026-12-16",
+      "cond": "7:43までに着く",
+      "before": {
+       "dep": "7:11",
+       "arr": "7:39",
+       "route": "幹線路線（立谷沢余目線）"
+      },
+      "after": {
+       "dep": "7:11",
+       "arr": "7:39",
+       "route": "幹線路線（立谷沢余目線）"
+      },
+      "notes": []
+     }
+    ],
+    "big": [
+     {
+      "from": "旧斎藤整形",
+      "to": "町農協",
+      "day": "fri",
+      "date": "2026-12-11",
+      "cond": "11:03よりあとに乗る",
+      "before": {
+       "dep": "11:12",
+       "arr": "11:23",
+       "route": "循環路線１コース"
+      },
+      "after": {
+       "dep": "11:28",
+       "arr": "11:59",
+       "route": "中心市街地循環線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     },
+     {
+      "from": "菅原医院",
+      "to": "庄内町役場",
+      "day": "thu",
+      "date": "2026-12-10",
+      "cond": "8:31よりあとに乗る",
+      "before": {
+       "dep": "8:34",
+       "arr": "8:48",
+       "route": "循環路線４コース"
+      },
+      "after": {
+       "dep": "9:16",
+       "arr": "9:50",
+       "route": "中心市街地循環線"
+      },
+      "notes": [
+       "too_few_dates"
+      ]
+     }
+    ]
+   },
+   "old_days": 25,
+   "new_days": 34
+  }
  }
 ]

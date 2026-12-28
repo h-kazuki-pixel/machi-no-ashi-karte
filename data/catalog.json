@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-28T03:30:37+09:00",
+ "built_at": "2026-12-28T09:19:01+09:00",
  "prefs": [
   {
    "code": 1,
@@ -5871,11 +5871,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "f8ac530d-59b8-434e-8c5e-3ecef5532d71",
+     "uid": "50560ad3-37fb-4fa7-83fe-b705a49ded0f",
      "from": "2026-12-02",
-     "to": "2027-03-24",
-     "published_at": "2026-12-21T04:05:45.702687+09:00",
-     "path": "data/timetables/kuma-bus__kuma-bus/f8ac530d-59b8-434e-8c5e-3ecef5532d71.json"
+     "to": "2027-03-31",
+     "published_at": "2026-12-28T04:05:46.650506+09:00",
+     "path": "data/timetables/kuma-bus__kuma-bus/50560ad3-37fb-4fa7-83fe-b705a49ded0f.json"
     }
    ],
    "revisions": [
@@ -7163,11 +7163,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "cd0801e2-7ed6-44c1-9247-6a4b851163f7",
+     "uid": "3d567842-a29f-4850-ba34-32f7afaac243",
      "from": "2026-12-14",
-     "to": "2027-03-23",
-     "published_at": "2026-12-21T04:05:41.969568+09:00",
-     "path": "data/timetables/mie-kotsu__sancokuwana/cd0801e2-7ed6-44c1-9247-6a4b851163f7.json"
+     "to": "2027-03-30",
+     "published_at": "2026-12-28T04:05:43.740724+09:00",
+     "path": "data/timetables/mie-kotsu__sancokuwana/3d567842-a29f-4850-ba34-32f7afaac243.json"
     }
    ],
    "revisions": [],
@@ -12834,13 +12834,26 @@
      "to": "2027-03-31",
      "published_at": "2026-04-13T15:17:33.609013+09:00",
      "path": "data/timetables/shonaitown__ShonaiTown/214b8a12-6c62-45bf-96ed-8bc92934f518.json"
+    },
+    {
+     "uid": "83e39044-9822-41a8-afa2-aeee1f5493e2",
+     "from": "2027-01-04",
+     "to": "2027-09-30",
+     "published_at": "2026-12-28T09:14:36.008247+09:00",
+     "path": "data/timetables/shonaitown__ShonaiTown/83e39044-9822-41a8-afa2-aeee1f5493e2.json"
     }
    ],
-   "revisions": [],
+   "revisions": [
+    {
+     "change_date": "2027-01-06",
+     "path": "data/revisions/shonaitown__ShonaiTown/2027-01-06__83e39044.json",
+     "published_at": "2026-12-28T09:14:36.008247+09:00"
+    }
+   ],
    "lead": {
     "n": 3,
     "late": 0,
-    "censored": 0,
+    "censored": 1,
     "median": 0,
     "earliest": 4,
     "latest": 0
