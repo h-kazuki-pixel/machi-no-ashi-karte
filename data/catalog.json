@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-28T21:18:46+09:00",
+ "built_at": "2026-12-29T03:31:01+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1809,7 +1809,7 @@
    "pref": 22,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
+   "usable": false,
    "timetables": [
     {
      "uid": "3f56c010-25bb-4247-a2de-f6688208bf68",
@@ -1824,7 +1824,8 @@
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
   },
   {
    "feed": "hanamakicity/hanamaki",
@@ -4388,13 +4389,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "1f3a5571-ce79-492a-9751-5c2031d96cde",
-     "from": "2025-12-29",
-     "to": "2026-12-31",
-     "published_at": "2025-12-17T10:26:43.773098+09:00",
-     "path": "data/timetables/katsushikacity__sakura/1f3a5571-ce79-492a-9751-5c2031d96cde.json"
-    },
     {
      "uid": "e3fe15cc-9991-4103-b05e-9bc0f1cab5ef",
      "from": "2026-12-29",
@@ -12250,7 +12244,7 @@
    "pref": 2,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
+   "usable": false,
    "timetables": [
     {
      "uid": "9aea77ca-932e-4482-be16-9c814ce5b4a8",
@@ -12265,7 +12259,8 @@
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
   },
   {
    "feed": "shingutown/ShinguTownCommunityBus",
@@ -15493,7 +15488,7 @@
    "pref": 11,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
+   "usable": false,
    "timetables": [
     {
      "uid": "13046a05-50fb-4173-b99d-73b3c70f7224",
@@ -15508,7 +15503,8 @@
     "n": 0,
     "late": 1,
     "censored": 0
-   }
+   },
+   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
   },
   {
    "feed": "wataraitown/choeibus",
@@ -15949,13 +15945,6 @@
      "to": "2027-03-31",
      "published_at": "2026-05-27T17:12:53.586996+09:00",
      "path": "data/timetables/yanaizutown__yanaizutown-bus/e5c683d2-7a0e-47d6-8bb6-3018cfe15c3f.json"
-    },
-    {
-     "uid": "77c6e8a9-ce02-4bfe-99da-80958b4df7e5",
-     "from": "2026-10-19",
-     "to": "2026-12-28",
-     "published_at": "2026-10-19T17:28:32.675618+09:00",
-     "path": "data/timetables/yanaizutown__yanaizutown-bus/77c6e8a9-ce02-4bfe-99da-80958b4df7e5.json"
     },
     {
      "uid": "3134f514-a044-445f-8cf7-8da15b3cdcec",
