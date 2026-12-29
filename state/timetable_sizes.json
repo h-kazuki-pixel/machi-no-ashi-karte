@@ -33524,19 +33524,6 @@
   "2028-06-14",
   "2026-11-22"
  ],
- "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/4a64712e-6c64-41c7-96ae-35aec788ffb5.json": [
-  1419986,
-  3490,
-  568,
-  [
-   [
-    "2026-12-02",
-    "2027-04-01"
-   ]
-  ],
-  "2028-06-14",
-  "2026-11-22"
- ],
  "data/timetables/keneibus__nagasaki-kenei-bus/bc6bb83f-6462-45b8-92b3-ca57e14d1baf.json": [
   1885759,
   4759,
@@ -35608,5 +35595,18 @@
   ],
   "2028-06-20",
   "2026-11-28"
+ ],
+ "data/timetables/kumamotodentetsu__kumamotodentetsu-bus/12b2c7cc-c9a0-4982-a0c6-5fa38a120510.json": [
+  778532,
+  1856,
+  568,
+  [
+   [
+    "2026-12-29",
+    "2027-04-01"
+   ]
+  ],
+  "2028-06-21",
+  "2026-11-29"
  ]
 }
