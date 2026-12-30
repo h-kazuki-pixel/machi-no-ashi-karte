@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-30T21:18:14+09:00",
+ "built_at": "2026-12-31T03:30:41+09:00",
  "prefs": [
   {
    "code": 1,
@@ -1708,13 +1708,6 @@
      "to": "2027-03-31",
      "published_at": "2026-11-18T08:20:40.870841+09:00",
      "path": "data/timetables/hachinohe__hachinohe-citybus/11ebf75a-7423-46d8-9f11-60b43ac31a42.json"
-    },
-    {
-     "uid": "fc95c59f-b15c-4b57-9b1a-db751b1363fe",
-     "from": "2026-12-12",
-     "to": "2026-12-30",
-     "published_at": "2026-12-12T08:18:21.908637+09:00",
-     "path": "data/timetables/hachinohe__hachinohe-citybus/fc95c59f-b15c-4b57-9b1a-db751b1363fe.json"
     }
    ],
    "revisions": [
@@ -9550,13 +9543,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "1a9fa450-1b9e-4483-b698-dc94c4d26cf0",
-     "from": "2026-04-01",
-     "to": "2026-12-30",
-     "published_at": "2026-02-13T20:33:27.686431+09:00",
-     "path": "data/timetables/naritacity__narita-community-bus/1a9fa450-1b9e-4483-b698-dc94c4d26cf0.json"
-    },
     {
      "uid": "ffecab25-2822-463d-8f61-bf3efa8a8e1e",
      "from": "2026-12-31",
