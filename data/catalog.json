@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-31T21:18:15+09:00",
+ "built_at": "2027-01-01T03:30:32+09:00",
  "prefs": [
   {
    "code": 1,
@@ -264,13 +264,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "9d477cda-0811-4a1e-a2e1-ed06382e0497",
-     "from": "2026-11-01",
-     "to": "2027-11-30",
-     "published_at": "2026-10-04T15:17:15.998043+09:00",
-     "path": "data/timetables/akashicity__tacobustacobusmini/9d477cda-0811-4a1e-a2e1-ed06382e0497.json"
-    },
     {
      "uid": "6b644df5-60dc-4544-98bf-552f78345871",
      "from": "2027-01-01",
@@ -1803,22 +1796,14 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": false,
-   "timetables": [
-    {
-     "uid": "3f56c010-25bb-4247-a2de-f6688208bf68",
-     "from": "2025-04-01",
-     "to": "2026-12-31",
-     "published_at": "2026-08-20T11:13:02.321050+09:00",
-     "path": "data/timetables/hamabus__iwata_seikatsubus/3f56c010-25bb-4247-a2de-f6688208bf68.json"
-    }
-   ],
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
    },
-   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "hanamakicity/hanamaki",
@@ -2291,13 +2276,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "2c4aaafe-e2f8-4058-af87-17b90b5d1621",
-     "from": "2025-12-11",
-     "to": "2026-12-31",
-     "published_at": "2026-03-27T16:17:32.653623+09:00",
-     "path": "data/timetables/hirakawacity__hirakwacitybus/2c4aaafe-e2f8-4058-af87-17b90b5d1621.json"
-    },
-    {
      "uid": "7f7cefcd-acb1-4d2c-9299-91fb6b75c863",
      "from": "2026-03-09",
      "to": "2027-03-31",
@@ -2321,13 +2299,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "a1340923-78cf-4fac-a50d-8383b227afcd",
-     "from": "2025-12-18",
-     "to": "2026-12-31",
-     "published_at": "2026-03-23T11:18:34.641562+09:00",
-     "path": "data/timetables/hiranaitown__hiranaitownbus/a1340923-78cf-4fac-a50d-8383b227afcd.json"
-    },
     {
      "uid": "7103d940-ec40-408f-ad44-12ceef42d287",
      "from": "2026-03-14",
@@ -3821,13 +3792,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "6667de79-bc61-49bb-8ae4-c6404aa39753",
-     "from": "2026-11-01",
-     "to": "2027-10-31",
-     "published_at": "2026-10-31T16:56:25.746052+09:00",
-     "path": "data/timetables/kamigoritown__ainorigo/6667de79-bc61-49bb-8ae4-c6404aa39753.json"
-    },
-    {
      "uid": "31e5f293-fc3d-4ecf-bc36-ed51bbbeced1",
      "from": "2027-01-01",
      "to": "2028-04-30",
@@ -4317,13 +4281,6 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "fd59b684-86e5-4f26-b5d2-3f2dc7c0444a",
-     "from": "2026-12-01",
-     "to": "2027-04-30",
-     "published_at": "2026-11-30T18:53:32.295960+09:00",
-     "path": "data/timetables/katoricity__katori-junkan/fd59b684-86e5-4f26-b5d2-3f2dc7c0444a.json"
-    },
     {
      "uid": "54f1abc5-d8f4-4860-acde-6cae64f8aa86",
      "from": "2027-01-01",
@@ -5171,13 +5128,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "334ddb40-aef1-4ce3-b600-e46afa60f9f3",
-     "from": "2026-12-01",
-     "to": "2027-01-15",
-     "published_at": "2026-11-20T15:36:47.893436+09:00",
-     "path": "data/timetables/kochi-ekimae-kanko__GTFS-Ekimae_Airportbus/334ddb40-aef1-4ce3-b600-e46afa60f9f3.json"
-    },
     {
      "uid": "6769e43e-bad0-40ab-8a1d-bd36e2766039",
      "from": "2027-01-01",
@@ -8698,13 +8648,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "ea37c6fb-f2e7-48fb-a31b-3814c7a18f5c",
-     "from": "2026-09-30",
-     "to": "2027-03-31",
-     "published_at": "2026-09-30T17:17:44.903544+09:00",
-     "path": "data/timetables/naganocity__noriai/ea37c6fb-f2e7-48fb-a31b-3814c7a18f5c.json"
-    },
     {
      "uid": "631f6193-0243-4006-a4df-742f2edbd997",
      "from": "2027-01-01",
@@ -12231,22 +12174,14 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": false,
-   "timetables": [
-    {
-     "uid": "9aea77ca-932e-4482-be16-9c814ce5b4a8",
-     "from": "2025-12-08",
-     "to": "2026-12-31",
-     "published_at": "2026-03-27T18:16:13.932343+09:00",
-     "path": "data/timetables/shingovillage__shingo-mizubashogo/9aea77ca-932e-4482-be16-9c814ce5b4a8.json"
-    }
-   ],
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
    },
-   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "shingutown/ShinguTownCommunityBus",
@@ -12925,22 +12860,15 @@
    "pref": 2,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "25f8e981-a261-4733-82d5-5fce9749f3dd",
-     "from": "2026-04-01",
-     "to": "2026-12-31",
-     "published_at": "2026-03-18T13:35:31.002463+09:00",
-     "path": "data/timetables/sotogahamatown__sotogahama-townbus/25f8e981-a261-4733-82d5-5fce9749f3dd.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 0,
     "censored": 0
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "suetown/SueTownCommunityBus",
@@ -14024,16 +13952,8 @@
    "pref": 36,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "af217a35-bbfb-4f11-b6d9-a9dcfab7c712",
-     "from": "2025-10-01",
-     "to": "2026-12-31",
-     "published_at": "2025-10-06T12:40:12.117202+09:00",
-     "path": "data/timetables/tokubus-nanbu__tokushimabusnanbu/af217a35-bbfb-4f11-b6d9-a9dcfab7c712.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 1,
@@ -14042,7 +13962,8 @@
     "leads": [
      -5
     ]
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "tokubus/tokushimabus",
@@ -14448,13 +14369,6 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": true,
    "timetables": [
-    {
-     "uid": "8ba49830-c5a9-4f0f-8935-27f0706809d7",
-     "from": "2026-12-01",
-     "to": "2026-12-31",
-     "published_at": "2026-11-17T11:56:23.369927+09:00",
-     "path": "data/timetables/towadakankodentetsu__toutetsu_airport_line/8ba49830-c5a9-4f0f-8935-27f0706809d7.json"
-    },
     {
      "uid": "16c3c762-b864-4473-a276-0deb966a5fc2",
      "from": "2027-01-01",
@@ -15247,13 +15161,6 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "19623dcc-5c6b-448d-a762-90a757180569",
-     "from": "2025-11-17",
-     "to": "2026-12-31",
-     "published_at": "2026-01-28T09:28:47.008000+09:00",
-     "path": "data/timetables/uchinadatown__communitybus/19623dcc-5c6b-448d-a762-90a757180569.json"
-    },
-    {
      "uid": "1f140d00-5de6-4638-8ca4-262af566570e",
      "from": "2027-01-01",
      "to": "2027-12-31",
@@ -15475,22 +15382,14 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
    "usable": false,
-   "timetables": [
-    {
-     "uid": "13046a05-50fb-4173-b99d-73b3c70f7224",
-     "from": "2026-01-04",
-     "to": "2026-12-31",
-     "published_at": "2026-04-27T12:44:05.144803+09:00",
-     "path": "data/timetables/wakocity__Wako-City-junkanbus/13046a05-50fb-4173-b99d-73b3c70f7224.json"
-    }
-   ],
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 0,
     "late": 1,
     "censored": 0
    },
-   "note": "このバスの時刻表のデータは、期限が切れています。そのため、まだ使えません"
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "wataraitown/choeibus",
@@ -15963,16 +15862,8 @@
    "pref": 47,
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
-   "usable": true,
-   "timetables": [
-    {
-     "uid": "a7c163a7-1744-4557-9e67-434f37e88f1c",
-     "from": "2026-04-21",
-     "to": "2026-12-31",
-     "published_at": "2026-04-17T16:17:27.569034+09:00",
-     "path": "data/timetables/yanbaru-expressbus__yanbaru-express-bus/a7c163a7-1744-4557-9e67-434f37e88f1c.json"
-    }
-   ],
+   "usable": false,
+   "timetables": [],
    "revisions": [],
    "lead": {
     "n": 3,
@@ -15981,7 +15872,8 @@
     "median": -4,
     "earliest": 4,
     "latest": -8
-   }
+   },
+   "note": "このバスの、いま使える時刻表のデータがありません"
   },
   {
    "feed": "yaotsutown/communitybus",
