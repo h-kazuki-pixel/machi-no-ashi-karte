@@ -1,6 +1,6 @@
 {
  "format": "catalog-1",
- "built_at": "2026-12-31T03:30:41+09:00",
+ "built_at": "2026-12-31T09:18:54+09:00",
  "prefs": [
   {
    "code": 1,
@@ -7221,11 +7221,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "b3d1a481-f670-4bf7-a2e2-5eb9f6dedf99",
+     "uid": "01224b7a-52e3-48c6-8d9b-a7eab26eaea5",
      "from": "2026-09-08",
-     "to": "2027-03-27",
-     "published_at": "2026-12-25T04:05:45.118355+09:00",
-     "path": "data/timetables/mie-kotsu__sancoyokkaichi/b3d1a481-f670-4bf7-a2e2-5eb9f6dedf99.json"
+     "to": "2027-04-02",
+     "published_at": "2026-12-31T04:05:44.695827+09:00",
+     "path": "data/timetables/mie-kotsu__sancoyokkaichi/01224b7a-52e3-48c6-8d9b-a7eab26eaea5.json"
     }
    ],
    "revisions": [],
@@ -11633,11 +11633,11 @@
    "usable": true,
    "timetables": [
     {
-     "uid": "b2f14a7b-f709-41d9-868a-93538a9c257a",
-     "from": "2026-12-04",
+     "uid": "2f753bdd-5028-481c-840a-362b7f379d76",
+     "from": "2026-12-31",
      "to": "2027-04-03",
-     "published_at": "2026-12-24T04:05:59.859879+09:00",
-     "path": "data/timetables/sankobus__sankobus/b2f14a7b-f709-41d9-868a-93538a9c257a.json"
+     "published_at": "2026-12-31T04:05:58.998006+09:00",
+     "path": "data/timetables/sankobus__sankobus/2f753bdd-5028-481c-840a-362b7f379d76.json"
     }
    ],
    "revisions": [
