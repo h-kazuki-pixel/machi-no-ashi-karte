@@ -1,14 +1,12 @@
 {
- "last_checked_at": "2027-01-01T03:17:36+09:00",
+ "last_checked_at": "2027-01-01T09:17:40+09:00",
  "bootstrap": "調査(2026-11-23)の版の一覧から始めた",
- "last_run_started_at": "2027-01-01T03:17:36+09:00",
- "last_run_finished_at": "2027-01-01T03:30:31+09:00",
+ "last_run_started_at": "2027-01-01T09:17:40+09:00",
+ "last_run_finished_at": "2027-01-01T09:18:34+09:00",
  "last_run_mode": "normal",
- "last_run_errors": [
-  "keneibus/nagasaki-kenei-bus 9dc8e290 の印: <HTTPError 404: 'Not Found'>"
- ],
+ "last_run_errors": [],
  "feeds_total": 624,
- "versions_seen": 10642,
+ "versions_seen": 10654,
  "revisions": 61,
  "last_etag_check_at": "2027-01-01T03:17:36+09:00",
  "last_etag_check": {
